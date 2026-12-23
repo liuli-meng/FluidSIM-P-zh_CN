@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "description": "Canonical byte-exact outputs of build_all_zh.py (optimized build, 2026-12-18). Paths are relative to the workspace root.",
+  "outputs": {
+    "Pneumatic软件/Pneumatic/bin/fl_sim_p.exe": {
+      "size": 2486272,
+      "sha256": "5aeaaf0e516e1d5a0a5ea5b6aad468906518234b7c233a947c0e2a1a8f8e71cb"
+    },
+    "Pneumatic软件/Pneumatic/bin/lang_map.bin": {
+      "size": 25425,
+      "sha256": "6baec65d800eb68cf693b336fb9328b8ff215854504a15df68bbb0fab19d5f51"
+    },
+    "Pneumatic软件/Pneumatic/bin/lang001.bin": {
+      "size": 30814,
+      "sha256": "818517fb935b4547cf13a8b583bd3b0814b5b00d6cdefa8166e49edc21755d89"
+    },
+    "Pneumatic软件/Pneumatic/bin/ad_dsd.dll": {
+      "size": 360448,
+      "sha256": "71f054108cab180d7e159e66ae9c34fad19b02b206bf93ec47209d41bb4595e3"
+    },
+    "Pneumatic软件/Pneumatic/bin/AdMoSim.dll": {
+      "size": 585728,
+      "sha256": "aa4c1fd67d79b75dd19aa3d707da25e9c99ca6f190312a3047775bdc180f24cf"
+    },
+    "Pneumatic软件/Pneumatic/bin/fdezopc.dll": {
+      "size": 180224,
+      "sha256": "e77195e14732a715b6f502485360836d422aea40ea9649cf494a3aba25ac433b"
+    },
+    "Pneumatic软件/Pneumatic/bin/ad_anm.dll": {
+      "size": 86016,
+      "sha256": "b92579420f7108f07d584cbafb3f05a80ab21e3164649fb8321c0e418c37147d"
+    },
+    "Pneumatic软件/Pneumatic/dida/tv.ind": {
+      "size": 15551,
+      "sha256": "e8acf1856b3595973b9374d583c1ca0869024dc25e612d135b9f3a9ea816f781"
+    }
+  }
+}

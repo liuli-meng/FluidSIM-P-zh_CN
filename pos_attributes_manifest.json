@@ -1,0 +1,95 @@
+{
+ "Pos.txt": {
+  "hidden": true
+ },
+ "dde\\pos.txt": {
+  "hidden": true
+ },
+ "Digital\\pos.txt": {
+  "hidden": true
+ },
+ "electr\\pos.txt": {
+  "hidden": true
+ },
+ "grafcet\\pos.txt": {
+  "hidden": true
+ },
+ "misc\\Pos.txt": {
+  "hidden": true
+ },
+ "pneu\\pos.txt": {
+  "hidden": true
+ },
+ "electr\\actuator\\pos.txt": {
+  "hidden": true
+ },
+ "electr\\control\\pos.txt": {
+  "hidden": true
+ },
+ "electr\\ladder\\pos.txt": {
+  "hidden": false
+ },
+ "electr\\relay\\pos.txt": {
+  "hidden": false
+ },
+ "electr\\sensor\\pos.txt": {
+  "hidden": false
+ },
+ "electr\\supply\\pos.txt": {
+  "hidden": false
+ },
+ "electr\\switch\\pos.txt": {
+  "hidden": false
+ },
+ "electr\\switch\\General\\pos.txt": {
+  "hidden": false
+ },
+ "electr\\switch\\Manually\\pos.txt": {
+  "hidden": false
+ },
+ "electr\\switch\\Proximit\\pos.txt": {
+  "hidden": false
+ },
+ "pneu\\actuator\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\sensor\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\supply\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\valve\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\vgroup\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\actuator\\fuact\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\valve\\cvalve\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\valve\\fuvalve\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\valve\\pcvalve\\pos.txt": {
+  "hidden": false
+ },
+ "pneu\\valve\\provalve\\pos.txt": {
+  "hidden": false
+ },
+ "pneu\\valve\\sfcvalve\\pos.txt": {
+  "hidden": true
+ },
+ "pneu\\valve\\fuvalve\\evalve\\pos.txt": {
+  "hidden": false
+ },
+ "pneu\\valve\\fuvalve\\mvalve\\pos.txt": {
+  "hidden": false
+ },
+ "pneu\\valve\\fuvalve\\pvalve\\pos.txt": {
+  "hidden": false
+ }
+}

@@ -1,0 +1,22 @@
+# 原版商业软件备份与构建产物（严禁提交）
+backup/
+pre_*/
+recovery_*/
+*.exe
+*.dll
+*.bin
+*.ind
+*.bak
+*.before_*
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# 临时日志与截图
+*.log
+.DS_Store
+Thumbs.db

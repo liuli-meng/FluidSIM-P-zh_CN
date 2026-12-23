@@ -1,0 +1,6952 @@
+[
+  {
+    "key": "c0000",
+    "en": "english",
+    "de": "deutsch"
+  },
+  {
+    "key": "c0001",
+    "en": "FluidSIM has been modified. |Your computer is probably infected with a computer virus.",
+    "de": "FluidSIM ist verändert worden. |Wahrscheinlich ist Ihr System mit |einem Computervirus infiziert!"
+  },
+  {
+    "key": "c0002",
+    "en": "Cannot start communication.| Please restart Windows.",
+    "de": "Die Initialisierung ist fehlgeschlagen. |Verlassen Sie Windows und versuchen Sie es erneut."
+  },
+  {
+    "key": "c0003",
+    "en": "Open connections.",
+    "de": "Es sind offene Anschlüsse vorhanden."
+  },
+  {
+    "key": "c0004",
+    "en": "Superimposed lines.",
+    "de": "Es liegen Leitungen aufeinander."
+  },
+  {
+    "key": "c0005",
+    "en": "Lines through components.",
+    "de": "Es werden Komponenten von Leitungen durchquert."
+  },
+  {
+    "key": "c0006",
+    "en": "Superimposed components.",
+    "de": "Es liegen Komponenten aufeinander."
+  },
+  {
+    "key": "c0007",
+    "en": "The component library cannot be closed.",
+    "de": "Die Komponentenbibliothek kann nicht geschlossen werden."
+  },
+  {
+    "key": "c0008",
+    "en": "Components cannot be deleted from the component library.",
+    "de": "Objekte aus den Standardbibliotheken können nicht gelöscht werden.|Erstellen Sie eine neue Bibliothek, wenn Sie Symbole individuell zusammenstellen möchten."
+  },
+  {
+    "key": "c0009",
+    "en": "Delete file | '%s'?",
+    "de": "Möchten Sie die Datei | '%s' |löschen?"
+  },
+  {
+    "key": "c0010",
+    "en": "Cannot save DXF file.",
+    "de": "DXF-Datei konnte nicht gespeichert werden."
+  },
+  {
+    "key": "c0011",
+    "en": "No superficial errors detected.",
+    "de": "Es wurden keine zeichnerischen Fehler entdeckt."
+  },
+  {
+    "key": "c0012",
+    "en": "Cannot load file.",
+    "de": "Die Datei kann nicht geladen werden."
+  },
+  {
+    "key": "c0013",
+    "en": "Bad file format.",
+    "de": "Falsches Dateiformat"
+  },
+  {
+    "key": "c0014",
+    "en": "Could not find knowledge base  | '%s' |.",
+    "de": "Die Wissensbasis | '%s' |konnte nicht gefunden werden."
+  },
+  {
+    "key": "c0015",
+    "en": "No more windows available.",
+    "de": "Es steht kein weiteres Fenster zur Verfügung."
+  },
+  {
+    "key": "c0016",
+    "en": "Out of memory. |Please save changed circuits and quit FluidSIM.",
+    "de": "Es steht nicht genügend Speicherplatz zur Verfügung. |Speichern Sie eventuell ungesicherte Schaltkreise |und beenden Sie FluidSIM."
+  },
+  {
+    "key": "c0017",
+    "en": "Initialization error: | %s.",
+    "de": "Initialisierungsfehler: | %s"
+  },
+  {
+    "key": "c0018",
+    "en": "Cannot open file | '%s'.",
+    "de": "Die Datei | '%s' |kann nicht geöffnet werden."
+  },
+  {
+    "key": "c0019",
+    "en": "No bitmap is provided for this component.",
+    "de": "Zu dieser Komponente steht kein Bild zur Verfügung."
+  },
+  {
+    "key": "c0020",
+    "en": "This label already exists.",
+    "de": "Marke existiert bereits."
+  },
+  {
+    "key": "c0021",
+    "en": "This label could not be found.",
+    "de": "Marke existiert nicht."
+  },
+  {
+    "key": "c0022",
+    "en": "Class not found.",
+    "de": "Klasse existiert nicht."
+  },
+  {
+    "key": "c0023",
+    "en": "Object name already exists.",
+    "de": "Objektname existiert bereits."
+  },
+  {
+    "key": "c0024",
+    "en": "Knowledge base  | '%s' |could not be loaded.",
+    "de": "Die Wissensbasis | '%s' |konnte nicht geladen werden."
+  },
+  {
+    "key": "c0025",
+    "en": "The circuit diagram has been changed. |Save current changes?",
+    "de": "Der Schaltkreis wurde verändert. |Möchten Sie die Änderungen speichern?"
+  },
+  {
+    "key": "c0026",
+    "en": "The component library has been changed. |Save current changes?",
+    "de": "Die Komponentenbibliothek wurde verändert. |Möchten Sie die Änderungen speichern?"
+  },
+  {
+    "key": "c0027",
+    "en": "Performing numeric calculation...",
+    "de": "Numerische Berechnung durchführen..."
+  },
+  {
+    "key": "c0028",
+    "en": "Updating lines...",
+    "de": "Leitungen aktualisieren..."
+  },
+  {
+    "key": "c0029",
+    "en": "Starting LISP...",
+    "de": "LISP starten..."
+  },
+  {
+    "key": "c0030",
+    "en": "Checking drawing...",
+    "de": "Zeichnung prüfen..."
+  },
+  {
+    "key": "c0031",
+    "en": "Deleting circuit...",
+    "de": "Schaltkreis löschen..."
+  },
+  {
+    "key": "c0032",
+    "en": "Deleting objects...",
+    "de": "Objekte löschen..."
+  },
+  {
+    "key": "c0033",
+    "en": "Moving objects...",
+    "de": "Objekte bewegen..."
+  },
+  {
+    "key": "c0034",
+    "en": "Saving component library...",
+    "de": "Komponentenbibliothek speichern..."
+  },
+  {
+    "key": "c0035",
+    "en": "Saving circuit...",
+    "de": "Schaltkreis speichern..."
+  },
+  {
+    "key": "c0036",
+    "en": "Updating component states...",
+    "de": "Komponentenzustände aktualisieren..."
+  },
+  {
+    "key": "c0037",
+    "en": "Loading component library...",
+    "de": "Komponentenbibliothek laden..."
+  },
+  {
+    "key": "c0038",
+    "en": "Loading circuit...",
+    "de": "Schaltkreis laden..."
+  },
+  {
+    "key": "c0039",
+    "en": "Performing model formulation...",
+    "de": "Modell bilden..."
+  },
+  {
+    "key": "c0040",
+    "en": "Saving DXF file...",
+    "de": "DXF-Datei speichern..."
+  },
+  {
+    "key": "c0041",
+    "en": "Duplicated or incompatible labels.",
+    "de": "Es sind doppelte oder inkompatible Marken vorhanden."
+  },
+  {
+    "key": "c0042",
+    "en": "There is no cylinder close to the distance rule.",
+    "de": "Es ist kein Zylinder in der Nähe."
+  },
+  {
+    "key": "c0043",
+    "en": "Performing parameter calculation...",
+    "de": "Zustandsberechnung durchführen..."
+  },
+  {
+    "key": "c0044",
+    "en": "Edit Mode",
+    "de": "Bearbeitungsmodus"
+  },
+  {
+    "key": "c0045",
+    "en": "Simulation Mode",
+    "de": "Simulationsmodus"
+  },
+  {
+    "key": "c0046",
+    "en": "Component Library",
+    "de": "Komponentenbibliothek"
+  },
+  {
+    "key": "c0047",
+    "en": "Distance-time diagram",
+    "de": "Weg/Zeit-Diagramm"
+  },
+  {
+    "key": "c0048",
+    "en": "Component bitmap",
+    "de": "Komponentenfoto"
+  },
+  {
+    "key": "c0049",
+    "en": "paused",
+    "de": "angehalten"
+  },
+  {
+    "key": "c0050",
+    "en": "Circuit changed",
+    "de": "Schaltkreis geändert"
+  },
+  {
+    "key": "c0051",
+    "en": "Fatal error. |Please save changed circuits and quit FluidSIM.",
+    "de": "Es ist ein unbehebbarer Fehler aufgetreten. |Speichern Sie eventuell ungesicherte Schaltkreise |und beenden Sie FluidSIM."
+  },
+  {
+    "key": "c0052",
+    "en": "Opens a new window.",
+    "de": "Öffnet ein leeres Fenster, um einen neuen Schaltplan zu erstellen."
+  },
+  {
+    "key": "c0053",
+    "en": "Opens a saved file.",
+    "de": "Öffnet eine gespeicherte Datei."
+  },
+  {
+    "key": "c0054",
+    "en": "Prints out window contents.",
+    "de": "Druckt den Fensterinhalt aus."
+  },
+  {
+    "key": "c0055",
+    "en": "Saves the circuit.",
+    "de": "Speichert den Schaltkreis auf den Datenträger."
+  },
+  {
+    "key": "c0056",
+    "en": "Saves the circuit in a new file.",
+    "de": "Speichert den Schaltkreis unter einem neuen Namen auf den Datenträger."
+  },
+  {
+    "key": "c0057",
+    "en": "Saves the circuit in a DXF file.",
+    "de": "Speichert den Schaltkreis als DXF-Datei auf den Datenträger."
+  },
+  {
+    "key": "c0058",
+    "en": "Requests for a file to be deleted.",
+    "de": "Löscht eine Datei vom Datenträger."
+  },
+  {
+    "key": "c0059",
+    "en": "Quits FluidSIM.",
+    "de": "Beendet FluidSIM."
+  },
+  {
+    "key": "c0060",
+    "en": "Undoes the last action.",
+    "de": "Nimmt die letzte Aktion zurück."
+  },
+  {
+    "key": "c0061",
+    "en": "Cancels the last undo.",
+    "de": "Nimmt die letzte Rückgängig-Aktion zurück."
+  },
+  {
+    "key": "c0062",
+    "en": "Moves the selected objects onto the clipboard.",
+    "de": "Löscht die markierten Objekte und fügt sie in die Zwischenablage ein."
+  },
+  {
+    "key": "c0063",
+    "en": "Copies the selected objects onto the clipboard.",
+    "de": "Kopiert die markierten Objekte in die Zwischenablage."
+  },
+  {
+    "key": "c0064",
+    "en": "Pastes objects from the clipboard.",
+    "de": "Fügt die Objekte aus der Zwischenablage in den Schaltkreis ein."
+  },
+  {
+    "key": "c0065",
+    "en": "Deletes the selected objects.",
+    "de": "Löscht die markierten Objekte."
+  },
+  {
+    "key": "c0066",
+    "en": "Rotates the selected objects anti-clockwise.",
+    "de": "Rotiert die markierten Objekte gegen den Uhrzeigersinn."
+  },
+  {
+    "key": "c0067",
+    "en": "Saves the component library.",
+    "de": "Speichert die Komponentenbibliothek auf den Datenträger."
+  },
+  {
+    "key": "c0068",
+    "en": "Selects all objects of the current window.",
+    "de": "Markiert alle Objekte des aktiven Fensters."
+  },
+  {
+    "key": "c0069",
+    "en": "Stops the simulation and invokes Edit Mode.",
+    "de": "Bricht die laufende Simulation ab und schaltet in den Bearbeitungsmodus."
+  },
+  {
+    "key": "c0070",
+    "en": "Invokes Simulation Mode.",
+    "de": "Schaltet in den Simulationsmodus, um den Schaltkreis zu simulieren."
+  },
+  {
+    "key": "c0071",
+    "en": "Checks the circuit for superficial errors.",
+    "de": "Prüft den Schaltkreis auf zeichnerische Fehler."
+  },
+  {
+    "key": "c0072",
+    "en": "Starts the simulation.",
+    "de": "Startet die Simulation."
+  },
+  {
+    "key": "c0073",
+    "en": "Pauses the simulation.",
+    "de": "Schaltet die Simulation auf 'Pause'."
+  },
+  {
+    "key": "c0074",
+    "en": "Displays or hides the background grid.",
+    "de": "Blendet das Hintergrundgitter ein bzw. aus."
+  },
+  {
+    "key": "c0075",
+    "en": "Displays or hides the pressure values at the connections.",
+    "de": "Zeigt die Druckwerte an den Anschlüssen an."
+  },
+  {
+    "key": "c0076",
+    "en": "Displays or hides the flow rates at the connections.",
+    "de": "Zeigt die Durchflusswerte an den Anschlüssen an."
+  },
+  {
+    "key": "c0077",
+    "en": "Displays or hides the voltages at the connections.",
+    "de": "Zeigt die Spannungswerte an den Anschlüssen an."
+  },
+  {
+    "key": "c0078",
+    "en": "Displays or hides the current values at the connections.",
+    "de": "Zeigt die Stromwerte an den Anschlüssen an."
+  },
+  {
+    "key": "c0079",
+    "en": "Displays or hides the velocities of the cylinders.",
+    "de": "Zeigt die Geschwindigkeitswerte an den Zylindern an."
+  },
+  {
+    "key": "c0080",
+    "en": "Displays the circuit in its standard size.",
+    "de": "Zeigt den Schaltkreis in Originalgröße."
+  },
+  {
+    "key": "c0081",
+    "en": "Displays the component library at its standard size.",
+    "de": "Zeigt die Komponentenbibliothek in Originalgröße."
+  },
+  {
+    "key": "c0082",
+    "en": "Reverts to previous view.",
+    "de": "Zeigt die letzte Ansicht."
+  },
+  {
+    "key": "c0083",
+    "en": "Fits the circuit to window.",
+    "de": "Wählt die Vergrößerungsstufe so, dass alle Objekte sichtbar sind."
+  },
+  {
+    "key": "c0084",
+    "en": "Zooms in by rubber band.",
+    "de": "Bestimmt eine neue Ansicht durch Aufziehen eines Rechtecks."
+  },
+  {
+    "key": "c0085",
+    "en": "Zooms in.",
+    "de": "Vergrößert die Ansicht der Objekte."
+  },
+  {
+    "key": "c0086",
+    "en": "Zooms out.",
+    "de": "Verkleinert die Ansicht der Objekte."
+  },
+  {
+    "key": "c0087",
+    "en": "Brings up a dialog box with grid options.",
+    "de": "Stellt die Optionen für die Gitterdarstellung ein."
+  },
+  {
+    "key": "c0088",
+    "en": "Brings up a dialog box with sound options.",
+    "de": "Stellt die Optionen für die Klangausgabe ein."
+  },
+  {
+    "key": "c0089",
+    "en": "Brings up a dialog box with simulation options.",
+    "de": "Stellt die Optionen für die Simulation ein."
+  },
+  {
+    "key": "c0090",
+    "en": "The file  | '%s' |already exists. Replace?",
+    "de": "Die Datei | '%s' |existiert bereits. |Möchten Sie diese überschreiben?"
+  },
+  {
+    "key": "c0091",
+    "en": "There have been warnings. |Start simulation anyway?",
+    "de": "Es wurden Warnungen ausgegeben. |Möchten Sie die Simulation trotzdem starten?"
+  },
+  {
+    "key": "c0092",
+    "en": "Displays or hides the toolbar.",
+    "de": "Blendet die Symbolleiste ein bzw. aus."
+  },
+  {
+    "key": "c0093",
+    "en": "Displays or hides the status bar.",
+    "de": "Blendet die Statuszeile ein bzw. aus."
+  },
+  {
+    "key": "c0094",
+    "en": "Saves current settings.",
+    "de": "Speichert die aktuellen Einstellungen."
+  },
+  {
+    "key": "c0095",
+    "en": "Saves settings on exit.",
+    "de": "Speichert die Einstellungen automatisch beim Beenden."
+  },
+  {
+    "key": "c0097",
+    "en": "Loading symbols...",
+    "de": "Symbole laden..."
+  },
+  {
+    "key": "c0098",
+    "en": "Updating objects...",
+    "de": "Objekte aktualisieren..."
+  },
+  {
+    "key": "c0099",
+    "en": "Recalling learned computation...",
+    "de": "Gelernten Zustand abrufen..."
+  },
+  {
+    "key": "c0100",
+    "en": "DXF &Export...",
+    "de": "DXF-E&xport..."
+  },
+  {
+    "key": "c0101",
+    "en": "&Delete...",
+    "de": "&Löschen..."
+  },
+  {
+    "key": "c0102",
+    "en": "R&otate",
+    "de": "Ro&tieren"
+  },
+  {
+    "key": "c0103",
+    "en": "Select &All|Ctrl+A",
+    "de": "Alles &markieren|Strg+A"
+  },
+  {
+    "key": "c0104",
+    "en": "E&xecute",
+    "de": "Au&sführen"
+  },
+  {
+    "key": "c0105",
+    "en": "S&top (Edit Mode)|F5",
+    "de": "S&topp (Bearbeitungsmodus)|F5"
+  },
+  {
+    "key": "c0106",
+    "en": "Si&mulation Mode|F7",
+    "de": "&Simulationsmodus|F7"
+  },
+  {
+    "key": "c0107",
+    "en": "&Check Superficially|F6",
+    "de": "Zeichnung prü&fen|F6"
+  },
+  {
+    "key": "c0108",
+    "en": "&Start|F9",
+    "de": "&Start |F9"
+  },
+  {
+    "key": "c0109",
+    "en": "&Calculate Statics",
+    "de": "S&topp (Bearbeitungsmodus)"
+  },
+  {
+    "key": "c0110",
+    "en": "&Pause|F8",
+    "de": "&Pause|F8"
+  },
+  {
+    "key": "c0111",
+    "en": "Pressure |p[bar]",
+    "de": "Druck |p[bar]"
+  },
+  {
+    "key": "c0112",
+    "en": "&Fit to Window",
+    "de": "&Alles zeigen"
+  },
+  {
+    "key": "c0113",
+    "en": "&Grid...",
+    "de": "&Gitter..."
+  },
+  {
+    "key": "c0114",
+    "en": "S&ound...",
+    "de": "&Klang..."
+  },
+  {
+    "key": "c0115",
+    "en": "S&imulation...",
+    "de": "S&imulation..."
+  },
+  {
+    "key": "c0116",
+    "en": "More Settings...",
+    "de": "&Erweiterte Einstellungen..."
+  },
+  {
+    "key": "c0117",
+    "en": "Save Settings &Now",
+    "de": "&Aktuelle Einstellungen speichern"
+  },
+  {
+    "key": "c0118",
+    "en": "Save Settings on &Exit",
+    "de": "Einstellungen beim Beenden &speichern"
+  },
+  {
+    "key": "c0119",
+    "en": "Flow|q[l/min]",
+    "de": "Durchfluss |q[l/min]"
+  },
+  {
+    "key": "c0120",
+    "en": "Voltage |U[V]",
+    "de": "Spannung |U[V]"
+  },
+  {
+    "key": "c0121",
+    "en": "Current |I[A]",
+    "de": "Strom |I[A]"
+  },
+  {
+    "key": "c0122",
+    "en": "Velocity |v[m/s]",
+    "de": "Geschwindigkeit |v[m/s]"
+  },
+  {
+    "key": "c0123",
+    "en": "Display &Grid|G",
+    "de": "&Gitter zeigen|G"
+  },
+  {
+    "key": "c0124",
+    "en": "&Previous View",
+    "de": "&Letzte Ansicht"
+  },
+  {
+    "key": "c0125",
+    "en": "Force |F[N]",
+    "de": "Kraft |F[N]"
+  },
+  {
+    "key": "c0126",
+    "en": "Displays or hides the forces at the cylinders.",
+    "de": "Zeigt die Kraftwerte an den Zylindern an."
+  },
+  {
+    "key": "c0127",
+    "en": "The value range of | '%s' |is %lg..%lg.",
+    "de": "Der Wertebereich des Feldes | '%s' |ist %lg..%lg."
+  },
+  {
+    "key": "c0128",
+    "en": "No objects found.",
+    "de": "Es sind keine Objekte vorhanden."
+  },
+  {
+    "key": "c0129",
+    "en": "Could not open file | '%s'.",
+    "de": "Die Datei | '%s' |kann nicht geöffnet werden."
+  },
+  {
+    "key": "c0130",
+    "en": "'%s' does not exist. Create?",
+    "de": "Die Datei | '%s' |existiert nicht. |Möchten Sie diese neu anlegen?"
+  },
+  {
+    "key": "c0135",
+    "en": "Displays contents of the FluidSIM help pages.",
+    "de": "Zeigt den Inhalt der FluidSIM-Hilfeseiten an."
+  },
+  {
+    "key": "c0136",
+    "en": "Displays information for selected component.",
+    "de": "Zeigt die Hilfeseite für die markierte Komponente an."
+  },
+  {
+    "key": "c0137",
+    "en": "Displays information on how to use the Windows help.",
+    "de": "Zeigt Informationen über die Verwendung der Hilfe an."
+  },
+  {
+    "key": "c0138",
+    "en": "Displays information about FluidSIM.",
+    "de": "Zeigt die FluidSIM-Programminformation an."
+  },
+  {
+    "key": "c0139",
+    "en": "Cascades windows.",
+    "de": "Ordnet die Fenster überlappend an."
+  },
+  {
+    "key": "c0140",
+    "en": "Tiles windows vertically.",
+    "de": "Ordnet die Fenster nebeneinander an."
+  },
+  {
+    "key": "c0141",
+    "en": "Tiles windows horizontally.",
+    "de": "Ordnet die Fenster untereinander an."
+  },
+  {
+    "key": "c0142",
+    "en": "Arranges iconified windows.",
+    "de": "Ordnet die Fenster-Symbole an."
+  },
+  {
+    "key": "c0143",
+    "en": "Sets printer options.",
+    "de": "Stellt die Eigenschaften des Druckers ein."
+  },
+  {
+    "key": "c0144",
+    "en": "Loading learned computations...",
+    "de": "Gelernte Zustände laden..."
+  },
+  {
+    "key": "c0145",
+    "en": "Saving learned computations...",
+    "de": "Gelernte Zustände speichern..."
+  },
+  {
+    "key": "c0146",
+    "en": "Reorganizing learned computations...",
+    "de": "Gelernte Zustände reorganisieren..."
+  },
+  {
+    "key": "c0147",
+    "en": "Deleting temporary files...",
+    "de": "Temporäre Dateien löschen..."
+  },
+  {
+    "key": "c0148",
+    "en": "Unknown file format.",
+    "de": "Unbekanntes Dateiformat."
+  },
+  {
+    "key": "c0149",
+    "en": "Opening Level|%",
+    "de": "Öffnungsgrad|%"
+  },
+  {
+    "key": "c0150",
+    "en": "This feature is not available in this demo version.",
+    "de": "Diese Funktion ist in der Demo-Version nicht verfügbar."
+  },
+  {
+    "key": "c0151",
+    "en": "The simulation of new or changed circuits is disabled in this demo version.",
+    "de": "Die Simulation neuer oder geänderter Schaltkreise |ist in der Demo-Version nicht möglich."
+  },
+  {
+    "key": "c0152",
+    "en": "Displays or hides the opening level of flow control and shutoff valves.",
+    "de": "Zeigt die Öffnungsgrade an den Drossel- und Apsperrventilen an."
+  },
+  {
+    "key": "c0153",
+    "en": "There are components with the same description.",
+    "de": "Es sind Komponenten mit gleicher Kennung vorhanden."
+  },
+  {
+    "key": "c0154",
+    "en": "The circuit is too large for the simulation.",
+    "de": "Der Schaltplan ist zu groß für die Simulation."
+  },
+  {
+    "key": "c0155",
+    "en": "Internal capacity of FluidSIM exceeded.",
+    "de": "Die interne Bearbeitungskapazität reicht |für diese Operation nicht aus."
+  },
+  {
+    "key": "c0156",
+    "en": "The file | '%s' |does not exist.",
+    "de": "Die Datei | '%s' |existiert nicht."
+  },
+  {
+    "key": "c0157",
+    "en": "The file | '%s' |can not be deleted.",
+    "de": "Die Datei | '%s' |kann nicht gelöscht werden."
+  },
+  {
+    "key": "c0161",
+    "en": "&File",
+    "de": "&Datei"
+  },
+  {
+    "key": "c0162",
+    "en": "&Edit",
+    "de": "&Bearbeiten"
+  },
+  {
+    "key": "c0163",
+    "en": "&View",
+    "de": "&Ansicht"
+  },
+  {
+    "key": "c0164",
+    "en": "&Options",
+    "de": "&Optionen"
+  },
+  {
+    "key": "c0165",
+    "en": "&Window",
+    "de": "&Fenster"
+  },
+  {
+    "key": "c0166",
+    "en": "&?",
+    "de": "&?"
+  },
+  {
+    "key": "c0167",
+    "en": "&New|Ctrl+N",
+    "de": "&Neu|Strg+N"
+  },
+  {
+    "key": "c0168",
+    "en": "&Open...|Ctrl+O",
+    "de": "Ö&ffnen...|Strg+O"
+  },
+  {
+    "key": "c0169",
+    "en": "&Save |Ctrl+S",
+    "de": "&Speichern|Strg+S"
+  },
+  {
+    "key": "c0170",
+    "en": "Save &As...",
+    "de": "Speichern &unter..."
+  },
+  {
+    "key": "c0171",
+    "en": "&Print...|Ctrl+P",
+    "de": "&Drucken...|Strg+P"
+  },
+  {
+    "key": "c0172",
+    "en": "P&rint Setup...",
+    "de": "Drucker&installation..."
+  },
+  {
+    "key": "c0173",
+    "en": "Cu&t|Ctrl+X",
+    "de": "&Ausschneiden|Strg+X"
+  },
+  {
+    "key": "c0174",
+    "en": "&Copy|Ctrl+C",
+    "de": "&Kopieren|Strg+C"
+  },
+  {
+    "key": "c0175",
+    "en": "&Paste|Ctrl+V",
+    "de": "&Einfügen|Strg+V"
+  },
+  {
+    "key": "c0176",
+    "en": "&Delete|Del",
+    "de": "&Löschen|Entf"
+  },
+  {
+    "key": "c0177",
+    "en": "&Undo|Alt+Backspace",
+    "de": "&Rückgängig|Alt+Rück"
+  },
+  {
+    "key": "c0178",
+    "en": "&Redo|Alt+Shift+Backspace",
+    "de": "&Widerrufen|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0179",
+    "en": "St&andard Size",
+    "de": "&Originalgröße"
+  },
+  {
+    "key": "c0180",
+    "en": "Zoom &In |>",
+    "de": "Verg&rößern|>"
+  },
+  {
+    "key": "c0181",
+    "en": "Zoom &Out|<",
+    "de": "Ver&kleinern|<"
+  },
+  {
+    "key": "c0182",
+    "en": "Zoom by &Rubber Band",
+    "de": "Au&sschnitt zeigen"
+  },
+  {
+    "key": "c0183",
+    "en": "&Toolbar",
+    "de": "Symbol&leiste"
+  },
+  {
+    "key": "c0184",
+    "en": "&Status Bar",
+    "de": "S&tatuszeile"
+  },
+  {
+    "key": "c0185",
+    "en": "&Cascade|Shift+F5",
+    "de": "Über&lappend|Umschalt+F5"
+  },
+  {
+    "key": "c0186",
+    "en": "&Tile Vertically|Shift+F4",
+    "de": "&Nebeneinander|Umschalt+F4"
+  },
+  {
+    "key": "c0187",
+    "en": "Tile &Horizontally",
+    "de": "&Untereinander"
+  },
+  {
+    "key": "c0188",
+    "en": "&Close All",
+    "de": "&Alle schließen"
+  },
+  {
+    "key": "c0189",
+    "en": "&Arrange Icons",
+    "de": "&Symbole anordnen"
+  },
+  {
+    "key": "c0190",
+    "en": "&Contents|F1",
+    "de": "&Inhalt|F1"
+  },
+  {
+    "key": "c0191",
+    "en": "Component &Description|Ctrl+F1",
+    "de": "&Komponentenbeschreibung|Strg+F1"
+  },
+  {
+    "key": "c0192",
+    "en": "&How to Use Help",
+    "de": "&Hilfe verwenden"
+  },
+  {
+    "key": "c0193",
+    "en": "&About FluidSIM...",
+    "de": "Pr&ogramminformation..."
+  },
+  {
+    "key": "c0194",
+    "en": "E&xit|Alt+F4",
+    "de": "&Beenden|Alt+F4"
+  },
+  {
+    "key": "c0195",
+    "en": "You are using the Microsoft PC Speaker Audio Driver |with the 'interrupt option' disabled.|As a result mouse clicks may be ignored. |Please enable the interrupt option or install a sound hardware.",
+    "de": "Sie verwenden den Microsoft PC-Speaker-Audio-Treiber |mit abgeschalteter Interrupt-Option.|Dies kann dazu führen, dass Mausklicks nicht richtig erkannt werden. |Sie sollten die Interrupt-Option einschalten oder Sound-Hardware verwenden."
+  },
+  {
+    "key": "c0196",
+    "en": "Printing %s...",
+    "de": "Drucke %s..."
+  },
+  {
+    "key": "c0197",
+    "en": "Print error occurred:|%s",
+    "de": "Es ist ein Druckerfehler aufgetreten:|%s"
+  },
+  {
+    "key": "c0198",
+    "en": "Some error occurred.",
+    "de": "Allgemeiner Fehler"
+  },
+  {
+    "key": "c0199",
+    "en": "Aborted by user.",
+    "de": "Abbruch durch Benutzer"
+  },
+  {
+    "key": "c0200",
+    "en": "Aborted by spooler.",
+    "de": "Abbruch durch SPOOLER"
+  },
+  {
+    "key": "c0201",
+    "en": "Disk full.",
+    "de": "TMP-Verzeichnis ist voll"
+  },
+  {
+    "key": "c0202",
+    "en": "Out of Memory.",
+    "de": "Zu wenig Arbeitsspeicher"
+  },
+  {
+    "key": "c0203",
+    "en": "&OK",
+    "de": "&OK"
+  },
+  {
+    "key": "c0204",
+    "en": "&Cancel ",
+    "de": "&Abbrechen"
+  },
+  {
+    "key": "c0205",
+    "en": "Addendum to the User &Manual",
+    "de": "&Ergänzungen zum Handbuch"
+  },
+  {
+    "key": "c0206",
+    "en": "Displays the help page providing additional information respecting the user manual.",
+    "de": "Zeigt die Hilfeseite mit aktuellen Ergänzungen zum FluidSIM-Handbuch an."
+  },
+  {
+    "key": "c0207",
+    "en": "Moving File... %s to %s",
+    "de": "Datei verschieben... %s nach %s"
+  },
+  {
+    "key": "c0208",
+    "en": "Copying File... %s to %s",
+    "de": "Datei kopieren... %s nach %s"
+  },
+  {
+    "key": "c0209",
+    "en": "&Yes",
+    "de": "&Ja"
+  },
+  {
+    "key": "c0210",
+    "en": "Circuit Pre&view|Ctrl+U",
+    "de": "Schaltkreisüb&ersicht|Strg+U"
+  },
+  {
+    "key": "c0211",
+    "en": "Displays all circuits' preview.",
+    "de": "Zeigt eine Übersicht der FluidSIM-Schaltkreise auf dem Datenträger."
+  },
+  {
+    "key": "c0212",
+    "en": "Scanning directory...",
+    "de": "Verzeichnis durchsuchen..."
+  },
+  {
+    "key": "c0213",
+    "en": "Circuit | '%s' |is already opened. |Close this window before?",
+    "de": "Es ist bereits ein Fenster mit der Datei | '%s' |geöffnet. |Möchten Sie dieses Fenster zuvor schließen?"
+  },
+  {
+    "key": "c0214",
+    "en": "&No",
+    "de": "&Nein"
+  },
+  {
+    "key": "c0215",
+    "en": "No printer installed.",
+    "de": "Es ist kein Drucker installiert."
+  },
+  {
+    "key": "c0220",
+    "en": "&Undo: Draw Line|Alt+Backspace",
+    "de": "&Rückgängig: Leitung ziehen|Alt+Rück"
+  },
+  {
+    "key": "c0221",
+    "en": "&Undo: Move|Alt+Backspace",
+    "de": "&Rückgängig: Verschieben|Alt+Rück"
+  },
+  {
+    "key": "c0222",
+    "en": "&Undo: Paste|Alt+Backspace",
+    "de": "&Rückgängig: Einfügen|Alt+Rück"
+  },
+  {
+    "key": "c0223",
+    "en": "&Undo: Rotate|Alt+Backspace",
+    "de": "&Rückgängig: Rotieren|Alt+Rück"
+  },
+  {
+    "key": "c0224",
+    "en": "&Undo: Exchange|Alt+Backspace",
+    "de": "&Rückgängig: Umwandeln|Alt+Rück"
+  },
+  {
+    "key": "c0225",
+    "en": "&Undo: Blind Plug|Alt+Backspace",
+    "de": "&Rückgängig: Anschluss verändern|Alt+Rück"
+  },
+  {
+    "key": "c0226",
+    "en": "&Undo: Delete|Alt+Backspace",
+    "de": "&Rückgängig: Löschen|Alt+Rück"
+  },
+  {
+    "key": "c0230",
+    "en": "&Redo: Delete Line|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Leitung löschen|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0231",
+    "en": "&Redo: Move|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Verschieben|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0232",
+    "en": "&Redo: Paste|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Einfügen|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0233",
+    "en": "&Redo: Rotate|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Rotieren|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0234",
+    "en": "&Redo: Exchange|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Umwandeln|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0235",
+    "en": "&Redo: Blind Plug|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Anschluss verändern|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0236",
+    "en": "&Redo: Delete|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Löschen|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0240",
+    "en": "Size",
+    "de": "Größe"
+  },
+  {
+    "key": "c0241",
+    "en": "Date",
+    "de": "Datum"
+  },
+  {
+    "key": "c0242",
+    "en": "Time",
+    "de": "Zeit"
+  },
+  {
+    "key": "c0243",
+    "en": "Bytes",
+    "de": "Byte"
+  },
+  {
+    "key": "c0250",
+    "en": "Monday",
+    "de": "Montag"
+  },
+  {
+    "key": "c0251",
+    "en": "Tuesday",
+    "de": "Dienstag"
+  },
+  {
+    "key": "c0252",
+    "en": "Wednesday",
+    "de": "Mittwoch"
+  },
+  {
+    "key": "c0253",
+    "en": "Thursday",
+    "de": "Donnerstag"
+  },
+  {
+    "key": "c0254",
+    "en": "Friday",
+    "de": "Freitag"
+  },
+  {
+    "key": "c0255",
+    "en": "Saturday",
+    "de": "Samstag"
+  },
+  {
+    "key": "c0256",
+    "en": "Sunday",
+    "de": "Sonntag"
+  },
+  {
+    "key": "c0260",
+    "en": "File",
+    "de": "Datei"
+  },
+  {
+    "key": "c0261",
+    "en": "Files",
+    "de": "Dateien"
+  },
+  {
+    "key": "c0262",
+    "en": "'lisp.exe' could not be found.",
+    "de": "'lisp.exe' kann nicht gefunden werden."
+  },
+  {
+    "key": "c0263",
+    "en": "No bitmap is provided for this component in this demo version.",
+    "de": "In der Demo-Version steht für diese Komponente |kein Bild zur Verfügung."
+  },
+  {
+    "key": "c0264",
+    "en": "Error during initialization.",
+    "de": "Initialisierungsfehler"
+  },
+  {
+    "key": "c0265",
+    "en": "Drag rubber band to select objects",
+    "de": "Rechteck aufziehen, um Objekte zu markieren"
+  },
+  {
+    "key": "c0266",
+    "en": "Drag rubber band to focus on detail",
+    "de": "Rechteck aufziehen, um Ausschnitt zu zeigen"
+  },
+  {
+    "key": "c0270",
+    "en": "Delay time",
+    "de": "Verzögerungszeit"
+  },
+  {
+    "key": "c0271",
+    "en": "Counter",
+    "de": "Zählerwert"
+  },
+  {
+    "key": "c0272",
+    "en": "Position",
+    "de": "Position"
+  },
+  {
+    "key": "c0273",
+    "en": "Flow",
+    "de": "Fördermenge"
+  },
+  {
+    "key": "c0274",
+    "en": "Operating pressure",
+    "de": "Betriebsdruck"
+  },
+  {
+    "key": "c0275",
+    "en": "Opening level",
+    "de": "Öffnungsgrad"
+  },
+  {
+    "key": "c0276",
+    "en": "Switching pressure",
+    "de": "Schaltdruck"
+  },
+  {
+    "key": "c0277",
+    "en": "Nominal flow",
+    "de": "Solldurchfluss"
+  },
+  {
+    "key": "c0278",
+    "en": "Length",
+    "de": "Länge"
+  },
+  {
+    "key": "c0279",
+    "en": "Nominal pressure",
+    "de": "Solldruck"
+  },
+  {
+    "key": "c0280",
+    "en": "Flow",
+    "de": "Durchfluss"
+  },
+  {
+    "key": "c0281",
+    "en": "Gas pre-charge pressure",
+    "de": "Gas-Vorspanndruck"
+  },
+  {
+    "key": "c0282",
+    "en": "Force",
+    "de": "Kraft"
+  },
+  {
+    "key": "c0283",
+    "en": "max. Stroke",
+    "de": "max. Hub"
+  },
+  {
+    "key": "c0284",
+    "en": "Piston position",
+    "de": "Kolbenstellung"
+  },
+  {
+    "key": "c0290",
+    "en": "Registration Code",
+    "de": "Registrierschlüssel"
+  },
+  {
+    "key": "c0291",
+    "en": "Could not initialize a Windows timer.",
+    "de": "Es steht kein Windows-Timer zur Verfügung. |Verlassen Sie Windows und versuchen Sie es erneut."
+  },
+  {
+    "key": "c0292",
+    "en": "Input Error",
+    "de": "Eingabefehler"
+  },
+  {
+    "key": "c0293",
+    "en": "Delete &All",
+    "de": "Alle &Löschen"
+  },
+  {
+    "key": "c0294",
+    "en": "Replace &All",
+    "de": "Alle ü&berschreiben"
+  },
+  {
+    "key": "c0295",
+    "en": "Disabled menu item",
+    "de": "Nicht verfügbare Menüauswahl"
+  },
+  {
+    "key": "c0296",
+    "en": "Create &Backup Files",
+    "de": "Siche&rungskopien anlegen"
+  },
+  {
+    "key": "c0297",
+    "en": "Enables or disables creation of backup files (*.bak).",
+    "de": "Legt beim Speichern Sicherungskopien mit der Endung 'bak' an."
+  },
+  {
+    "key": "c0298",
+    "en": "Resetting parameters...",
+    "de": "Parameter zurücksetzen..."
+  },
+  {
+    "key": "c0299",
+    "en": "S&ingle Step",
+    "de": "&Einzelschritt"
+  },
+  {
+    "key": "c0300",
+    "en": "&Didactics",
+    "de": "D&idaktik"
+  },
+  {
+    "key": "c0301",
+    "en": "Component &Description",
+    "de": "Komponentenbe&schreibung"
+  },
+  {
+    "key": "c0302",
+    "en": "Component &Photo",
+    "de": "Komponentenf&oto"
+  },
+  {
+    "key": "c0303",
+    "en": "Pneumatics &Basics...",
+    "de": "Pneumatik-&Grundlagen..."
+  },
+  {
+    "key": "c0304",
+    "en": "&Working Principle...",
+    "de": "Funktions&darstellung..."
+  },
+  {
+    "key": "c0305",
+    "en": "&Exercise...",
+    "de": "Üb&ung..."
+  },
+  {
+    "key": "c0306",
+    "en": "Performs a single simulation step.",
+    "de": "Führt einen einzelnen Simulationsschritt aus."
+  },
+  {
+    "key": "c0307",
+    "en": "Si&mulate until State Change",
+    "de": "Simulation bis &Zustandswechsel"
+  },
+  {
+    "key": "c0308",
+    "en": "Performs the simulation until state change.",
+    "de": "Führt die Simulation bis zum nächsten Zustandswechsel aus."
+  },
+  {
+    "key": "c0309",
+    "en": "Resets the simulation.",
+    "de": "Setzt die Simulation auf den Anfang zurück."
+  },
+  {
+    "key": "c0310",
+    "en": "&Reset",
+    "de": "Zu&rücksetzen"
+  },
+  {
+    "key": "c0311",
+    "en": "N&ext Topic",
+    "de": "Nä&chstes Thema"
+  },
+  {
+    "key": "c0312",
+    "en": "Moves to the next page of the presentation.",
+    "de": "Springt zum nächsten Thema der Präsentation."
+  },
+  {
+    "key": "c0313",
+    "en": "Prop&erties...",
+    "de": "Eige&nschaften..."
+  },
+  {
+    "key": "c0314",
+    "en": "Brings up a dialog box with component properties.",
+    "de": "Öffnet eine Dialogbox zur Eingabe der Komponenteneigenschaften."
+  },
+  {
+    "key": "c0315",
+    "en": "Component &Illustration",
+    "de": "Komponenten&funktion"
+  },
+  {
+    "key": "c0316",
+    "en": "Displays a photo of the selected component.",
+    "de": "Zeigt eine Fotografie der markierten Komponente an."
+  },
+  {
+    "key": "c0317",
+    "en": "Displays the description of the selected component.",
+    "de": "Zeigt eine Beschreibung und die einstellbaren Parameter der markierten Komponente an."
+  },
+  {
+    "key": "c0318",
+    "en": "Displays an illustration of the selected component.",
+    "de": "Zeigt eine Funktionsdarstellung der markierten Komponente an."
+  },
+  {
+    "key": "c0319",
+    "en": "S&top|F5",
+    "de": "S&topp|F5"
+  },
+  {
+    "key": "c0320",
+    "en": "Incompatible connections are superimposed.",
+    "de": "Es liegen inkompatible Anschlüsse aufeinander."
+  },
+  {
+    "key": "c0321",
+    "en": "P&resentation...",
+    "de": "P&räsentation..."
+  },
+  {
+    "key": "c0322",
+    "en": "Animation",
+    "de": "Animation"
+  },
+  {
+    "key": "c0323",
+    "en": "Picture",
+    "de": "Einzelbild"
+  },
+  {
+    "key": "c0324",
+    "en": "Exercise",
+    "de": "Übung"
+  },
+  {
+    "key": "c0325",
+    "en": "Presentation",
+    "de": "Präsentation"
+  },
+  {
+    "key": "c0326",
+    "en": "Pneumatic Basics",
+    "de": "Pneumatik-Grundlagen"
+  },
+  {
+    "key": "c0327",
+    "en": "Working Principle",
+    "de": "Funktionsdarstellung"
+  },
+  {
+    "key": "c0328",
+    "en": "Component Illustration",
+    "de": "Komponentenfunktion"
+  },
+  {
+    "key": "c0329",
+    "en": "&Didactics...",
+    "de": "&Didaktik..."
+  },
+  {
+    "key": "c0330",
+    "en": "Brings up a dialog box with didactic options.",
+    "de": "Stellt die Optionen für die Didaktik ein."
+  },
+  {
+    "key": "c0331",
+    "en": "Pause",
+    "de": "Pause"
+  },
+  {
+    "key": "c0332",
+    "en": "Recording time",
+    "de": "Aufzeichnungsdauer"
+  },
+  {
+    "key": "c0333",
+    "en": "Slow-motion factor",
+    "de": "Zeitfaktor"
+  },
+  {
+    "key": "c0334",
+    "en": "Quantity &Values...|A",
+    "de": "&Zustandsgrößen...|Z"
+  },
+  {
+    "key": "c0335",
+    "en": "Sets the quantities to be displayed.",
+    "de": "Stellt ein, welche Größen an den Anschlüssen bzw. Komponenten angezeigt werden."
+  },
+  {
+    "key": "c0336",
+    "en": "&Next Page",
+    "de": "&Nächste Seite"
+  },
+  {
+    "key": "c0337",
+    "en": "&Animation",
+    "de": "&Animation"
+  },
+  {
+    "key": "c0338",
+    "en": "Stops the running simulation and resets.",
+    "de": "Bricht die laufende Simulation ab und schaltet zurück zum Startbild."
+  },
+  {
+    "key": "c0339",
+    "en": "Jumps back to the starting page.",
+    "de": "Schaltet zurück zur Startseite."
+  },
+  {
+    "key": "c0340",
+    "en": "Moves to the next page.",
+    "de": "Schaltet weiter zur nächsten Seite."
+  },
+  {
+    "key": "c0341",
+    "en": "Protect Te&xt Components",
+    "de": "Te&xtkomponenten schützen"
+  },
+  {
+    "key": "c0342",
+    "en": "Enables or disables the editing of text components.",
+    "de": "Verhindert bzw. ermöglicht das Markieren, Verschieben, Löschen und Ändern von Textobjekten."
+  },
+  {
+    "key": "c0343",
+    "en": "Bitmap File",
+    "de": "Bitmap-Datei"
+  },
+  {
+    "key": "c0344",
+    "en": "Windows Meta File",
+    "de": "Windows Meta-Datei"
+  },
+  {
+    "key": "c0345",
+    "en": "Loading presentation...",
+    "de": "Präsentation laden..."
+  },
+  {
+    "key": "c0346",
+    "en": "&Display Flow Direction |D",
+    "de": "&Flussrichtung anzeigen|R"
+  },
+  {
+    "key": "c0347",
+    "en": "Displays or hides the flow direction indicators.",
+    "de": "Blendet die Pfeile zur Anzeige der Flussrichtung ein bzw. aus."
+  },
+  {
+    "key": "c0348",
+    "en": "Opens a topic related to pneumatics basics.",
+    "de": "Öffnet ein Thema zu den Pneumatik-Grundlagen."
+  },
+  {
+    "key": "c0349",
+    "en": "Opens a topic related to a working principle.",
+    "de": "Öffnet ein Thema zur Funktionsdarstellung."
+  },
+  {
+    "key": "c0350",
+    "en": "Opens an exercise.",
+    "de": "Öffnet eine Übung."
+  },
+  {
+    "key": "c0351",
+    "en": "Opens a saved or creates a new presentation.",
+    "de": "Öffnet eine gespeicherte Präsentation oder erstellt eine neue."
+  },
+  {
+    "key": "c0352",
+    "en": "Educational Film",
+    "de": "Lehrfilm"
+  },
+  {
+    "key": "c0353",
+    "en": "Educational &Film...",
+    "de": "&Lehrfilm..."
+  },
+  {
+    "key": "c0354",
+    "en": "Starts an educational film.",
+    "de": "Öffnet einen Lehrfilm."
+  },
+  {
+    "key": "c0356",
+    "en": "Please insert the FluidSIM Video CD.",
+    "de": "Bitte legen Sie die FluidSIM-Video-CD ein."
+  },
+  {
+    "key": "c0357",
+    "en": "Loading media playback...",
+    "de": "Medien-Wiedergabe starten..."
+  },
+  {
+    "key": "c0358",
+    "en": "&Topic Description",
+    "de": "&Themenbeschreibung"
+  },
+  {
+    "key": "c0359",
+    "en": "Displays the topic description.",
+    "de": "Zeigt die Beschreibung des Themas an."
+  },
+  {
+    "key": "c0360",
+    "en": "Memory capacity exceeded. |Quit other running applications.",
+    "de": "Die Zustandsberechnung kann nicht durchgeführt werden, |da nicht genügend Arbeitsspeicher verfügbar ist. |Schließen Sie andere Anwendungen oder |erhöhen Sie die Einstellung für den virtuellen Speicher."
+  },
+  {
+    "key": "c0361",
+    "en": "Large &Mouse Cursor|M",
+    "de": "Großer &Mauszeiger|M"
+  },
+  {
+    "key": "c0362",
+    "en": "Activates or deactivates the large mouse cursor.",
+    "de": "Schaltet den großen Mauszeiger für die Verwendung von Projektoren ein bzw. aus."
+  },
+  {
+    "key": "c0363",
+    "en": "&Help",
+    "de": "&Hilfe"
+  },
+  {
+    "key": "c0364",
+    "en": "Differential pressure",
+    "de": "Differenzdruck"
+  },
+  {
+    "key": "c0365",
+    "en": "This version is not registered. |Please repeat the installation procedure.",
+    "de": "Diese FluidSIM-Version ist nicht lizenziert. |Bitte führen Sie die Installation erneut durch."
+  },
+  {
+    "key": "c0366",
+    "en": "Necessary files not found. |Probably the working directory is not valid.",
+    "de": "FluidSIM kann die benötigten Dateien nicht finden. |Vermutlich ist das Arbeitsverzeichnis nicht korrekt gesetzt."
+  },
+  {
+    "key": "c0367",
+    "en": "In this demo version only the topic [1] is available.",
+    "de": "In der Demo-Version sind nur die Pneumatik-Grundlagen [1] verfügbar."
+  },
+  {
+    "key": "c0368",
+    "en": "In this demo version only the topic [39a] is available.",
+    "de": "In der Demo-Version ist nur die Funktionsdarstellung [39a] verfügbar."
+  },
+  {
+    "key": "c0369",
+    "en": "In this demo version only the exercise [90] is available.",
+    "de": "In der Demo-Version ist nur die Übung [90] verfügbar."
+  },
+  {
+    "key": "c0370",
+    "en": "In this demo version only the photo of the cylinder is available.",
+    "de": "In der Demo-Version ist nur das Foto des Zylinders verfügbar."
+  },
+  {
+    "key": "c0371",
+    "en": "FluidSIM is already running. |Please quit this instance before starting again.",
+    "de": "Es läuft bereits eine FluidSIM-Anwendung. |Bitte beenden Sie diese zuvor."
+  },
+  {
+    "key": "c0372",
+    "en": "Hydraulics &Basics...",
+    "de": "Hydraulik-&Grundlagen..."
+  },
+  {
+    "key": "c0373",
+    "en": "Hydraulics Basics",
+    "de": "Hydraulik-Grundlagen"
+  },
+  {
+    "key": "c0374",
+    "en": "Opens a topic related to hydraulics basics.",
+    "de": "Öffnet ein Thema zu den Hydraulik-Grundlagen."
+  },
+  {
+    "key": "c0375",
+    "en": "In this demo version only the topic [1] is available.",
+    "de": "In der Demo-Version sind nur die Hydraulik-Grundlagen [1] verfügbar."
+  },
+  {
+    "key": "c0376",
+    "en": "&Group|Ctrl+G",
+    "de": "&Gruppieren|Strg+G"
+  },
+  {
+    "key": "c0377",
+    "en": "U&ngroup",
+    "de": "Gruppe a&uflösen"
+  },
+  {
+    "key": "c0378",
+    "en": "&Undo: Group|Alt+Backspace",
+    "de": "&Rückgängig: Gruppieren|Alt+Rück"
+  },
+  {
+    "key": "c0379",
+    "en": "&Undo: Ungroup|Alt+Backspace",
+    "de": "&Rückgängig: Gruppe auflösen|Alt+Rück"
+  },
+  {
+    "key": "c0380",
+    "en": "&Redo: Group|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Gruppieren|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0381",
+    "en": "&Redo: Ungroup|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Gruppe auflösen|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0382",
+    "en": "Lines through connections.",
+    "de": "Es werden Anschlüsse von Leitungen durchquert."
+  },
+  {
+    "key": "c0383",
+    "en": "Write error on drive %c:|Disk full?",
+    "de": "Der Schreibversuch auf Laufwerk %c: ist fehlgeschlagen.|Vergewissern Sie sich, dass der Datenträger nicht voll oder schreibgeschützt ist."
+  },
+  {
+    "key": "c0384",
+    "en": "Loading DXF file...",
+    "de": "DXF-Datei laden..."
+  },
+  {
+    "key": "c0385",
+    "en": "De&fault Directory on Network",
+    "de": "Arbeitsverzeichnis auf &Netzlaufwerk"
+  },
+  {
+    "key": "c0386",
+    "en": "Defines the default directory for circuit diagrams and presentation files.",
+    "de": "Legt das voreingestellte Arbeitsverzeichnis für Schaltkreise und Präsentationen fest."
+  },
+  {
+    "key": "c0387",
+    "en": "FluidSIM Circuits",
+    "de": "FluidSIM-Schaltkreise"
+  },
+  {
+    "key": "c0388",
+    "en": "FluidSIM Presentations",
+    "de": "FluidSIM-Präsentationen"
+  },
+  {
+    "key": "c0389",
+    "en": "DXF Files",
+    "de": "DXF-Dateien"
+  },
+  {
+    "key": "c0390",
+    "en": "All Files",
+    "de": "Alle Dateien"
+  },
+  {
+    "key": "c0391",
+    "en": "Bitmap Files",
+    "de": "Bitmap-Dateien"
+  },
+  {
+    "key": "c0392",
+    "en": "Windows Meta Files",
+    "de": "Windows Meta-Dateien"
+  },
+  {
+    "key": "c0395",
+    "en": "Delete File",
+    "de": "Datei löschen"
+  },
+  {
+    "key": "c0396",
+    "en": "Export DXF File",
+    "de": "Datei im DXF-Format exportieren"
+  },
+  {
+    "key": "c0397",
+    "en": "Save File As",
+    "de": "Datei speichern unter"
+  },
+  {
+    "key": "c0398",
+    "en": "Open File",
+    "de": "Datei öffnen"
+  },
+  {
+    "key": "c0399",
+    "en": "S&ymbol Preview",
+    "de": "Sy&mbolübersicht"
+  },
+  {
+    "key": "c0400",
+    "en": "Displays all symbols' preview.",
+    "de": "Zeigt eine Übersicht der FluidSIM-Symbole auf dem Datenträger."
+  },
+  {
+    "key": "c0401",
+    "en": "Prop&erties...",
+    "de": "&Eigenschaften..."
+  },
+  {
+    "key": "c0402",
+    "en": "Brings up a dialog box with circuit properties.",
+    "de": "Stellt die Schaltkreiseigenschaften ein."
+  },
+  {
+    "key": "c0403",
+    "en": "&Password...",
+    "de": "&Passwortschutz..."
+  },
+  {
+    "key": "c0404",
+    "en": "Enable password protection for current circuit.",
+    "de": "Stellt den Passwortschutz für den Schaltkreis ein."
+  },
+  {
+    "key": "c0405",
+    "en": "&Circuit",
+    "de": "&Schaltkreis"
+  },
+  {
+    "key": "c0406",
+    "en": "&Library Preview",
+    "de": "Bibliot&heksübersicht"
+  },
+  {
+    "key": "c0407",
+    "en": "Displays all library's preview.",
+    "de": "Zeigt eine Übersicht der FluidSIM-Bibliotheksdateien auf dem Datenträger."
+  },
+  {
+    "key": "c0408",
+    "en": "&Generate Symbol Files",
+    "de": "&Symboldateien generieren"
+  },
+  {
+    "key": "c0409",
+    "en": "Generates symbol files of the current window's objects, and saves these files in the 'sym' directory.",
+    "de": "Erzeugt Symboldateien der Objekte des aktiven Fensters und speichert sie im 'sym'-Verzeichnis."
+  },
+  {
+    "key": "c0410",
+    "en": "Undoing Action...",
+    "de": "Aktion zurücknehmen..."
+  },
+  {
+    "key": "c0411",
+    "en": "Redoing Action...",
+    "de": "Aktion widerrufen..."
+  },
+  {
+    "key": "c0412",
+    "en": "Grouping Objects...",
+    "de": "Objekte gruppieren..."
+  },
+  {
+    "key": "c0413",
+    "en": "Ungrouping Objects...",
+    "de": "Gruppe auflösen..."
+  },
+  {
+    "key": "c0414",
+    "en": "Aligning Objects...",
+    "de": "Objekte ausrichten..."
+  },
+  {
+    "key": "c0415",
+    "en": "&Layers...",
+    "de": "Zeichen&ebenen...|E"
+  },
+  {
+    "key": "c0416",
+    "en": "Brings up a dialog box with layer properties.",
+    "de": "Legt die Zeichenebenen zum Anzeigen und Bearbeiten fest."
+  },
+  {
+    "key": "c0417",
+    "en": "&Drawing Size...",
+    "de": "&Zeichnungsgröße..."
+  },
+  {
+    "key": "c0418",
+    "en": "Brings up a dialog box where the drawing size can be entered.",
+    "de": "Öffnet einen Dialog zum Einstellen der Größe der Zeichenfläche."
+  },
+  {
+    "key": "c0419",
+    "en": "&Project",
+    "de": "&Projekt"
+  },
+  {
+    "key": "c0420",
+    "en": "&New...",
+    "de": "&Neu..."
+  },
+  {
+    "key": "c0421",
+    "en": "Open...",
+    "de": "Ö&ffnen..."
+  },
+  {
+    "key": "c0422",
+    "en": "FluidSIM Projects",
+    "de": "FluidSIM-Projekte"
+  },
+  {
+    "key": "c0423",
+    "en": "New Project",
+    "de": "Neues Projekt"
+  },
+  {
+    "key": "c0424",
+    "en": "Files",
+    "de": "&Dateien"
+  },
+  {
+    "key": "c0425",
+    "en": "Overviews",
+    "de": "Ü&bersichten"
+  },
+  {
+    "key": "c0426",
+    "en": "Open Project",
+    "de": "Projekt öffnen"
+  },
+  {
+    "key": "c0427",
+    "en": "Add current window",
+    "de": "Aktives Fenster hinzu&fügen"
+  },
+  {
+    "key": "c0428",
+    "en": "Delete current window",
+    "de": "Aktives Fenster en&tfernen"
+  },
+  {
+    "key": "c0429",
+    "en": "Project",
+    "de": "Projekt"
+  },
+  {
+    "key": "c0430",
+    "en": "&Undo: Resize|Alt+BackSpace",
+    "de": "&Rückgängig: Größe verändern|Alt+Rück"
+  },
+  {
+    "key": "c0431",
+    "en": "&Redo: Resize|Alt+Shift+BackSpace",
+    "de": "&Widerrufen: Größe verändern|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0432",
+    "en": "&Close|Ctrl+W",
+    "de": "S&chließen|Strg+W"
+  },
+  {
+    "key": "c0433",
+    "en": "Updating Menu...",
+    "de": "Menü aktualisieren..."
+  },
+  {
+    "key": "c0434",
+    "en": "Define Connection|F2",
+    "de": "Anschluss definieren|F2"
+  },
+  {
+    "key": "c0435",
+    "en": "&Undo: Define Connection|Alt+BackSpace",
+    "de": "&Rückgängig: Anschluss definieren|Alt+Rück"
+  },
+  {
+    "key": "c0436",
+    "en": "&Redo: Define Connection|Alt+Shift+BackSpace",
+    "de": "&Widerrufen: Anschluss definieren|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0437",
+    "en": "&Undo: Delete Connection|Alt+BackSpace",
+    "de": "&Rückgängig: Anschluss löschen|Alt+Rück"
+  },
+  {
+    "key": "c0438",
+    "en": "&Redo: Delete Connection|Alt+Shift+BackSpace",
+    "de": "&Widerrufen: Anschluss löschen|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0439",
+    "en": "Delete Connection",
+    "de": "Anschluss löschen"
+  },
+  {
+    "key": "c0440",
+    "en": "&Insert",
+    "de": "&Einfügen"
+  },
+  {
+    "key": "c0441",
+    "en": "Align",
+    "de": "Au&srichten"
+  },
+  {
+    "key": "c0442",
+    "en": "Top",
+    "de": "Oben"
+  },
+  {
+    "key": "c0443",
+    "en": "Vertically centered",
+    "de": "Vertikal zentriert"
+  },
+  {
+    "key": "c0444",
+    "en": "Bottom",
+    "de": "Unten"
+  },
+  {
+    "key": "c0445",
+    "en": "Left",
+    "de": "Links"
+  },
+  {
+    "key": "c0446",
+    "en": "Horizontally centered",
+    "de": "Horizontal zentriert"
+  },
+  {
+    "key": "c0447",
+    "en": "Right",
+    "de": "Rechts"
+  },
+  {
+    "key": "c0448",
+    "en": "Component features",
+    "de": "Komponentenattribute"
+  },
+  {
+    "key": "c0449",
+    "en": "To define a connection, click the end point of a line. Type ESC to abort.",
+    "de": "Klicken Sie auf das Ende einer Linie, um einen Anschluss zu definieren. Drücken Sie ESC, um abzubrechen."
+  },
+  {
+    "key": "c0450",
+    "en": "Component properties...",
+    "de": "Produkteigenschaften..."
+  },
+  {
+    "key": "c0451",
+    "en": "The symbol library | '%s' | could not be found.",
+    "de": "Die Symboldatei | '%s' | konnte nicht gefunden werden."
+  },
+  {
+    "key": "c0452",
+    "en": ">>",
+    "de": ">>"
+  },
+  {
+    "key": "c0453",
+    "en": "<<",
+    "de": "<<"
+  },
+  {
+    "key": "c0454",
+    "en": "The Festo product catalogue is not installed properly.",
+    "de": "Der Festo-Produktkatalog ist nicht korrekt installiert."
+  },
+  {
+    "key": "c0455",
+    "en": "Querying data base...",
+    "de": "Datenbankanfrage durchführen..."
+  },
+  {
+    "key": "c0456",
+    "en": "Parts list",
+    "de": "Stückliste"
+  },
+  {
+    "key": "c0457",
+    "en": "Feature",
+    "de": "Attribut"
+  },
+  {
+    "key": "c0458",
+    "en": "Value",
+    "de": "Wert"
+  },
+  {
+    "key": "c0459",
+    "en": "Position",
+    "de": "Position"
+  },
+  {
+    "key": "c0460",
+    "en": "Update parts lists automatically",
+    "de": "Stücklisten automatisch aktualisieren"
+  },
+  {
+    "key": "c0461",
+    "en": "Number",
+    "de": "Anzahl"
+  },
+  {
+    "key": "c0462",
+    "en": "An error occurred during the DXF import.",
+    "de": "Beim DXF-Import ist ein Fehler aufgetreten."
+  },
+  {
+    "key": "c0463",
+    "en": "The symbol cannot be found within the FESTO product catalogue.",
+    "de": "Das Symbol kann im Festo-Produktkatalog nicht gefunden werden."
+  },
+  {
+    "key": "c0464",
+    "en": "Part number",
+    "de": "Teilenummer"
+  },
+  {
+    "key": "c0465",
+    "en": "Show &Connection Descriptors|C",
+    "de": "Anschluss&bezeichnungen anzeigen|B"
+  },
+  {
+    "key": "c0466",
+    "en": "Groups the selected objects.",
+    "de": "Gruppiert die markierten Objekte."
+  },
+  {
+    "key": "c0467",
+    "en": "Ungroups selected groups.",
+    "de": "Löst die markierten Gruppen auf."
+  },
+  {
+    "key": "c0468",
+    "en": "Aligns the selected objects.",
+    "de": "Richtet die markierten Objekte aneinander aus."
+  },
+  {
+    "key": "c0469",
+    "en": "Defines a new component connection at the end point of the line.",
+    "de": "Definiert einen neuen Komponentenanschluss an einem Linienende."
+  },
+  {
+    "key": "c0470",
+    "en": "Deletes the selected component connection.",
+    "de": "Löscht den markierten Komponentenanschluss."
+  },
+  {
+    "key": "c0471",
+    "en": "Starts a new project.",
+    "de": "Erstellt ein neues Projekt."
+  },
+  {
+    "key": "c0472",
+    "en": "Opens an existing project.",
+    "de": "Öffnet ein gespeichertes Projekt."
+  },
+  {
+    "key": "c0473",
+    "en": "Closes the opened project.",
+    "de": "Schließt das geöffnete Projekt."
+  },
+  {
+    "key": "c0474",
+    "en": "Adds current window to the open project.",
+    "de": "Fügt das aktive Fenster dem geöffneten Projekt hinzu."
+  },
+  {
+    "key": "c0475",
+    "en": "Removes current window from the open project.",
+    "de": "Entfernt das aktive Fenster aus dem geöffneten Projekt."
+  },
+  {
+    "key": "c0476",
+    "en": "Brings up a dialog box with project properties.",
+    "de": "Stellt die Projekteigenschaften ein."
+  },
+  {
+    "key": "c0477",
+    "en": "Shows or hides the connection descriptors.",
+    "de": "Blendet die Anschlussbezeichnungen ein bzw. aus."
+  },
+  {
+    "key": "c0478",
+    "en": "Opens the product catalogue to choose a component from.",
+    "de": "Öffnet den Produktkatalog zur Auswahl einer Komponente."
+  },
+  {
+    "key": "c0479",
+    "en": "Updates the parts lists with each circuit modification.",
+    "de": "Aktualisiert die Stücklisten bei jeder Schaltkreisänderung."
+  },
+  {
+    "key": "c0480",
+    "en": "Designation",
+    "de": "Kennung"
+  },
+  {
+    "key": "c0481",
+    "en": "Parts List Export...",
+    "de": "S&tücklisten-Export..."
+  },
+  {
+    "key": "c0482",
+    "en": "Text files",
+    "de": "Textdateien"
+  },
+  {
+    "key": "c0483",
+    "en": "Export parts list as a text file",
+    "de": "Stückliste als Textdatei exportieren"
+  },
+  {
+    "key": "c0484",
+    "en": "<< <<",
+    "de": "<< <<"
+  },
+  {
+    "key": "c0485",
+    "en": "Mirror",
+    "de": "Spiegeln"
+  },
+  {
+    "key": "c0486",
+    "en": "Horizontally",
+    "de": "Horizontal"
+  },
+  {
+    "key": "c0487",
+    "en": "Vertically",
+    "de": "Vertikal"
+  },
+  {
+    "key": "c0488",
+    "en": "&Undo: Mirror|Alt+BackSpace",
+    "de": "&Rückgängig: Spiegeln|Alt+Rück"
+  },
+  {
+    "key": "c0489",
+    "en": "&Redo: Mirror|Alt+Shift+BackSpace",
+    "de": "&Widerrufen: Spiegeln|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0490",
+    "en": "Horizontally mirrors the selected objects.",
+    "de": "Spiegelt die markierten Objekte horizontal."
+  },
+  {
+    "key": "c0491",
+    "en": "Vertically mirrors the selected objects.",
+    "de": "Spiegelt die markierten Objekte vertikal."
+  },
+  {
+    "key": "c0492",
+    "en": "Product catalogue accessories...",
+    "de": "Zubehör aus Produktkatalog..."
+  },
+  {
+    "key": "c0493",
+    "en": "Opens the product catalogue to choose an accessory from.",
+    "de": "Öffnet den Produktkatalog zur Auswahl einer Zubehörartikels."
+  },
+  {
+    "key": "c0494",
+    "en": "Part number",
+    "de": "Teilenummer"
+  },
+  {
+    "key": "c0495",
+    "en": "Type",
+    "de": "Typ"
+  },
+  {
+    "key": "c0496",
+    "en": "Article Designation",
+    "de": "Artikelbenennung"
+  },
+  {
+    "key": "c0497",
+    "en": "Packing unit",
+    "de": "Verpackungseinheit"
+  },
+  {
+    "key": "c0498",
+    "en": "Unit of quantity",
+    "de": "Mengeneinheit"
+  },
+  {
+    "key": "c0499",
+    "en": "Price per PCS Price €",
+    "de": "Preis pro STK in EUR"
+  },
+  {
+    "key": "c0500",
+    "en": "Previously opened files",
+    "de": "Zuletzt geöffnete Dateien"
+  },
+  {
+    "key": "c0501",
+    "en": "Saves the parts list in a text file.",
+    "de": "Speichert die Stückliste als Text-Datei auf den Datenträger."
+  },
+  {
+    "key": "c0502",
+    "en": "Comment",
+    "de": "Bemerkung"
+  },
+  {
+    "key": "c0503",
+    "en": "$Version %s",
+    "de": "$Version %s"
+  },
+  {
+    "key": "c0504",
+    "en": "All rights reserved.||Copyright by Festo and Art Systems. Please refer to the Online Help for details.",
+    "de": "Alle Rechte vorbehalten||Dieses Programm ist urheberrechtlich geschützt. Lesen Sie hierzu die Online-Hilfe."
+  },
+  {
+    "key": "c0505",
+    "en": "Width",
+    "de": "Breite"
+  },
+  {
+    "key": "c0506",
+    "en": "Height",
+    "de": "Höhe"
+  },
+  {
+    "key": "c0507",
+    "en": "User File...",
+    "de": "Benutzerdatei..."
+  },
+  {
+    "key": "c0508",
+    "en": "Multimedia Files",
+    "de": "Multimedia-Dateien"
+  },
+  {
+    "key": "c0509",
+    "en": "Objects outside the drawing area.",
+    "de": "Es liegen Objekte außerhalb der Zeichenfläche."
+  },
+  {
+    "key": "c0510",
+    "en": "DDE Connection...",
+    "de": "DDE-&Verbindung..."
+  },
+  {
+    "key": "c0511",
+    "en": "Brings up a dialog box with DDE options.",
+    "de": "Stellt die Optionen für die DDE-Verbindungen ein."
+  },
+  {
+    "key": "c0512",
+    "en": "Scale Factor",
+    "de": "Skalierung"
+  },
+  {
+    "key": "c0513",
+    "en": "DXF &Import...",
+    "de": "DXF-&Import..."
+  },
+  {
+    "key": "c0514",
+    "en": "Opens a saved DXF file.",
+    "de": "Importiert eine Datei im DXF-Format."
+  },
+  {
+    "key": "c0515",
+    "en": "Frequently Asked Questions",
+    "de": "Häufig gestellte Fragen"
+  },
+  {
+    "key": "c0516",
+    "en": "Tips on Using FluidSIM",
+    "de": "Tipps und Tricks"
+  },
+  {
+    "key": "c0517",
+    "en": "&Undo: Configure way valve|Alt+Backspace",
+    "de": "&Rückgängig: Ventil konfigurieren|Alt+Rück"
+  },
+  {
+    "key": "c0518",
+    "en": "&Redo: Configure way valve|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Ventil konfigurieren|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0519",
+    "en": "&Undo: Initial position|Alt+Backspace",
+    "de": "&Rückgängig: Initialposition|Alt+Rück"
+  },
+  {
+    "key": "c0520",
+    "en": "&Redo: Initial position|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Initialposition|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0521",
+    "en": "&Undo: Attach exhaust|Alt+Backspace",
+    "de": "&Rückgängig: Schalldämpfer|Alt+Rück"
+  },
+  {
+    "key": "c0522",
+    "en": "&Redo: Attach exhaust|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Schalldämpfer|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0523",
+    "en": "&Window List...",
+    "de": "&Fensterliste..."
+  },
+  {
+    "key": "c0524",
+    "en": "Brings up a dialog box with currently opened windows.",
+    "de": "Öffnet eine Übersicht mit allen derzeit geöffneten Fenstern."
+  },
+  {
+    "key": "c0533",
+    "en": "&Hierarchical View",
+    "de": "&Hierarchische Darstellung"
+  },
+  {
+    "key": "c0534",
+    "en": "Displays the component library in its hierarchical view.",
+    "de": "Zeigt die Komponentenbibliothek in der hierarchischen Darstellung."
+  },
+  {
+    "key": "c0535",
+    "en": "&Total View",
+    "de": "&Gesamtübersicht"
+  },
+  {
+    "key": "c0536",
+    "en": "Displays the component library in its total view.",
+    "de": "Zeigt die Komponentenbibliothek in der Gesamtübersicht."
+  },
+  {
+    "key": "c0537",
+    "en": "&FluidSIM Version 2",
+    "de": "&FluidSIM Version 2"
+  },
+  {
+    "key": "c0538",
+    "en": "Displays only components from FluidSIM Version 2.",
+    "de": "Zeigt nur die Komponenten der FluidSIM-Version 2."
+  },
+  {
+    "key": "c0539",
+    "en": "&Library",
+    "de": "Bib&liothek"
+  },
+  {
+    "key": "c0540",
+    "en": "Component library - Hierarchical view",
+    "de": "Komponentenbibliothek - Hierarchische Darstellung"
+  },
+  {
+    "key": "c0541",
+    "en": "Component library - Total view",
+    "de": "Komponentenbibliothek - Gesamtübersicht"
+  },
+  {
+    "key": "c0542",
+    "en": "Component library - FluidSIM version 2",
+    "de": "Komponentenbibliothek - FluidSIM Version 2"
+  },
+  {
+    "key": "c0543",
+    "en": "Sort Symbols alphabetically",
+    "de": "Symbole alphabetisch sortieren"
+  },
+  {
+    "key": "c0544",
+    "en": "Arranges symbols of current window alphabetically.",
+    "de": "Ordnet die Symbole des Übersichtsfensters alphabetisch an."
+  },
+  {
+    "key": "c0545",
+    "en": "&Delete",
+    "de": "&Löschen"
+  },
+  {
+    "key": "c0546",
+    "en": "Irrevocably removes the component library and its contents.",
+    "de": "Löscht die Komponentenbibliothek und die zugehörigen Symboldateien."
+  },
+  {
+    "key": "c0547",
+    "en": "&Rename...",
+    "de": "&Umbenennen..."
+  },
+  {
+    "key": "c0548",
+    "en": "Renames the component library.",
+    "de": "Benennt die Komponentenbibliothek um."
+  },
+  {
+    "key": "c0549",
+    "en": "Removing library...",
+    "de": "Bibliothek löschen..."
+  },
+  {
+    "key": "c0550",
+    "en": "Delete library | '%s' ?",
+    "de": "Möchten Sie die Komponentenbibliothek | '%s' |löschen?"
+  },
+  {
+    "key": "c0551",
+    "en": "Piston area",
+    "de": "Kolbenfläche"
+  },
+  {
+    "key": "c0552",
+    "en": "Ring area",
+    "de": "Ringfläche"
+  },
+  {
+    "key": "c0553",
+    "en": "Intermediate Position",
+    "de": "Zwischenstellung"
+  },
+  {
+    "key": "c0554",
+    "en": "&Undo: Define label|Alt+Backspace",
+    "de": "&Rückgängig: Marke setzen|Alt+Rück"
+  },
+  {
+    "key": "c0555",
+    "en": "&Redo: Define label|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Marke setzen|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0556",
+    "en": "&Undo: Change parameters|Alt+Backspace",
+    "de": "&Rückgängig: Parameter ändern|Alt+Rück"
+  },
+  {
+    "key": "c0557",
+    "en": "&Redo: Change parameters|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Parameter ändern|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0558",
+    "en": "90°",
+    "de": "90°"
+  },
+  {
+    "key": "c0559",
+    "en": "180°",
+    "de": "180°"
+  },
+  {
+    "key": "c0560",
+    "en": "270°",
+    "de": "270°"
+  },
+  {
+    "key": "c0561",
+    "en": "&Presentations",
+    "de": "&Präsentationen"
+  },
+  {
+    "key": "c0562",
+    "en": "Start",
+    "de": "Anfang"
+  },
+  {
+    "key": "c0563",
+    "en": "End",
+    "de": "Ende"
+  },
+  {
+    "key": "c0564",
+    "en": "&Undo: Arrange Symbols|Alt+Backspace",
+    "de": "&Rückgängig: Symbole anordnen|Alt+Rück"
+  },
+  {
+    "key": "c0565",
+    "en": "&Redo: Arrange Symbols|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Symbole anordnen|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0566",
+    "en": "New symbol...",
+    "de": "Neues Symbol..."
+  },
+  {
+    "key": "c0567",
+    "en": "New circuit diagram...",
+    "de": "Neuer Schaltkreis..."
+  },
+  {
+    "key": "c0568",
+    "en": "Open",
+    "de": "Öffnen"
+  },
+  {
+    "key": "c0569",
+    "en": "Creates a new file.",
+    "de": "Erstellt eine neue Datei."
+  },
+  {
+    "key": "c0570",
+    "en": "Opens the file under the mouse pointer.",
+    "de": "Öffnet die Datei unter dem Mauszeiger."
+  },
+  {
+    "key": "c0571",
+    "en": "Creates a new component library.",
+    "de": "Erstellt eine neue Komponentenbibliothek."
+  },
+  {
+    "key": "c0572",
+    "en": "The circuit diagram |%s| was in processing when FluidSIM wasn't ended correctly.||Would you like to restore the circuit window?",
+    "de": "Der Schaltkreis|%s|befand sich in Bearbeitung, als FluidSIM nicht ordnungsgemäß beendet wurde.||Möchten Sie diesen wiederherstellen?"
+  },
+  {
+    "key": "c0573",
+    "en": "This FluidSIM Update is not registered.||Please execute the update program again.|Ensure that your individual registration key is entered correctly.",
+    "de": "Dieses FluidSIM-Update ist nicht lizenziert.||Bitte führen Sie die Aktualisierung erneut durch und stellen Sie sicher,|dass Sie Ihren individuellen Registrierschlüssel korrekt eingeben."
+  },
+  {
+    "key": "c0574",
+    "en": "La&bels...",
+    "de": "Marke&n..."
+  },
+  {
+    "key": "c0575",
+    "en": "Brings up a dialog box with label options.",
+    "de": "Stellt die Darstellung für die Marken ein."
+  },
+  {
+    "key": "c0576",
+    "en": "$Student version %s",
+    "de": "$Studentenversion %s"
+  },
+  {
+    "key": "c0577",
+    "en": "$Demo version %s",
+    "de": "$Demoversion %s"
+  },
+  {
+    "key": "c0578",
+    "en": "Pneumatics",
+    "de": "Pneumatik"
+  },
+  {
+    "key": "c0579",
+    "en": "Hydraulics",
+    "de": "Hydraulik"
+  },
+  {
+    "key": "c0580",
+    "en": "&Find Component...|F3",
+    "de": "Komponente &suchen...|F3"
+  },
+  {
+    "key": "c0581",
+    "en": "Brings up a dialog box for searching components by keyword-search.",
+    "de": "Öffnet einen Dialog zur textuellen Suche von Komponenten."
+  },
+  {
+    "key": "c0582",
+    "en": "E&xtended Presentation...",
+    "de": "Er&weiterte Präsentation..."
+  },
+  {
+    "key": "c0583",
+    "en": "Opens a saved PowerPoint presentation.",
+    "de": "Öffnet eine gespeicherte Präsentation im PowerPoint-Format."
+  },
+  {
+    "key": "c0584",
+    "en": "Presentation (PowerPoint file)",
+    "de": "Präsentation im PowerPoint-Format"
+  },
+  {
+    "key": "c0585",
+    "en": "PowerPoint Presentation",
+    "de": "PowerPoint-Präsentation"
+  },
+  {
+    "key": "c0586",
+    "en": "Simulation aborted. |The current parameter settings led to an inconsistent system.",
+    "de": "Die Simulation wurde abgebrochen. | |Die aktuelle Parameterbelegung führte |zu einem inkonsistenten System."
+  },
+  {
+    "key": "c0587",
+    "en": "Simulation aborted. |A short-circuit was detected in an electrical circuit.",
+    "de": "Die Simulation wurde abgebrochen. |Es wurde ein Kurzschluss in einem |elektrischen Schaltkreis entdeckt."
+  },
+  {
+    "key": "c0588",
+    "en": "Simulation aborted. |The circuit is too large.",
+    "de": "Die Simulation wurde abgebrochen. |Der Schaltplan ist zu groß für die Simulation."
+  },
+  {
+    "key": "c0589",
+    "en": "New View",
+    "de": "Neue Ansicht"
+  },
+  {
+    "key": "c0590",
+    "en": "Opens a new window with another view of the current cuircut.",
+    "de": "Öffnet ein neues Fenster mit einer weiteren Ansicht des Schaltkreises."
+  },
+  {
+    "key": "c0591",
+    "en": "Pos",
+    "de": "lfd. Nr."
+  },
+  {
+    "key": "c0592",
+    "en": "Closes the opened window.",
+    "de": "Schließt das aktive Fenster."
+  },
+  {
+    "key": "c0593",
+    "en": "This circuit exceeds the number of electrical components|for a simulation with the FluidSIM Student Version.",
+    "de": "Der Schaltkreis kann mit der Studentenversion nicht simuliert werden,|weil er zu viele elektrische Komponenten enthält."
+  },
+  {
+    "key": "c0594",
+    "en": "This circuit exceeds the number of pneumatic components|for a simulation with the FluidSIM Student Version.",
+    "de": "Der Schaltkreis kann mit der Studentenversion nicht simuliert werden,|weil er zu viele pneumatische Komponenten enthält."
+  },
+  {
+    "key": "c0595",
+    "en": "This circuit exceeds the number of hydraulic components|for a simulation with the FluidSIM Student Version.",
+    "de": "Der Schaltkreis kann mit der Studentenversion nicht simuliert werden,|weil er zu viele hydraulische Komponenten enthält."
+  },
+  {
+    "key": "c0596",
+    "en": "This circuit contains more than two cylinders and|cannot be simulated with the FluidSIM Student Version.",
+    "de": "Der Schaltkreis kann mit der Studentenversion nicht simuliert werden,|weil er mehr als zwei Zylinder enthält."
+  },
+  {
+    "key": "c0597",
+    "en": "No DXF files can be imported with the FluidSIM Student Version.",
+    "de": "Die Studentenversion kann keine DXF-Dateien importieren."
+  },
+  {
+    "key": "c0598",
+    "en": "This circuit cannot be simulated with the FluidSIM Student Version|since it contains components from the FluidSIM Full Version.",
+    "de": "Der Schaltkreis kann mit der Studentenversion nicht simuliert werden,|weil er Komponenten enthält, die nur von der Vollversion unterstützt werden."
+  },
+  {
+    "key": "c0599",
+    "en": "Presentation files cannot be opened with the FluidSIM Student Version.",
+    "de": "Die Studentenversion kann keine Präsentationsdateien öffnen."
+  },
+  {
+    "key": "c0600",
+    "en": "FluidSIM Student Version",
+    "de": "FluidSIM Studentenversion"
+  },
+  {
+    "key": "c0601",
+    "en": "About the FluidSIM Full Version...",
+    "de": "Informationen zur &Vollversion..."
+  },
+  {
+    "key": "c0602",
+    "en": "Shows information on the FluidSIM Full Version.",
+    "de": "Zeigt Informationen zur Vollversion von FluidSIM."
+  },
+  {
+    "key": "c0603",
+    "en": "FluidSIM could not be registered because your product ID|has already been used for a different computer.|Please contact Festo under the phone number %s.",
+    "de": "FluidSIM konnte nicht aktiviert werden, weil Ihre Produkt-ID bereits für einen anderen PC verwendet wurde.|Bitte wenden Sie sich an Festo Didactic unter der Telefonnummer|%s."
+  },
+  {
+    "key": "c0604",
+    "en": "FluidSIM could not be registered because your product ID is not valid.|Please try again and ensure that you enter the product ID correctly.",
+    "de": "FluidSIM konnte nicht aktiviert werden, weil Ihre Produkt-ID ungültig ist.|Bitte installieren Sie FluidSIM erneut und stellen Sie sicher, dass Sie die Zahlenreihe korrekt eingeben."
+  },
+  {
+    "key": "c0605",
+    "en": "FluidSIM could not be registered.|Please make sure that internet access is available.",
+    "de": "FluidSIM konnte nicht aktiviert werden.|Bitte stellen Sie sicher, dass eine Internetverbindung besteht."
+  },
+  {
+    "key": "c0606",
+    "en": "+49 700 37347242",
+    "de": "0 800 3734724258 (innerhalb Deutschlands) oder|+49 700 3734724258 (aus allen anderen Ländern)"
+  },
+  {
+    "key": "c0607",
+    "en": "Please enter your individual activation code.",
+    "de": "Bitte geben Sie Ihren individuellen Aktivierungscode ein."
+  },
+  {
+    "key": "c0608",
+    "en": "&TIFF Export...",
+    "de": "&TIFF-Export..."
+  },
+  {
+    "key": "c0609",
+    "en": "TIFF Files",
+    "de": "TIFF-Dateien"
+  },
+  {
+    "key": "c0610",
+    "en": "Export TIFF File",
+    "de": "Datei im TIFF-Format exportieren"
+  },
+  {
+    "key": "c0611",
+    "en": "Cannot save TIFF file.",
+    "de": "TIFF-Datei konnte nicht gespeichert werden."
+  },
+  {
+    "key": "c0612",
+    "en": "Resolution",
+    "de": "Auflösung"
+  },
+  {
+    "key": "c0613",
+    "en": "Display Line Width|L",
+    "de": "Linienstärke anzeigen|L"
+  },
+  {
+    "key": "c0614",
+    "en": "Displays the line widths as they are used when printing.",
+    "de": "Zeigt die Linienstärken an, wie sie beim Drucken verwendet werden."
+  },
+  {
+    "key": "c0615",
+    "en": "Compacting project file...",
+    "de": "Projektdatei archivieren..."
+  },
+  {
+    "key": "c0616",
+    "en": "Unpacking project file...",
+    "de": "Projektdatei entpacken..."
+  },
+  {
+    "key": "c0617",
+    "en": "Saves the circuit in a TIFF file.",
+    "de": "Speichert den Schaltkreis als TIFF-Datei auf den Datenträger."
+  },
+  {
+    "key": "c0618",
+    "en": "Quick search...",
+    "de": "Direktsuche..."
+  },
+  {
+    "key": "c0619",
+    "en": "Order list...",
+    "de": "Bestellliste..."
+  },
+  {
+    "key": "c0620",
+    "en": "All symbols",
+    "de": "Alle Symbole"
+  },
+  {
+    "key": "c0621",
+    "en": "Frequently used symbols",
+    "de": "Häufig verwendete Symbole"
+  },
+  {
+    "key": "c0622",
+    "en": "Circuit diagrams",
+    "de": "Schaltkreise"
+  },
+  {
+    "key": "c0623",
+    "en": "Component libraries",
+    "de": "Bibliotheken"
+  },
+  {
+    "key": "c0624",
+    "en": "Search symbol description...|F3",
+    "de": "Symbolbezeichnung &suchen...|F3"
+  },
+  {
+    "key": "c0625",
+    "en": "From product catalogue",
+    "de": "Aus Produktkatalog"
+  },
+  {
+    "key": "c0626",
+    "en": "Product catalogue...",
+    "de": "Produktkatalog..."
+  },
+  {
+    "key": "c0627",
+    "en": "Brings up a dialog box with options concerning the import of symbols from the product catalogue.",
+    "de": "Stellt die Optionen für den Import aus dem Produktkatalog ein."
+  },
+  {
+    "key": "c0628",
+    "en": "Inside the logic module only digital components can be used.",
+    "de": "Innerhalb des Digital-Moduls können nur Digitalkomponenten verwendet werden."
+  },
+  {
+    "key": "c0629",
+    "en": "&Undo: Edit logic module|Alt+Backspace",
+    "de": "&Rückgängig: Digital-Modul bearbeiten|Alt+Rück"
+  },
+  {
+    "key": "c0630",
+    "en": "&Redo: Edit logic module|Alt+Shift+Backspace",
+    "de": "&Widerrufen: Digital-Modul bearbeiten|Alt+Umschalt+Rück"
+  },
+  {
+    "key": "c0631",
+    "en": "Simulation aborted. |A short-circuit was detected in a digital circuit.",
+    "de": "Die Simulation wurde abgebrochen. |Es wurde ein Kurzschluss in einem |digitalen Schaltkreis entdeckt."
+  },
+  {
+    "key": "c0632",
+    "en": "Your internet browser could not be run.|Please restart FluidSIM and choose the activation option via phone.",
+    "de": "Der Internetbrowser konnte nicht gestartet werden.|Bitte starten Sie FluidSIM neu und wählen Sie die telefonische Aktivierung."
+  },
+  {
+    "key": "c0633",
+    "en": "Please enter your individual activation code.",
+    "de": "Bitte geben Sie Ihren individuellen Aktivierungscode ein."
+  },
+  {
+    "key": "c0634",
+    "en": "FluidSIM could not be activated because your activation code is not valid.|Please make sure to correctly enter your key.",
+    "de": "FluidSIM konnte nicht aktiviert werden, weil Ihr Aktivierungscode ungültig ist.|Bitte stellen Sie sicher, dass Sie die Zahlenreihe korrekt eingeben."
+  },
+  {
+    "key": "c0635",
+    "en": "Please establish an internet connection now.|Wait until the connection is established and press the \"Next >>\" button.",
+    "de": "Bitte stellen Sie jetzt eine Internetverbindung her.|Warten Sie, bis die Verbindung aufgebaut ist und klicken Sie dann auf \"Weiter >>\""
+  },
+  {
+    "key": "c0636",
+    "en": "Please enter the last 4 digits of your product ID.|(The product ID is printed on your installation media.)",
+    "de": "Bitte geben Sie die letzten 4 Ziffern Ihrer Produkt-ID ein.|(Die Produkt-ID ist auf dem Installationsmedium aufgedruckt."
+  },
+  {
+    "key": "c0637",
+    "en": "FluidSIM is not installed for the user currently logged in.|Please repeat the installation procedure and select the option \"Install for all users\".",
+    "de": "FluidSIM ist für den zurzeit angemeldeten Benutzer nicht eingerichtet.|Bitte wiederholen Sie die Installation und wählen Sie die Option \"Für alle Benutzer installieren\"."
+  },
+  {
+    "key": "c0638",
+    "en": "Display &current path numbering and switching elements table|N",
+    "de": "&Strompfadnummerierung und Schaltgliedertabellen anzeigen|N"
+  },
+  {
+    "key": "c0639",
+    "en": "Displays or hides the current path numbering and the switching elements table in electrical circuits.",
+    "de": "Blendet die Strompfadnummerierung und die Schaltgliedertabelle der elektrischen Schaltkreise ein bzw. aus."
+  },
+  {
+    "key": "c0640",
+    "en": "EasyPort/OPC/DDE Connection...",
+    "de": "EasyPort/OPC/DDE-&Verbindung..."
+  },
+  {
+    "key": "c0641",
+    "en": "Brings up a dialog box with EasyPort, OPC and DDE options, respectively.",
+    "de": "Stellt die Optionen für die EasyPort-, OPC- bzw. DDE-Verbindungen ein."
+  },
+  {
+    "key": "c0642",
+    "en": "In order to configure input/output components,|either EasyPort, OPC or DDE remote control must be enabled in the \"options\" menu.",
+    "de": "Um die Ein-/Ausgabekomponenten konfigurieren zu können,|muss im Menü \"Optionen\" die EasyPort-, OPC- oder DDE-Verbindung freigegeben werden."
+  },
+  {
+    "key": "c0643",
+    "en": "FluidSIM has already been activated for another PC.|If you continue now, you will not be able to reinstall the software on the original computer.|Are you sure that you want to transfer the license to the current PC?",
+    "de": "FluidSIM ist bereits für einen anderen PC aktiviert worden.|Wenn Sie jetzt fortfahren, können Sie die Software|nicht mehr auf dem ursprünglichen Computer installieren.|Sind Sie sicher, dass Sie die Lizenz auf den aktuellen PC übertragen möchten?"
+  },
+  {
+    "key": "c0644",
+    "en": "Display counter values and delay times|T",
+    "de": "Zählerwerte und Verzögerungszeiten anzeigen|C"
+  },
+  {
+    "key": "c0645",
+    "en": "Displays or hides the current values of components with counting and delay behavior.",
+    "de": "Blendet die aktuellen Werte an Verzögerungselementen und Zählerkomponenten ein bzw. aus."
+  },
+  {
+    "key": "c0646",
+    "en": "There are open input ports at AND, NAND, or NOT components.",
+    "de": "Es sind offene Eingänge an AND-, NAND- oder NOT-Komponenten vorhanden."
+  },
+  {
+    "key": "c0647",
+    "en": "FluidSIM will set these ports to \"Hi\" automatically.|This behavior can be disabled in the \"Options/Simulation\" dialog.",
+    "de": "FluidSIM setzt diese Anschlüsse automatisch auf \"Hi\".|Sie können diese Automatik unter \"Optionen/Simulation\" abschalten."
+  },
+  {
+    "key": "c0648",
+    "en": "FluidSIM will set these ports to \"Hi\"|if the respective option in the \"Options/Simulation\" dialog is enabled.",
+    "de": "FluidSIM kann diese Anschlüsse automatisch auf \"Hi\" setzen.|Wenn Sie das wünschen, schalten Sie die Automatik unter \"Optionen/Simulation\" ein."
+  },
+  {
+    "key": "c0649",
+    "en": "Moreover, the display of this message can be disabled in the same dialog.",
+    "de": "Dort können Sie auch diese Meldung abstellen."
+  },
+  {
+    "key": "c0650",
+    "en": "Pulses",
+    "de": "Impulse"
+  },
+  {
+    "key": "c0651",
+    "en": "Pulses/sec.",
+    "de": "Impulse/Sek"
+  },
+  {
+    "key": "c0652",
+    "en": "Search for FluidSIM updates in the internet...",
+    "de": "FluidSIM-Update im Internet suchen..."
+  },
+  {
+    "key": "c0653",
+    "en": "Checks if there are any FluidSIM updates available.",
+    "de": "Ermittelt, ob eine neuere FluidSIM-Version im Internet verfügbar ist."
+  },
+  {
+    "key": "c0654",
+    "en": "My Files",
+    "de": "Eigene Dateien"
+  },
+  {
+    "key": "c0655",
+    "en": "Common Files",
+    "de": "Gemeinsame Dateien"
+  },
+  {
+    "key": "c0656",
+    "en": "Folder View",
+    "de": "Ordneransicht"
+  },
+  {
+    "key": "c0657",
+    "en": "Displays the overview window with folder icons.",
+    "de": "Stellt die Übersichtsfenster mit Ordnersymbolen dar."
+  },
+  {
+    "key": "c0658",
+    "en": "The value for '%s' you have entered is not within its valid bounds.|Thus, it has been set to the minimal possible value %lg %s.",
+    "de": "Der eingegebene Wert für '%s' ist außerhab des zulässigen Bereiches|und wird daher auf den minimal möglichen Wert %lg %s gesetzt."
+  },
+  {
+    "key": "c0659",
+    "en": "The value for '%s' you have entered is not within its valid bounds.|Thus, it has been set to the maximal possible value %lg %s.",
+    "de": "Der eingegebene Wert für '%s' ist außerhab des zulässigen Bereiches|und wird daher auf den maximal möglichen Wert %lg %s gesetzt."
+  },
+  {
+    "key": "c0660",
+    "en": "Position Begin",
+    "de": "Position Anfang"
+  },
+  {
+    "key": "c0661",
+    "en": "Position End",
+    "de": "Position Ende"
+  },
+  {
+    "key": "c0662",
+    "en": "Voltage",
+    "de": "Spannung"
+  },
+  {
+    "key": "c0663",
+    "en": "Resistance",
+    "de": "Widerstand"
+  },
+  {
+    "key": "c0664",
+    "en": "Quantity value",
+    "de": "Zustandsgröße"
+  },
+  {
+    "key": "c0665",
+    "en": "Pressure",
+    "de": "Druck"
+  },
+  {
+    "key": "c0666",
+    "en": "Position",
+    "de": "Weg"
+  },
+  {
+    "key": "c0667",
+    "en": "Velocity",
+    "de": "Geschwindigkeit"
+  },
+  {
+    "key": "c0668",
+    "en": "Acceleration",
+    "de": "Beschleunigung"
+  },
+  {
+    "key": "c0669",
+    "en": "Force",
+    "de": "Kraft"
+  },
+  {
+    "key": "c0670",
+    "en": "Voltage",
+    "de": "Spannung"
+  },
+  {
+    "key": "c0671",
+    "en": "Position",
+    "de": "Stellung"
+  },
+  {
+    "key": "c0672",
+    "en": "Time",
+    "de": "Zeit"
+  },
+  {
+    "key": "c0673",
+    "en": "Real-time",
+    "de": "Echtzeit"
+  },
+  {
+    "key": "c0674",
+    "en": "'%s' is not a valid picture file.",
+    "de": "'%s' ist keine gültige Bilddatei."
+  },
+  {
+    "key": "c0675",
+    "en": "Current",
+    "de": "Stromstärke"
+  },
+  {
+    "key": "c0676",
+    "en": "Reload attributes from product catalogue",
+    "de": "Attribute aus Produktkatalog neu laden"
+  },
+  {
+    "key": "c0677",
+    "en": "Conversion has been done successfully.",
+    "de": "Die Konvertierung ist beendet."
+  },
+  {
+    "key": "c0678",
+    "en": "This circuit diagram includes valves of older FluidSIM Versions.|For compatibility reasons pilot control is ignored.",
+    "de": "Der Schaltkreis enthält Ventile von einer älteren FluidSIM-Version.|Aus Gründen der Kompatibilität wird bei diesen Ventilen die Vorsteuerung nicht berücksichtigt."
+  },
+  {
+    "key": "c0679",
+    "en": "Replace the affected valves by new symbols from the component library, if necessary.",
+    "de": "Ersetzen Sie die betreffenden Ventile ggf. durch neue aus der Komponentenbibliothek."
+  },
+  {
+    "key": "c0680",
+    "en": "Terminal assignment diagram",
+    "de": "Klemmenbelegungsliste"
+  },
+  {
+    "key": "c0681",
+    "en": "Terminal assignment diagram...",
+    "de": "Klemmenbelegungsliste..."
+  },
+  {
+    "key": "c0682",
+    "en": "Brings up a dialog box with terminal assignment options.",
+    "de": "Stellt die Optionen für die Klemmenbelegungslisten ein."
+  },
+  {
+    "key": "c0683",
+    "en": "Short circuit detected.",
+    "de": "Es wurde ein Kurzschluss entdeckt."
+  },
+  {
+    "key": "c0684",
+    "en": "Two digital outputs are connected to each other.",
+    "de": "Es sind zwei digitale Ausgänge miteinander verbunden."
+  },
+  {
+    "key": "c0685",
+    "en": "Digital loop detected.|A buffer or an output has to be connected in series.",
+    "de": "Es ist eine Schleife im digitalen Schaltkreis vorhanden.|Setzen Sie einen Merker oder einen Ausgang dazwischen."
+  },
+  {
+    "key": "c0686",
+    "en": "Critical vapor pressure detected. This could lead to cavitation.|The affected lines are highlighted.",
+    "de": "Der Druck in einer Leitung ist unter den Dampfdruck gefallen. Dies führt zu Kavitation.|Die betreffenden Leitungen sind farblich markiert."
+  },
+  {
+    "key": "c0687",
+    "en": "If you do not want this message to come up anymore,|the option can be disabled in the \"Options/Simulation\" dialog.",
+    "de": "Wenn Sie diese Warnung künftig nicht mehr erhalten möchten,|schalten Sie die Option unter \"Optionen/Simulation\" aus."
+  },
+  {
+    "key": "c0688",
+    "en": "The symbol library in '%s' has been updated.|Do you want to overwrite your files in '%s' with the new ones?",
+    "de": "Die Symbolbibliothek in '%s' wurde aktualisiert.|Möchten Sie Ihre Symbole in '%s' mit diesen überschreiben?"
+  },
+  {
+    "key": "c0689",
+    "en": "At least one EasyPort Hardware could not be initialized.|Please check the settings of the serial port as well as the module number.",
+    "de": "Es konnte mindestens eine EasyPort-Hardware nicht initialisiert werden.|Prüfen Sie die Einstellungen der seriellen Schnittstelle und der Modul-Nummer."
+  },
+  {
+    "key": "c0690",
+    "en": "Scanning serial ports.",
+    "de": "Serielle Schnittstellen werden abgefragt."
+  },
+  {
+    "key": "c0691",
+    "en": "Please wait...",
+    "de": "Bitte warten Sie..."
+  },
+  {
+    "key": "c0692",
+    "en": "The selected serial port is occupied by a different circuit.|Please stop simulation or choose an EasyPort connected to a different COM port.",
+    "de": "Die gewählte serielle Schnittstelle wird bereits von einem anderen Schaltkreis verwendet.|Beenden Sie die laufende Simulation oder wählen Sie einen EasyPort an einer anderen Schnittstelle."
+  },
+  {
+    "key": "c0693",
+    "en": "Tutorial \"Simulating with FluidSIM\"",
+    "de": "Lernprogramm \"Simulieren mit FluidSIM\""
+  },
+  {
+    "key": "c0694",
+    "en": "Didactics Material",
+    "de": "Lehrmaterial"
+  },
+  {
+    "key": "c0695",
+    "en": "No match",
+    "de": "Keine Übereinstimmung"
+  },
+  {
+    "key": "c0696",
+    "en": "Too many matches",
+    "de": "Zu viele Übereinstimmungen"
+  },
+  {
+    "key": "c0697",
+    "en": "Brings up the tutorial \"Simulating with FluidSIM\".",
+    "de": "Öffnet das Lernprogramm \"Simulieren mit FluidSIM\"."
+  },
+  {
+    "key": "c0698",
+    "en": "Brings up the component library reference.",
+    "de": "Öffnet die Referenz der Komponentenbibliothek."
+  },
+  {
+    "key": "c0699",
+    "en": "Brings up the didactics material overview.",
+    "de": "Öffnet die Übersicht über das Lehrmaterial."
+  },
+  {
+    "key": "c0700",
+    "en": "Cross-reference not found.",
+    "de": "Querverweis nicht gefunden."
+  },
+  {
+    "key": "c0701",
+    "en": "Display Snap Radius",
+    "de": "Anschluss-Fangradius anzeigen"
+  },
+  {
+    "key": "c0702",
+    "en": "Displays or hides the connection's snap radius",
+    "de": "Blendet den Fangradius an den Anschlüssen ein bzw. aus."
+  },
+  {
+    "key": "c0703",
+    "en": "This Demo version will quit automatically after 30 minutes.",
+    "de": "Diese Demoversion wird nach 30 Minuten automatisch beendet."
+  },
+  {
+    "key": "c0704",
+    "en": "The evaluation time is over.|However, you can restart the program again immediately.",
+    "de": "Die Testzeit ist abgelaufen. Die Demoversion wird nun beendet.|Sie können das Programm jedoch sofort wieder neu starten."
+  },
+  {
+    "key": "c0705",
+    "en": "Connection errors found in the GRAFCET diagram.",
+    "de": "Es wurden Verbindungsfehler im GRAFCET-Diagramm entdeckt."
+  },
+  {
+    "key": "c0706",
+    "en": "Syntax errors found in the GRAFCET objects.",
+    "de": "Es wurden Syntaxfehler in GRAFCET-Objekten entdeckt."
+  },
+  {
+    "key": "c0707",
+    "en": "GRAFCET steps found with invalid or double names.",
+    "de": "Es sind GRAFCET-Schritte mit ungültigen oder gleichen Namen vorhanden."
+  },
+  {
+    "key": "c0708",
+    "en": "Partial GRAFCETs found with invalid or double names.",
+    "de": "Es sind Teil-GRAFCETs mit ungültigen oder gleichen Namen vorhanden."
+  },
+  {
+    "key": "c0709",
+    "en": "GRAFCET...",
+    "de": "GRAFCET..."
+  },
+  {
+    "key": "c0710",
+    "en": "Sets up the display for actions and transitions.",
+    "de": "Stellt die Anzeige für die Aktionen und Transitionen ein."
+  },
+  {
+    "key": "r0000",
+    "en": "Width",
+    "de": "Breite"
+  },
+  {
+    "key": "r0001",
+    "en": "Height",
+    "de": "Höhe"
+  },
+  {
+    "key": "r0002",
+    "en": "Color",
+    "de": "Farbe"
+  },
+  {
+    "key": "r0003",
+    "en": "Line Style",
+    "de": "Linienstil"
+  },
+  {
+    "key": "r0004",
+    "en": "Layer",
+    "de": "Zeichenebene"
+  },
+  {
+    "key": "r0005",
+    "en": "Portrait",
+    "de": "Hochformat"
+  },
+  {
+    "key": "r0006",
+    "en": "Landscape",
+    "de": "Querformat"
+  },
+  {
+    "key": "r0007",
+    "en": "Drawing Size",
+    "de": "Zeichnungsgröße"
+  },
+  {
+    "key": "r0008",
+    "en": "Rectangle",
+    "de": "Rechteck"
+  },
+  {
+    "key": "r0009",
+    "en": "Line",
+    "de": "Leitung"
+  },
+  {
+    "key": "r0010",
+    "en": "Line Type",
+    "de": "Leitungstyp"
+  },
+  {
+    "key": "r0011",
+    "en": "Main Line",
+    "de": "Arbeitsleitung"
+  },
+  {
+    "key": "r0012",
+    "en": "Control Line",
+    "de": "Steuerleitung"
+  },
+  {
+    "key": "r0013",
+    "en": "Center x",
+    "de": "Mittelpunkt x"
+  },
+  {
+    "key": "r0014",
+    "en": "Center y",
+    "de": "Mittelpunkt y"
+  },
+  {
+    "key": "r0015",
+    "en": "Radius rx",
+    "de": "Radius rx"
+  },
+  {
+    "key": "r0016",
+    "en": "Radius ry",
+    "de": "Radius ry"
+  },
+  {
+    "key": "r0017",
+    "en": "Starting Angle",
+    "de": "Anfangswinkel"
+  },
+  {
+    "key": "r0018",
+    "en": "Ending Angle",
+    "de": "Endwinkel"
+  },
+  {
+    "key": "r0019",
+    "en": "Ellipse",
+    "de": "Ellipse"
+  },
+  {
+    "key": "r0020",
+    "en": "Shut Up Connection",
+    "de": "Blindstopfen"
+  },
+  {
+    "key": "r0021",
+    "en": "Component Features",
+    "de": "Komponentenattribute"
+  },
+  {
+    "key": "r0022",
+    "en": "Symbol Name",
+    "de": "Symbolname"
+  },
+  {
+    "key": "r0023",
+    "en": "Parts List",
+    "de": "Stückliste"
+  },
+  {
+    "key": "r0024",
+    "en": "Frame Text",
+    "de": "Text umrahmen"
+  },
+  {
+    "key": "r0025",
+    "en": "&Font...",
+    "de": "&Schriftart..."
+  },
+  {
+    "key": "r0026",
+    "en": "DXF Import",
+    "de": "DXF-Import"
+  },
+  {
+    "key": "r0027",
+    "en": "Entire drawing represents a single object",
+    "de": "Gesamte Zeichnung ist ein Objekt"
+  },
+  {
+    "key": "r0028",
+    "en": "Each group represents an object",
+    "de": "Jede Gruppe ist ein Objekt"
+  },
+  {
+    "key": "r0029",
+    "en": "Ignore ungrouped objects",
+    "de": "Nicht gruppierte Elemente ignorieren"
+  },
+  {
+    "key": "r0030",
+    "en": "Generate Objects",
+    "de": "Objektgenerierung"
+  },
+  {
+    "key": "r0031",
+    "en": "Symbol Name",
+    "de": "Symbolname"
+  },
+  {
+    "key": "r0032",
+    "en": "Description",
+    "de": "Komponentenbezeichnung"
+  },
+  {
+    "key": "r0033",
+    "en": "Part Number",
+    "de": "Teilenummer"
+  },
+  {
+    "key": "r0034",
+    "en": "Remark",
+    "de": "Bemerkung"
+  },
+  {
+    "key": "r0035",
+    "en": "Designation",
+    "de": "Kennung"
+  },
+  {
+    "key": "r0036",
+    "en": "Automatically",
+    "de": "Automatisch"
+  },
+  {
+    "key": "r0037",
+    "en": "Manually",
+    "de": "Manuell"
+  },
+  {
+    "key": "r0038",
+    "en": "Component",
+    "de": "Komponente"
+  },
+  {
+    "key": "r0039",
+    "en": "Connection",
+    "de": "Anschluss"
+  },
+  {
+    "key": "r0040",
+    "en": "Listing",
+    "de": "Auflistung"
+  },
+  {
+    "key": "r0041",
+    "en": "Accumulated Parts List",
+    "de": "Summenstückliste"
+  },
+  {
+    "key": "r0042",
+    "en": "Single Position Parts List",
+    "de": "Positionsstückliste"
+  },
+  {
+    "key": "r0043",
+    "en": "Include all project files",
+    "de": "Alle Projektdateien einbeziehen"
+  },
+  {
+    "key": "r0044",
+    "en": "Sort lines",
+    "de": "Zeilen sortieren"
+  },
+  {
+    "key": "r0045",
+    "en": "Leave unsorted",
+    "de": "Nicht sortieren"
+  },
+  {
+    "key": "r0046",
+    "en": "Ascending",
+    "de": "Aufsteigend"
+  },
+  {
+    "key": "r0047",
+    "en": "Descending",
+    "de": "Absteigend"
+  },
+  {
+    "key": "r0048",
+    "en": "Column Index",
+    "de": "Spaltenindex"
+  },
+  {
+    "key": "r0049",
+    "en": "Column Arrangement",
+    "de": "Spaltenanordnung"
+  },
+  {
+    "key": "r0050",
+    "en": "Alignment",
+    "de": "Ausrichtung"
+  },
+  {
+    "key": "r0051",
+    "en": "Left",
+    "de": "Links"
+  },
+  {
+    "key": "r0052",
+    "en": "Center",
+    "de": "Mitte"
+  },
+  {
+    "key": "r0053",
+    "en": "Right",
+    "de": "Rechts"
+  },
+  {
+    "key": "r0054",
+    "en": "Text",
+    "de": "Text"
+  },
+  {
+    "key": "r0055",
+    "en": "Width",
+    "de": "Gitterweite"
+  },
+  {
+    "key": "r0056",
+    "en": "Style",
+    "de": "Darstellung"
+  },
+  {
+    "key": "r0057",
+    "en": "Coarse",
+    "de": "Grob"
+  },
+  {
+    "key": "r0058",
+    "en": "Medium",
+    "de": "Mittel"
+  },
+  {
+    "key": "r0059",
+    "en": "Fine",
+    "de": "Fein"
+  },
+  {
+    "key": "r0060",
+    "en": "Point",
+    "de": "Punkte"
+  },
+  {
+    "key": "r0061",
+    "en": "Cross",
+    "de": "Kreuze"
+  },
+  {
+    "key": "r0062",
+    "en": "Line",
+    "de": "Linien"
+  },
+  {
+    "key": "r0063",
+    "en": "Display Grid",
+    "de": "Gitter zeigen"
+  },
+  {
+    "key": "r0064",
+    "en": "Options - Grid",
+    "de": "Optionen - Gitter"
+  },
+  {
+    "key": "r0065",
+    "en": "Layer",
+    "de": "Ebene"
+  },
+  {
+    "key": "r0066",
+    "en": "Description",
+    "de": "Bezeichnung"
+  },
+  {
+    "key": "r0067",
+    "en": "Display",
+    "de": "Zeigen"
+  },
+  {
+    "key": "r0068",
+    "en": "Edit",
+    "de": "Bearbeiten"
+  },
+  {
+    "key": "r0069",
+    "en": "Layers",
+    "de": "Zeichenebenen"
+  },
+  {
+    "key": "r0070",
+    "en": "Description",
+    "de": "Beschreibung"
+  },
+  {
+    "key": "r0071",
+    "en": "User",
+    "de": "Bearbeiter"
+  },
+  {
+    "key": "r0072",
+    "en": "Client",
+    "de": "Kommentar"
+  },
+  {
+    "key": "r0073",
+    "en": "Project",
+    "de": "Projekt"
+  },
+  {
+    "key": "r0074",
+    "en": "Description",
+    "de": "Beschreibung"
+  },
+  {
+    "key": "r0075",
+    "en": "User",
+    "de": "Bearbeiter"
+  },
+  {
+    "key": "r0076",
+    "en": "Comment",
+    "de": "Kommentar"
+  },
+  {
+    "key": "r0077",
+    "en": "Circuit",
+    "de": "Schaltkreis"
+  },
+  {
+    "key": "r0078",
+    "en": "Scale &Factor",
+    "de": "&Skalierung"
+  },
+  {
+    "key": "r0079",
+    "en": "Print &Setup...",
+    "de": "&Drucker einrichten..."
+  },
+  {
+    "key": "r0080",
+    "en": "Print File",
+    "de": "Datei drucken"
+  },
+  {
+    "key": "r0081",
+    "en": "Delimiter",
+    "de": "Trennzeichen"
+  },
+  {
+    "key": "r0082",
+    "en": "Tabulator",
+    "de": "Tabulator"
+  },
+  {
+    "key": "r0083",
+    "en": "Semicolon",
+    "de": "Semikolon"
+  },
+  {
+    "key": "r0084",
+    "en": "Other:",
+    "de": "Anderes:"
+  },
+  {
+    "key": "r0085",
+    "en": "Parts List Export",
+    "de": "Stücklisten-Export"
+  },
+  {
+    "key": "r0086",
+    "en": "About FluidSIM",
+    "de": "Programminformation"
+  },
+  {
+    "key": "r0087",
+    "en": "Fill area",
+    "de": "Fläche füllen"
+  },
+  {
+    "key": "r0088",
+    "en": "Font size",
+    "de": "Schrifthöhe"
+  },
+  {
+    "key": "r0089",
+    "en": "Sort as number",
+    "de": "Als Zahl sortieren"
+  },
+  {
+    "key": "r0090",
+    "en": "Scale Drawing",
+    "de": "Größenanpassung"
+  },
+  {
+    "key": "r0091",
+    "en": "Original Size",
+    "de": "Originalgröße"
+  },
+  {
+    "key": "r0092",
+    "en": "Communication Properties",
+    "de": "Kommunikationseinstellungen"
+  },
+  {
+    "key": "r0093",
+    "en": "FPC Addressing Mode",
+    "de": "FPC-Adressierung"
+  },
+  {
+    "key": "r0094",
+    "en": "Enable DDE Remote Control",
+    "de": "DDE-Steuerung freigeben"
+  },
+  {
+    "key": "r0095",
+    "en": "Options - DDE",
+    "de": "Optionen - DDE"
+  },
+  {
+    "key": "r0096",
+    "en": "User defined",
+    "de": "Benutzerdefiniert"
+  },
+  {
+    "key": "r0097",
+    "en": "Width",
+    "de": "Breite"
+  },
+  {
+    "key": "r0098",
+    "en": "Height",
+    "de": "Höhe"
+  },
+  {
+    "key": "r0099",
+    "en": "Preview",
+    "de": "Vorschau"
+  },
+  {
+    "key": "r0100",
+    "en": "&New Presentation...",
+    "de": "&Neue Präsentation..."
+  },
+  {
+    "key": "r0101",
+    "en": "&Edit Presentation...",
+    "de": "Präsentation &bearbeiten..."
+  },
+  {
+    "key": "r0102",
+    "en": "--> &Insert -->",
+    "de": "--> &Einfügen -->"
+  },
+  {
+    "key": "r0103",
+    "en": "&Delete",
+    "de": "Ent&fernen"
+  },
+  {
+    "key": "r0104",
+    "en": "Description",
+    "de": "Beschreibung"
+  },
+  {
+    "key": "r0105",
+    "en": "Available Topics",
+    "de": "Verfügbare Themen"
+  },
+  {
+    "key": "r0106",
+    "en": "Selected Topics",
+    "de": "Ausgewählte Themen"
+  },
+  {
+    "key": "r0107",
+    "en": "None",
+    "de": "Keine"
+  },
+  {
+    "key": "r0108",
+    "en": "Particular",
+    "de": "Ausgewählte"
+  },
+  {
+    "key": "r0109",
+    "en": "All",
+    "de": "Alle"
+  },
+  {
+    "key": "r0110",
+    "en": "Shortcut",
+    "de": "Taste"
+  },
+  {
+    "key": "r0111",
+    "en": "Cylinder",
+    "de": "Zylinder"
+  },
+  {
+    "key": "r0112",
+    "en": "Velocity v",
+    "de": "Geschwindigkeit v"
+  },
+  {
+    "key": "r0113",
+    "en": "Force F",
+    "de": "Kraft F"
+  },
+  {
+    "key": "r0114",
+    "en": "Throttle valve",
+    "de": "Drosselventil"
+  },
+  {
+    "key": "r0115",
+    "en": "Opening Level",
+    "de": "Öffnungsgrad"
+  },
+  {
+    "key": "r0116",
+    "en": "Pneumatic Connection",
+    "de": "Pneumatischer Anschluss"
+  },
+  {
+    "key": "r0117",
+    "en": "Hydraulic Connection",
+    "de": "Hydraulischer Anschluss"
+  },
+  {
+    "key": "r0118",
+    "en": "Pressure p",
+    "de": "Druck p"
+  },
+  {
+    "key": "r0119",
+    "en": "Flow q",
+    "de": "Durchfluss q"
+  },
+  {
+    "key": "r0120",
+    "en": "Electrical Connection",
+    "de": "Elektrischer Anschluss"
+  },
+  {
+    "key": "r0121",
+    "en": "Voltage U",
+    "de": "Spannung U"
+  },
+  {
+    "key": "r0122",
+    "en": "Current I",
+    "de": "Stromstärke I"
+  },
+  {
+    "key": "r0123",
+    "en": "Max. Recording Time",
+    "de": "Max. Aufzeichnungsdauer"
+  },
+  {
+    "key": "r0124",
+    "en": "Seconds",
+    "de": "Sekunden"
+  },
+  {
+    "key": "r0125",
+    "en": "Simulation Speed",
+    "de": "Simulationsgeschwindigkeit"
+  },
+  {
+    "key": "r0126",
+    "en": "Slow-motion Factor",
+    "de": "Zeitlupe"
+  },
+  {
+    "key": "r0127",
+    "en": "Piston Movement",
+    "de": "Zylinderbewegung"
+  },
+  {
+    "key": "r0128",
+    "en": "Maintain Real Time",
+    "de": "Echtzeit einhalten"
+  },
+  {
+    "key": "r0129",
+    "en": "Maximum Speed",
+    "de": "Maximale Geschwindigkeit"
+  },
+  {
+    "key": "r0130",
+    "en": "Priority",
+    "de": "Priorität"
+  },
+  {
+    "key": "r0131",
+    "en": "Low",
+    "de": "Niedrig"
+  },
+  {
+    "key": "r0132",
+    "en": "High",
+    "de": "Hoch"
+  },
+  {
+    "key": "r0133",
+    "en": "View - Quantity values",
+    "de": "Ansicht - Zustandsgrößen"
+  },
+  {
+    "key": "r0134",
+    "en": "Options - Simulation",
+    "de": "Optionen - Simulation"
+  },
+  {
+    "key": "r0135",
+    "en": "Options - Sound",
+    "de": "Optionen - Klang"
+  },
+  {
+    "key": "r0136",
+    "en": "Enable Sound",
+    "de": "Klang aktivieren"
+  },
+  {
+    "key": "r0137",
+    "en": "&Switch",
+    "de": "&Schalter/Taster"
+  },
+  {
+    "key": "r0138",
+    "en": "&Relay",
+    "de": "&Relais"
+  },
+  {
+    "key": "r0139",
+    "en": "&Valve",
+    "de": "&Ventil"
+  },
+  {
+    "key": "r0140",
+    "en": "&Buzzer",
+    "de": "&Hörmelder"
+  },
+  {
+    "key": "r0141",
+    "en": "Options - Didactics",
+    "de": "Optionen - Didaktik"
+  },
+  {
+    "key": "r0142",
+    "en": "Animation Speed",
+    "de": "Animationsgeschwindigkeit"
+  },
+  {
+    "key": "r0143",
+    "en": "Slow",
+    "de": "Langsam"
+  },
+  {
+    "key": "r0144",
+    "en": "Fast",
+    "de": "Schnell"
+  },
+  {
+    "key": "r0145",
+    "en": "Spool Presentation",
+    "de": "Präsentation weiterschalten"
+  },
+  {
+    "key": "r0146",
+    "en": "Manually",
+    "de": "Manuell"
+  },
+  {
+    "key": "r0147",
+    "en": "Automatically after",
+    "de": "Automatisch nach"
+  },
+  {
+    "key": "r0148",
+    "en": "Seconds",
+    "de": "Sekunden"
+  },
+  {
+    "key": "r0149",
+    "en": "&Loop",
+    "de": "&Endloswiederholung"
+  },
+  {
+    "key": "r0150",
+    "en": "Server",
+    "de": "Server"
+  },
+  {
+    "key": "r0151",
+    "en": "Topic",
+    "de": "Topic"
+  },
+  {
+    "key": "r0152",
+    "en": "Line Colors",
+    "de": "Leitungsfarben"
+  },
+  {
+    "key": "r0153",
+    "en": "Pressureless",
+    "de": "Drucklos"
+  },
+  {
+    "key": "r0154",
+    "en": "Under pressure",
+    "de": "Druckführend"
+  },
+  {
+    "key": "r0155",
+    "en": "Under current",
+    "de": "Stromdurchflossen"
+  },
+  {
+    "key": "r0156",
+    "en": "View - Labels",
+    "de": "Ansicht - Marken"
+  },
+  {
+    "key": "r0157",
+    "en": "Frame Labels",
+    "de": "Marken umrahmen"
+  },
+  {
+    "key": "r0158",
+    "en": "Mechanical Coupling",
+    "de": "&Mechanische Kopplung"
+  },
+  {
+    "key": "r0159",
+    "en": "Electrical Coupling",
+    "de": "Elektrische Kopplung"
+  },
+  {
+    "key": "r0160",
+    "en": "Pressure [MPa]",
+    "de": "Druck [MPa]"
+  },
+  {
+    "key": "r0161",
+    "en": "Connection Designation",
+    "de": "Anschlussbezeichnung"
+  },
+  {
+    "key": "r0162",
+    "en": "Display Quantity",
+    "de": "Werte einblenden"
+  },
+  {
+    "key": "r0163",
+    "en": "Terminator",
+    "de": "Verbindungsabschluss"
+  },
+  {
+    "key": "r0164",
+    "en": "Pressure [bar]",
+    "de": "Druck [bar]"
+  },
+  {
+    "key": "r0165",
+    "en": "Flow [l/min]",
+    "de": "Durchfluss [l/min]"
+  },
+  {
+    "key": "r0166",
+    "en": "Configure Way Valve",
+    "de": "Ventil konfigurieren"
+  },
+  {
+    "key": "r0167",
+    "en": "Left Actuation",
+    "de": "Betätigung Links"
+  },
+  {
+    "key": "r0168",
+    "en": "Right Actuation",
+    "de": "Betätigung Rechts"
+  },
+  {
+    "key": "r0169",
+    "en": "Valve Body",
+    "de": "Ventilkörper"
+  },
+  {
+    "key": "r0170",
+    "en": "Spring-returned",
+    "de": "Federrückgestellt"
+  },
+  {
+    "key": "r0171",
+    "en": "Piloted",
+    "de": "Vorgesteuert"
+  },
+  {
+    "key": "r0172",
+    "en": "Manually",
+    "de": "Muskelkraft"
+  },
+  {
+    "key": "r0173",
+    "en": "Mechanically",
+    "de": "Mechanisch"
+  },
+  {
+    "key": "r0174",
+    "en": "Pneumatically/|Electrically",
+    "de": "Pneumatisch/|Elektrisch"
+  },
+  {
+    "key": "r0175",
+    "en": "Initial Position",
+    "de": "Initialposition"
+  },
+  {
+    "key": "r0176",
+    "en": "State Diagram",
+    "de": "Zustandsdiagramm"
+  },
+  {
+    "key": "r0177",
+    "en": "Display Interval",
+    "de": "Anzeigeintervall"
+  },
+  {
+    "key": "r0178",
+    "en": "Start",
+    "de": "Anfang"
+  },
+  {
+    "key": "r0179",
+    "en": "End",
+    "de": "Ende"
+  },
+  {
+    "key": "r0180",
+    "en": "Sec.",
+    "de": "Sek."
+  },
+  {
+    "key": "r0181",
+    "en": "Adjust automatically",
+    "de": "Automatisch anpassen"
+  },
+  {
+    "key": "r0182",
+    "en": "Log File",
+    "de": "Protokolldatei"
+  },
+  {
+    "key": "r0183",
+    "en": "File Path",
+    "de": "Dateipfad"
+  },
+  {
+    "key": "r0184",
+    "en": "Increment",
+    "de": "Schrittweite"
+  },
+  {
+    "key": "r0185",
+    "en": "Record state changes only",
+    "de": "Nur Zustandswechsel protokollieren"
+  },
+  {
+    "key": "r0186",
+    "en": "max. Stroke",
+    "de": "max. Hub"
+  },
+  {
+    "key": "r0187",
+    "en": "Piston Position",
+    "de": "Kolbenstellung"
+  },
+  {
+    "key": "r0188",
+    "en": "Piston Area",
+    "de": "Kolbenfläche"
+  },
+  {
+    "key": "r0189",
+    "en": "Ring Area",
+    "de": "Ringfläche"
+  },
+  {
+    "key": "r0190",
+    "en": "&Display Velocity",
+    "de": "&Geschwindigkeit einblenden"
+  },
+  {
+    "key": "r0191",
+    "en": "&Edit Actuating Labels...",
+    "de": "&Betätigungsmarken einrichten..."
+  },
+  {
+    "key": "r0192",
+    "en": "Label",
+    "de": "Marke"
+  },
+  {
+    "key": "r0193",
+    "en": "Position",
+    "de": "Position"
+  },
+  {
+    "key": "r0194",
+    "en": "Switching Pressure",
+    "de": "Schaltdruck"
+  },
+  {
+    "key": "r0195",
+    "en": "Nominal Pressure",
+    "de": "Solldruck"
+  },
+  {
+    "key": "r0196",
+    "en": "Differential Pressure  P1-P2",
+    "de": "Differenzdruck P1-P2"
+  },
+  {
+    "key": "r0197",
+    "en": "at Flow",
+    "de": "bei Durchfluss"
+  },
+  {
+    "key": "r0198",
+    "en": "Pilot Pressure",
+    "de": "Vorspanndruck"
+  },
+  {
+    "key": "r0199",
+    "en": "Pressure relief valve",
+    "de": "Druckbegrenzungsventil"
+  },
+  {
+    "key": "r0200",
+    "en": "Operating Pressure",
+    "de": "Betriebsdruck"
+  },
+  {
+    "key": "r0201",
+    "en": "Pump",
+    "de": "Pumpe"
+  },
+  {
+    "key": "r0202",
+    "en": "Flow",
+    "de": "Fördermenge"
+  },
+  {
+    "key": "r0203",
+    "en": "Length",
+    "de": "Länge"
+  },
+  {
+    "key": "r0204",
+    "en": "Nominal Flow",
+    "de": "Solldurchfluss"
+  },
+  {
+    "key": "r0205",
+    "en": "Delay Time",
+    "de": "Verzögerungszeit"
+  },
+  {
+    "key": "r0206",
+    "en": "(0..100 Sec.)",
+    "de": "(0..100 Sek.)"
+  },
+  {
+    "key": "r0207",
+    "en": "Counter",
+    "de": "Zählerwert"
+  },
+  {
+    "key": "r0208",
+    "en": "(0..9999 Pulses)",
+    "de": "(0..9999 Impulse)"
+  },
+  {
+    "key": "r0209",
+    "en": "&Display Opening Level",
+    "de": "Ö&ffnungsgrad einblenden"
+  },
+  {
+    "key": "r0210",
+    "en": "Accumulator",
+    "de": "Speicher"
+  },
+  {
+    "key": "r0211",
+    "en": "Gas pre-charge pressure",
+    "de": "Gas-Vorspanndruck"
+  },
+  {
+    "key": "r0212",
+    "en": "Operation",
+    "de": "Betätigung"
+  },
+  {
+    "key": "r0213",
+    "en": "&Extension",
+    "de": "Beim Au&sfahren"
+  },
+  {
+    "key": "r0214",
+    "en": "&Retraction",
+    "de": "Beim &Einfahren"
+  },
+  {
+    "key": "r0215",
+    "en": "&Voltage [V]",
+    "de": "Spannung [V]"
+  },
+  {
+    "key": "r0216",
+    "en": "C&urrent [A]",
+    "de": "Stromstärke [A]"
+  },
+  {
+    "key": "r0217",
+    "en": "&Left",
+    "de": "&Links"
+  },
+  {
+    "key": "r0218",
+    "en": "&Right",
+    "de": "&Rechts"
+  },
+  {
+    "key": "r0219",
+    "en": "New Component Library",
+    "de": "Neue Komponentenbibliothek"
+  },
+  {
+    "key": "r0220",
+    "en": "Designation/Number (Ascending)",
+    "de": "Kennung/Anzahl (Aufsteigend)"
+  },
+  {
+    "key": "r0221",
+    "en": "Designation/Number (Descending)",
+    "de": "Kennung/Anzahl (Absteigend)"
+  },
+  {
+    "key": "r0222",
+    "en": "Component Description (Ascending)",
+    "de": "Komponentenbezeichnung (Aufsteigend)"
+  },
+  {
+    "key": "r0223",
+    "en": "Component Description (Descending)",
+    "de": "Komponentenbezeichnung (Absteigend)"
+  },
+  {
+    "key": "r0224",
+    "en": "FPC Address",
+    "de": "FPC-Adresse"
+  },
+  {
+    "key": "r0225",
+    "en": "Module Address",
+    "de": "Baugruppenadresse"
+  },
+  {
+    "key": "r0226",
+    "en": "Word Address",
+    "de": "Wortadresse"
+  },
+  {
+    "key": "r0227",
+    "en": "Byte Address",
+    "de": "Byteadresse"
+  },
+  {
+    "key": "r0228",
+    "en": "Reverse Function (Lo = 1)",
+    "de": "Signal negieren (Lo = 1)"
+  },
+  {
+    "key": "r0229",
+    "en": "Total Stroke",
+    "de": "max. Gesamthub"
+  },
+  {
+    "key": "r0230",
+    "en": "Intermediate Position",
+    "de": "Zwischenstellung"
+  },
+  {
+    "key": "r0231",
+    "en": "Signal Color",
+    "de": "Signalfarbe"
+  },
+  {
+    "key": "r0232",
+    "en": "Hydraulically/|Electrically",
+    "de": "Hydraulisch/|Elektrisch"
+  },
+  {
+    "key": "r0233",
+    "en": "Find component",
+    "de": "Komponente suchen"
+  },
+  {
+    "key": "r0234",
+    "en": "Similarity",
+    "de": "Übereinstimmung"
+  },
+  {
+    "key": "r0235",
+    "en": "Exact",
+    "de": "Exakt"
+  },
+  {
+    "key": "r0236",
+    "en": "Fuzzy",
+    "de": "Ähnlich"
+  },
+  {
+    "key": "r0237",
+    "en": "Words (separated by a comma or by a blank)",
+    "de": "Suchbegriffe (durch Komma oder Leerschritt getrennt)"
+  },
+  {
+    "key": "r0238",
+    "en": "Display Measurement Units",
+    "de": "Maßeinheiten einblenden"
+  },
+  {
+    "key": "r0239",
+    "en": "Force",
+    "de": "Kraft"
+  },
+  {
+    "key": "r0240",
+    "en": "&Velocity [m/s]",
+    "de": "&Geschwindigkeit [m/s]"
+  },
+  {
+    "key": "r0241",
+    "en": "&Force [N]",
+    "de": "&Kraft [N]"
+  },
+  {
+    "key": "r0242",
+    "en": "Name",
+    "de": "Name"
+  },
+  {
+    "key": "r0243",
+    "en": "Status",
+    "de": "Status"
+  },
+  {
+    "key": "r0244",
+    "en": "Type",
+    "de": "Typ"
+  },
+  {
+    "key": "r0245",
+    "en": "Where",
+    "de": "Ort"
+  },
+  {
+    "key": "r0246",
+    "en": "Comment",
+    "de": "Kommentar"
+  },
+  {
+    "key": "r0247",
+    "en": "Print to file",
+    "de": "In Datei drucken"
+  },
+  {
+    "key": "r0248",
+    "en": "Copies",
+    "de": "Kopien"
+  },
+  {
+    "key": "r0249",
+    "en": "Number of copies",
+    "de": "Anzahl:"
+  },
+  {
+    "key": "r0250",
+    "en": "Fit to paper size",
+    "de": "An Papiergröße anpassen"
+  },
+  {
+    "key": "r0251",
+    "en": "Collate",
+    "de": "Sortieren"
+  },
+  {
+    "key": "r0252",
+    "en": "Margin adjustment",
+    "de": "Randkorrektur"
+  },
+  {
+    "key": "r0253",
+    "en": "Left",
+    "de": "Links"
+  },
+  {
+    "key": "r0254",
+    "en": "Top",
+    "de": "Oben"
+  },
+  {
+    "key": "r0255",
+    "en": "Printer",
+    "de": "Drucker"
+  },
+  {
+    "key": "r0256",
+    "en": "The usage of the FPC addressing mode requires the option \"FPC Addressing Mode\" enabled, which can be found in the menu \"Options/DDE Connection\".",
+    "de": "Die Verwendung der FPC-Adressierung setzt die Aktivierung der Option \"FPC-Adressierung\" im Menü \"Optionen/DDE-Verbindung\" voraus."
+  },
+  {
+    "key": "r0257",
+    "en": "Rename Component Library",
+    "de": "Komponentenbibliothek umbenennen"
+  },
+  {
+    "key": "r0258",
+    "en": "Windows",
+    "de": "Fenster"
+  },
+  {
+    "key": "r0259",
+    "en": "&Activate",
+    "de": "A&ktivieren"
+  },
+  {
+    "key": "r0260",
+    "en": "&Minimize",
+    "de": "&Minimieren"
+  },
+  {
+    "key": "r0261",
+    "en": "&Restore",
+    "de": "&Wiederherstellen"
+  },
+  {
+    "key": "r0262",
+    "en": "&Close Window",
+    "de": "Fenster &schließen"
+  },
+  {
+    "key": "r0263",
+    "en": "Alignment",
+    "de": "Ausrichtung"
+  },
+  {
+    "key": "r0264",
+    "en": "Rotate",
+    "de": "Rotieren"
+  },
+  {
+    "key": "r0265",
+    "en": "Mirror",
+    "de": "Spiegeln"
+  },
+  {
+    "key": "r0266",
+    "en": "FluidSIM Activation",
+    "de": "FluidSIM Aktivierung"
+  },
+  {
+    "key": "r0267",
+    "en": "FluidSIM will now be activated",
+    "de": "FluidSIM kann nun aktiviert werden."
+  },
+  {
+    "key": "r0268",
+    "en": "Online activation (requires internet access from this computer)",
+    "de": "Online-Aktivierung (erfordert eine Internetverbindung von diesem PC aus)"
+  },
+  {
+    "key": "r0269",
+    "en": "Call Festo to receive your individual activation code",
+    "de": "Aktivierungscode telefonisch erfragen"
+  },
+  {
+    "key": "r0270",
+    "en": "FluidSIM is being activated.|Please wait...",
+    "de": "FluidSIM wird aktiviert.|Bitte warten Sie..."
+  },
+  {
+    "key": "r0271",
+    "en": "Please contact Festo under the phone number|%s|to receive your individual activation code.",
+    "de": "Bitte wenden Sie sich unter der Telefonnummer|%s|an Festo Didactic, um Ihren individuellen Aktivierungscode zu erhalten."
+  },
+  {
+    "key": "r0272",
+    "en": "License Key",
+    "de": "Lizenzschlüssel"
+  },
+  {
+    "key": "r0273",
+    "en": "Activation Code",
+    "de": "Aktivierungscode"
+  },
+  {
+    "key": "r0274",
+    "en": "&Next >>",
+    "de": "&Weiter >>"
+  },
+  {
+    "key": "r0275",
+    "en": "&Finish",
+    "de": "&Fertig stellen"
+  },
+  {
+    "key": "r0276",
+    "en": "Please enter the individual activation code that|you have just copied from the FluidSIM activation site.",
+    "de": "Bitte fügen Sie Ihren individuellen Aktivierungscode ein,|den Sie soeben von der Internetseite kopiert haben."
+  },
+  {
+    "key": "r0277",
+    "en": "FluidSIM will now start your internet browser to contact the activation server.|Please get your individual activation code from the activation site|and copy it into the edit field you will find in the next dialog.",
+    "de": "FluidSIM wird jetzt Ihren Internetbrowser starten.|Bitte kopieren Sie Ihren individuellen Aktivierungscode von der Internetseite und fügen Sie ihn in das Eingabefeld|des folgenden Dialogfensters ein."
+  },
+  {
+    "key": "r0278",
+    "en": "Pressure [psi]",
+    "de": "Druck [psi]"
+  },
+  {
+    "key": "r0279",
+    "en": "Flow [US gal/min]",
+    "de": "Durchfluss [US gal/min]"
+  },
+  {
+    "key": "r0280",
+    "en": "Flow [UK gal/min]",
+    "de": "Durchfluss [UK gal/min]"
+  },
+  {
+    "key": "r0281",
+    "en": "Thank you for buying the FluidSIM student version.|The full version of FluidSIM provides the following additional features:||",
+    "de": "Danke, dass Sie sich für die FluidSIM Studentenversion entschieden haben.|Die Vollversion bietet zusätzlich folgende Funktionen:| |"
+  },
+  {
+    "key": "r0282",
+    "en": "- simulation of complex circuits (without a restriction in the number of components)",
+    "de": "- Simulation umfangreicherer Schaltkreise ohne Beschränkung der Komponentenanzahl"
+  },
+  {
+    "key": "r0283",
+    "en": "- computation of the exact values for the pressures, flows, velocities, cylinder forces, and electric voltages and currents",
+    "de": "- Exakte Berechnung der Drücke, Durchflüsse, Geschwindigkeiten, Zylinderkräfte, elektrischen Ströme und Spannungen "
+  },
+  {
+    "key": "r0284",
+    "en": "- display of all states at the component connections and measuring devices",
+    "de": "- Anzeige der berechneten Zustandsgrößen an allen Anschlüssen oder durch Einbau von Messinstrumenten"
+  },
+  {
+    "key": "r0285",
+    "en": "- generation of state diagrams",
+    "de": "- Zustandsdiagramme zur grafischen Darstellung der Simulationswerte während der Simulation"
+  },
+  {
+    "key": "r0286",
+    "en": "- DXF filter for import and export",
+    "de": "- DXF-Im- und Export"
+  },
+  {
+    "key": "r0287",
+    "en": "- comprehensive component library",
+    "de": "- Erweiterte Komponentenbibliothek"
+  },
+  {
+    "key": "r0288",
+    "en": "- configurable way valves",
+    "de": "- Konfigurierbare Ventile"
+  },
+  {
+    "key": "r0289",
+    "en": "- automatic parts lists generation",
+    "de": "- Automatische Stücklistengenerierung"
+  },
+  {
+    "key": "r0290",
+    "en": "- hierarchical insertion menu",
+    "de": "- Hierarchisches Einfügen-Menü mit komfortabler Komponentensuche"
+  },
+  {
+    "key": "r0291",
+    "en": "- compilation of individual libraries",
+    "de": "- Zusammenstellung eigener Bibliotheken"
+  },
+  {
+    "key": "r0292",
+    "en": "- all circuits of the Festo educational books readily set up",
+    "de": "- Alle Schaltkreise aus den Lehrbüchern von Festo fertig aufgebaut und simulierbar"
+  },
+  {
+    "key": "r0293",
+    "en": "- additional editing features for alignment and grouping",
+    "de": "- Weitere Bearbeitungsfunktionen zum Ausrichten und Gruppieren"
+  },
+  {
+    "key": "r0294",
+    "en": "- project functionality for combining circuits, libraries, and didactics material under a single label",
+    "de": "- Projektfunktion zum Zusammenfassen von Schaltkreisen, Bibliotheken und Didaktikpräsentationen"
+  },
+  {
+    "key": "r0295",
+    "en": "- printing facility and exchanging FluidSIM drawings via the clipboard",
+    "de": "- Druckfunktion und Übernahme von FluidSIM-Zeichnungen in andere Anwendungen über die Zwischenablage"
+  },
+  {
+    "key": "r0296",
+    "en": "- extensive didactics material with cross-sectional views, animations, and educational films",
+    "de": "- Umfangreiches Didaktikmaterial mit Schnittbildern, Bildschirmanimationen und Lehrvideos"
+  },
+  {
+    "key": "r0297",
+    "en": "- creation of individual teaching units based on the included material and own files",
+    "de": "- Erstellung eigener Unterrichtseinheiten aus mitgelieferten und eigenen Multimediadateien"
+  },
+  {
+    "key": "r0300",
+    "en": "Additional purchasing information can be found under:",
+    "de": "Weitere Informationen zum Kauf der Vollversion erhalten Sie unter:"
+  },
+  {
+    "key": "r0301",
+    "en": "Show this dialog each time FluidSIM is started",
+    "de": "Diesen Hinweis bei jedem Start zeigen"
+  },
+  {
+    "key": "r0302",
+    "en": "Limit Switch",
+    "de": "Grenztaster"
+  },
+  {
+    "key": "r0303",
+    "en": "Switch with roll",
+    "de": "Endschalter-Rolle"
+  },
+  {
+    "key": "r0304",
+    "en": "Reed contact",
+    "de": "Reedkontakt"
+  },
+  {
+    "key": "r0305",
+    "en": "Triggered by",
+    "de": "Betätigung durch"
+  },
+  {
+    "key": "r0306",
+    "en": "Paper format",
+    "de": "Papierformat"
+  },
+  {
+    "key": "r0307",
+    "en": "Standard size",
+    "de": "Standardgröße"
+  },
+  {
+    "key": "r0308",
+    "en": "Project",
+    "de": "Projekt"
+  },
+  {
+    "key": "r0309",
+    "en": "Print all project files",
+    "de": "Alle Projektdateien drucken"
+  },
+  {
+    "key": "r0310",
+    "en": "Scale Drawing",
+    "de": "Zeichnungen skalieren"
+  },
+  {
+    "key": "r0311",
+    "en": "Arrange each manually",
+    "de": "Jede manuell einrichten"
+  },
+  {
+    "key": "r0312",
+    "en": "Always scale automatically",
+    "de": "Alle automatisch skalieren"
+  },
+  {
+    "key": "r0313",
+    "en": "Adjusted value for each",
+    "de": "Eingestellter Wert für alle"
+  },
+  {
+    "key": "r0314",
+    "en": "Fix position\t",
+    "de": "Position verankern"
+  },
+  {
+    "key": "r0315",
+    "en": "Left Top",
+    "de": "Links oben"
+  },
+  {
+    "key": "r0316",
+    "en": "Right Top",
+    "de": "Rechts oben"
+  },
+  {
+    "key": "r0317",
+    "en": "Left Bottom",
+    "de": "Links unten"
+  },
+  {
+    "key": "r0318",
+    "en": "Right Bottom",
+    "de": "Rechts unten"
+  },
+  {
+    "key": "r0319",
+    "en": "Adopt \"Type\" string",
+    "de": "Von \"Typ\" übernehmen"
+  },
+  {
+    "key": "r0320",
+    "en": "Comma",
+    "de": "Komma"
+  },
+  {
+    "key": "r0321",
+    "en": "Column description",
+    "de": "Feldbezeichner"
+  },
+  {
+    "key": "r0322",
+    "en": "Quotation marks",
+    "de": "Anführungszeichen"
+  },
+  {
+    "key": "r0323",
+    "en": "Line width",
+    "de": "Linienstärke"
+  },
+  {
+    "key": "r0324",
+    "en": "Default",
+    "de": "Standard"
+  },
+  {
+    "key": "r0325",
+    "en": "Preserve existing Layer",
+    "de": "Zeichenebene des Objekts beibehalten"
+  },
+  {
+    "key": "r0326",
+    "en": "Attribute",
+    "de": "Attribut"
+  },
+  {
+    "key": "r0327",
+    "en": "Value",
+    "de": "Wert"
+  },
+  {
+    "key": "r0328",
+    "en": "Load from product catalogue...",
+    "de": "Aus Produktkatalog übernehmen..."
+  },
+  {
+    "key": "r0329",
+    "en": "Add new...",
+    "de": "Hinzufügen..."
+  },
+  {
+    "key": "r0330",
+    "en": "Delete",
+    "de": "Löschen"
+  },
+  {
+    "key": "r0331",
+    "en": "Configure valve...",
+    "de": "Ventil konfigurieren..."
+  },
+  {
+    "key": "r0332",
+    "en": "TIFF Export",
+    "de": "TIFF-Export"
+  },
+  {
+    "key": "r0333",
+    "en": "100 dpi (Optimized for screen display)",
+    "de": "100 dpi (Optimiert für Bildschirmdarstellung)"
+  },
+  {
+    "key": "r0334",
+    "en": "200 dpi (Optimized for sending as fax)",
+    "de": "200 dpi (Optimiert für FAX-Versand)"
+  },
+  {
+    "key": "r0335",
+    "en": "300 dpi (Optimized for printer output)",
+    "de": "300 dpi (Optimiert für Druckerausgabe)"
+  },
+  {
+    "key": "r0336",
+    "en": "User defined",
+    "de": "Benutzerdefiniert"
+  },
+  {
+    "key": "r0337",
+    "en": "Resolution",
+    "de": "Auflösung"
+  },
+  {
+    "key": "r0338",
+    "en": "Centered",
+    "de": "Zentriert"
+  },
+  {
+    "key": "r0339",
+    "en": "Close",
+    "de": "Schließen"
+  },
+  {
+    "key": "r0340",
+    "en": "Save",
+    "de": "Speichern"
+  },
+  {
+    "key": "r0341",
+    "en": "Functional diagram",
+    "de": "Funktionsdiagramm-Editor"
+  },
+  {
+    "key": "r0342",
+    "en": "Diagram",
+    "de": "Diagramm"
+  },
+  {
+    "key": "r0343",
+    "en": "States",
+    "de": "Zustände"
+  },
+  {
+    "key": "r0344",
+    "en": "Number",
+    "de": "Anzahl"
+  },
+  {
+    "key": "r0345",
+    "en": "Base state",
+    "de": "Grundzustand"
+  },
+  {
+    "key": "r0346",
+    "en": "Display text 1",
+    "de": "Text 1 einblenden"
+  },
+  {
+    "key": "r0347",
+    "en": "Display text 2",
+    "de": "Text 2 einblenden"
+  },
+  {
+    "key": "r0348",
+    "en": "Line color",
+    "de": "Linienfarbe"
+  },
+  {
+    "key": "r0349",
+    "en": "Numbering",
+    "de": "Nummerierung"
+  },
+  {
+    "key": "r0350",
+    "en": "Start column",
+    "de": "Startspalte"
+  },
+  {
+    "key": "r0351",
+    "en": "Start number",
+    "de": "Startnummer"
+  },
+  {
+    "key": "r0352",
+    "en": "Step width",
+    "de": "Schrittweite"
+  },
+  {
+    "key": "r0353",
+    "en": "Functional diagram - Properties",
+    "de": "Funktionsdiagramm - Eigenschaften"
+  },
+  {
+    "key": "r0354",
+    "en": "Text columns",
+    "de": "Textspalten"
+  },
+  {
+    "key": "r0355",
+    "en": "Row height",
+    "de": "Zeilenhöhe"
+  },
+  {
+    "key": "r0356",
+    "en": "Diagram columns",
+    "de": "Diagrammspalten"
+  },
+  {
+    "key": "r0357",
+    "en": "Signal link",
+    "de": "Signalverknüpfung"
+  },
+  {
+    "key": "r0358",
+    "en": "OR Condition / Signal branching",
+    "de": "ODER-Bedingung / Signalverzweigung"
+  },
+  {
+    "key": "r0359",
+    "en": "AND Condition",
+    "de": "UND-Bedingung"
+  },
+  {
+    "key": "r0360",
+    "en": "Signal element",
+    "de": "Signalglied"
+  },
+  {
+    "key": "r0361",
+    "en": "Signal type",
+    "de": "Signaltyp"
+  },
+  {
+    "key": "r0362",
+    "en": "Signal line",
+    "de": "Signallinie"
+  },
+  {
+    "key": "r0363",
+    "en": "Display description",
+    "de": "Beschreibung einblenden"
+  },
+  {
+    "key": "r0364",
+    "en": "Start with arrow",
+    "de": "Pfeil am Anfang"
+  },
+  {
+    "key": "r0365",
+    "en": "End with arrow",
+    "de": "Pfeil am Ende"
+  },
+  {
+    "key": "r0366",
+    "en": "Frame",
+    "de": "Rahmen"
+  },
+  {
+    "key": "r0367",
+    "en": "Horizontal adjustment",
+    "de": "Horizontale Ausrichtung"
+  },
+  {
+    "key": "r0368",
+    "en": "Vertical adjustment",
+    "de": "Vertikale Ausrichtung"
+  },
+  {
+    "key": "r0369",
+    "en": "Loop",
+    "de": "Schleife"
+  },
+  {
+    "key": "r0370",
+    "en": "Edit Mode, which allows to move an object or to edit its properties by double clicking",
+    "de": "Auswahlmodus zum Verschieben von Objekten und Bearbeiten von Objekteigenschaften durch Doppelklick"
+  },
+  {
+    "key": "r0371",
+    "en": "Draw diagram curves",
+    "de": "Diagrammkurve zeichnen"
+  },
+  {
+    "key": "r0372",
+    "en": "Insert signal elements",
+    "de": "Signalglieder einfügen"
+  },
+  {
+    "key": "r0373",
+    "en": "Insert text boxes",
+    "de": "Textboxen einfügen"
+  },
+  {
+    "key": "r0374",
+    "en": "Draw signal lines and insert signal connections",
+    "de": "Signallinien zeichnen und Signalverknüpfungen einfügen"
+  },
+  {
+    "key": "r0375",
+    "en": "Insert additional signal lines",
+    "de": "Weitere Knoten in Signallinien einfügen"
+  },
+  {
+    "key": "r0376",
+    "en": "Insert row",
+    "de": "Zeile einfügen"
+  },
+  {
+    "key": "r0377",
+    "en": "Delete row",
+    "de": "Zeile löschen"
+  },
+  {
+    "key": "r0378",
+    "en": "Standard size",
+    "de": "Originalgröße"
+  },
+  {
+    "key": "r0379",
+    "en": "Zoom in",
+    "de": "Vergrößern"
+  },
+  {
+    "key": "r0380",
+    "en": "Zoom out",
+    "de": "Verkleinern"
+  },
+  {
+    "key": "r0381",
+    "en": "Undo",
+    "de": "Rückgängig"
+  },
+  {
+    "key": "r0382",
+    "en": "Redo",
+    "de": "Widerrufen"
+  },
+  {
+    "key": "r0383",
+    "en": "Representation",
+    "de": "Darstellung"
+  },
+  {
+    "key": "r0384",
+    "en": "Display arrows",
+    "de": "Pfeile einblenden"
+  },
+  {
+    "key": "r0385",
+    "en": "Display grid",
+    "de": "Gitter einblenden"
+  },
+  {
+    "key": "r0386",
+    "en": "The maximum width of the diagram is exceeded.",
+    "de": "Die maximale Diagrammbreite wird überschritten."
+  },
+  {
+    "key": "r0387",
+    "en": "File \"ad_kb.dll\" not found.|This file is required in order to save diagrams.",
+    "de": "Die Datei \"ad_kb.dll\" kann nicht gefunden werden.|Diese Datei wird zum Speichern von Diagrammen benötigt."
+  },
+  {
+    "key": "r0388",
+    "en": "Discard changes?",
+    "de": "Änderungen verwerfen?"
+  },
+  {
+    "key": "r0389",
+    "en": "The maximum height of the diagram is exceeded.",
+    "de": "Die maximale Diagrammhöhe wird überschritten."
+  },
+  {
+    "key": "r0390",
+    "en": "Display Text",
+    "de": "Text einblenden"
+  },
+  {
+    "key": "r0391",
+    "en": "Label designation",
+    "de": "Markenbezeichner"
+  },
+  {
+    "key": "r0392",
+    "en": "Display uppercase and lowercase",
+    "de": "Groß- und Kleinschreibung anzeigen"
+  },
+  {
+    "key": "r0393",
+    "en": "Distinguish between uppercase and lowercase",
+    "de": "Groß- und Kleinschreibung unterscheiden"
+  },
+  {
+    "key": "r0394",
+    "en": "Enumerate items",
+    "de": "Zeilen nummerieren"
+  },
+  {
+    "key": "r0395",
+    "en": "Display in parts lists",
+    "de": "Objekt erscheint in Stücklisten"
+  },
+  {
+    "key": "r0396",
+    "en": "Options - Product catalogue",
+    "de": "Optionen - Produktkatalog"
+  },
+  {
+    "key": "r0397",
+    "en": "Text fields for accessories",
+    "de": "Textfelder für Zubehör"
+  },
+  {
+    "key": "r0398",
+    "en": "Limit max. count to",
+    "de": "Maximale Anzahl begrenzen auf"
+  },
+  {
+    "key": "r0399",
+    "en": "PCS",
+    "de": "STK"
+  },
+  {
+    "key": "r0400",
+    "en": "Symbol designation generation",
+    "de": "Symbolkennungen erzeugen"
+  },
+  {
+    "key": "r0401",
+    "en": "Always",
+    "de": "Immer"
+  },
+  {
+    "key": "r0402",
+    "en": "Never",
+    "de": "Nie"
+  },
+  {
+    "key": "r0403",
+    "en": "Automatically",
+    "de": "Automatisch"
+  },
+  {
+    "key": "r0404",
+    "en": "Connection number",
+    "de": "Anschlussnummer"
+  },
+  {
+    "key": "r0405",
+    "en": "Connect via line",
+    "de": "Anschluss über eine Leitung verbinden"
+  },
+  {
+    "key": "r0406",
+    "en": "On delay time",
+    "de": "Einschaltverzögerung"
+  },
+  {
+    "key": "r0407",
+    "en": "Off delay time",
+    "de": "Ausschaltverzögerung"
+  },
+  {
+    "key": "r0408",
+    "en": "(0.1..100 sec.)",
+    "de": "(0,1..100 Sek.)"
+  },
+  {
+    "key": "r0409",
+    "en": "Impulse time",
+    "de": "Impulsdauer"
+  },
+  {
+    "key": "r0410",
+    "en": "Impulse pause time",
+    "de": "Impulspausendauer"
+  },
+  {
+    "key": "r0411",
+    "en": "Time interval",
+    "de": "Messintervall"
+  },
+  {
+    "key": "r0412",
+    "en": "On frequency",
+    "de": "Einschaltfrequenz"
+  },
+  {
+    "key": "r0413",
+    "en": "Off frequency",
+    "de": "Ausschaltfrequenz"
+  },
+  {
+    "key": "r0414",
+    "en": "(0.1..10 Pulses/sec.)",
+    "de": "(0,1..10 Impulse/Sek.)"
+  },
+  {
+    "key": "r0415",
+    "en": "(0..1000 sec.)",
+    "de": "(0..1000 Sek.)"
+  },
+  {
+    "key": "r0416",
+    "en": "(0.1..1000 sec.)",
+    "de": "(0,1..1000 Sek.)"
+  },
+  {
+    "key": "r0417",
+    "en": "On time",
+    "de": "Einschaltzeit"
+  },
+  {
+    "key": "r0418",
+    "en": "Off time",
+    "de": "Ausschaltzeit"
+  },
+  {
+    "key": "r0419",
+    "en": "Repeat every",
+    "de": "Wiederholung alle"
+  },
+  {
+    "key": "r0420",
+    "en": "Initial state = Hi",
+    "de": "Initialzustand = Hi"
+  },
+  {
+    "key": "r0421",
+    "en": "Display state [Lo/Hi]",
+    "de": "Zustand einblenden [Lo/Hi]"
+  },
+  {
+    "key": "r0422",
+    "en": "OPC Server",
+    "de": "OPC-Server"
+  },
+  {
+    "key": "r0423",
+    "en": "Item",
+    "de": "Datenwort (Item)"
+  },
+  {
+    "key": "r0424",
+    "en": "Browse...",
+    "de": "Auswählen..."
+  },
+  {
+    "key": "r0425",
+    "en": "Do not apply remote control",
+    "de": "Externe Kommunikation nicht freigeben"
+  },
+  {
+    "key": "r0426",
+    "en": "OPC mode",
+    "de": "OPC verwenden"
+  },
+  {
+    "key": "r0427",
+    "en": "DDE mode",
+    "de": "DDE verwenden"
+  },
+  {
+    "key": "r0428",
+    "en": "Options EasyPort/OPC/DDE",
+    "de": "Optionen - EasyPort/OPC/DDE"
+  },
+  {
+    "key": "r0429",
+    "en": "Enable event buffer",
+    "de": "Ereignisse puffern"
+  },
+  {
+    "key": "r0430",
+    "en": "Digital Lo",
+    "de": "Digital Lo"
+  },
+  {
+    "key": "r0431",
+    "en": "Digital Hi",
+    "de": "Digital Hi"
+  },
+  {
+    "key": "r0432",
+    "en": "Digital Connection",
+    "de": "Digitaler Anschluss"
+  },
+  {
+    "key": "r0433",
+    "en": "State",
+    "de": "Zustand"
+  },
+  {
+    "key": "r0434",
+    "en": "[Lo/Hi]",
+    "de": "[Lo/Hi]"
+  },
+  {
+    "key": "r0435",
+    "en": "Indirect Activation (requires Internet access from an arbitrary computer)",
+    "de": "Indirekte Aktivierung (Aktivierungscode von einem beliebigen PC aus über eine Web-Seite generieren)"
+  },
+  {
+    "key": "r0436",
+    "en": "Please write down your license key shown below and visit the following Web page:",
+    "de": "Bitte notieren Sie den unten stehenden Lizenzschlüssel und rufen Sie auf einem PC mit Internetanschluss die folgende Seite auf:"
+  },
+  {
+    "key": "r0437",
+    "en": "FluidSIM could not be activated because your licenses are used up.|Please contact Festo under the phone number +49 700 37347242.",
+    "de": "FluidSIM konnte nicht aktiviert werden, weil alle Lizenzen verbraucht sind.|Bitte wenden Sie sich an Festo Didactic unter der Telefonnummer |0 800 3734724258 (innerhalb Deutschlands) oder| +49 700 3734724258 (aus allen anderen Ländern)"
+  },
+  {
+    "key": "r0438",
+    "en": "FluidSIM has been activated successfully.|There are %d licenses remaining.",
+    "de": "FluidSIM wurde erfolgreich aktiviert.|Es stehen noch %d Lizenzen zur Verfügung."
+  },
+  {
+    "key": "r0439",
+    "en": "Digital Technique (Compatibility with Siemens LOGO!Soft)",
+    "de": "Digitaltechnik (Kompatibilität zur Siemens LOGO!Soft)"
+  },
+  {
+    "key": "r0440",
+    "en": "Set open digital inputs of AND, NAND and NOT to Hi automatically",
+    "de": "Offene Digitaleingänge von AND, NAND und NOT automatisch auf Hi setzen"
+  },
+  {
+    "key": "r0441",
+    "en": "Show warning on open digital inputs",
+    "de": "Warnung bei offenen Digitaleingängen ausgeben"
+  },
+  {
+    "key": "r0442",
+    "en": "Print/Copy...",
+    "de": "Drucken/Kopieren..."
+  },
+  {
+    "key": "r0443",
+    "en": "Send to default printer",
+    "de": "Zum Standarddrucker senden"
+  },
+  {
+    "key": "r0444",
+    "en": "Open as text file",
+    "de": "Als Textdatei öffnen"
+  },
+  {
+    "key": "r0445",
+    "en": "Copy to clipboard",
+    "de": "In die Zwischenablage kopieren"
+  },
+  {
+    "key": "r0446",
+    "en": "Please keep this dialog window opened in any case until you|have entered the activation code and confirmed it.|Each activation event has its own different license key.",
+    "de": "Bitte lassen Sie dieses Dialogfenster geöffnet, bis Sie den|Aktivierungscode eingegeben und bestätigt haben, da bei jedem|Aktivierungsvorgang ein anderer Lizenzschlüssel generiert wird."
+  },
+  {
+    "key": "r0447",
+    "en": "FluidSIM License Manager",
+    "de": "FluidSIM Lizenzverwaltung"
+  },
+  {
+    "key": "r0448",
+    "en": "FluidSIM could not be executed because your license amount has been exceeded.",
+    "de": "FluidSIM konnte nicht gestartet werden, weil Ihre Lizenzanzahl überschritten ist."
+  },
+  {
+    "key": "r0449",
+    "en": "The following users are currently running FluidSIM:",
+    "de": "Unter den folgenden Benutzerkonten wird FluidSIM zurzeit ausgeführt:"
+  },
+  {
+    "key": "r0450",
+    "en": "Note: Depending on the geographical position of your site, you will find different telephone numbers for the software activation on the shipping box.",
+    "de": "Hinweis: Abhängig von Ihrem geografischen Standort finden Sie abweichende Telefonnummern für die Software-Aktivierung auf der Verpackung Ihrer Installationsmedien."
+  },
+  {
+    "key": "r0451",
+    "en": "The activation software will try to establish an Internet connection now.|If you disagree with this procedure or if it is prohibited by an existing firewall,|please choose \"<< Back\" and the option \"Indirect activation\".",
+    "de": "Die Aktivierungsprozedur versucht nun, eine direkte Internetverbindung aufzubauen.|Wenn Sie das nicht möchten oder mittels einer Firewall unterbunden haben, wählen Sie bitte \"<< Zurück\" und die \"Indirekte Aktivierung\"."
+  },
+  {
+    "key": "r0452",
+    "en": "In this case your Internet browser will open a page that shows your activation code.",
+    "de": "In diesem Fall wird Ihr Internetbrowser geöffnet, in dem Ihr Aktivierungscode angezeigt wird."
+  },
+  {
+    "key": "r0453",
+    "en": "<< &Back",
+    "de": "<< &Zurück"
+  },
+  {
+    "key": "r0454",
+    "en": "(0.01..100 sec.)",
+    "de": "(0,01..100 Sek.)"
+  },
+  {
+    "key": "r0455",
+    "en": "FluidSIM Deactivation",
+    "de": "FluidSIM Deaktivierung"
+  },
+  {
+    "key": "r0456",
+    "en": "FluidSIM is prepared to be deactivated.",
+    "de": "FluidSIM kann nun deaktiviert werden."
+  },
+  {
+    "key": "r0457",
+    "en": "Online Deactivation (requires internet access from this computer)",
+    "de": "Online-Deaktivierung (erfordert eine Internetverbindung von diesem PC aus)"
+  },
+  {
+    "key": "r0458",
+    "en": "Call Festo to deactivate FluidSIM",
+    "de": "FluidSIM telefonisch deaktivieren"
+  },
+  {
+    "key": "r0459",
+    "en": "Indirect Deactivation (generate deactivation PIN from an arbitrary computer by Internet)",
+    "de": "Indirekte Deaktivierung (Deaktivierungs-PIN von einem beliebigen PC aus über eine Web-Seite generieren)"
+  },
+  {
+    "key": "r0460",
+    "en": "The deactivation procedure will try to establish an Internet connection now.|If you disagree with this procedure or if it is prohibited by an existing firewall,|please choose \"<< Back\" and the option \"Indirect deactivation\".",
+    "de": "Die Deaktivierungsprozedur versucht nun, eine direkte Internetverbindung aufzubauen.|Wenn Sie das nicht möchten oder mittels einer Firewall unterbunden haben, wählen Sie bitte \"<< Zurück\" und die \"Indirekte Deaktivierung\"."
+  },
+  {
+    "key": "r0461",
+    "en": "Then, please run your Internet browser and visit the corresponding Web page.",
+    "de": "Danach öffnen Sie bitte Ihren Internetbrowser und rufen die angezeige Adresse manuell auf."
+  },
+  {
+    "key": "r0462",
+    "en": "Deactivation PIN",
+    "de": "Deaktivierungs-PIN"
+  },
+  {
+    "key": "r0463",
+    "en": "Please enter the deactivation PIN",
+    "de": "Bitte geben Sie die Deaktivierungs-PIN ein."
+  },
+  {
+    "key": "r0464",
+    "en": "Please contact Festo under the phone number|+49 700 3734724258|to deactivate FluidSIM.",
+    "de": "Bitte wenden Sie sich unter der Telefonnummer |0 800 3734724258 (innerhalb Deutschlands) oder| +49 700 3734724258 (aus allen anderen Ländern)|an Festo Didactic, um die Deaktivierungs-PIN zu erhalten."
+  },
+  {
+    "key": "r0465",
+    "en": "FluidSIM will now start your internet browser to contact the deactivation server.|Please get your individual deactivation PIN from the web site|and copy it into the edit field you will find in the next dialog.",
+    "de": "FluidSIM konnte den Registrierserver nicht direkt erreichen.|Es wird daher jetzt Ihr Internetbrowser gestartet.|Bitte kopieren Sie die Deaktivierungs-PIN von der Internetseite und fügen Sie ihn in das Eingabefeld des folgenden Dialogfensters ein"
+  },
+  {
+    "key": "r0466",
+    "en": "FluidSIM is being deactivated.|Please wait...",
+    "de": "FluidSIM wird deaktiviert.|Bitte warten Sie..."
+  },
+  {
+    "key": "r0467",
+    "en": "Please enter the individual deactivation PIN that|you have just copied from the FluidSIM deactivation site.",
+    "de": "Bitte fügen Sie die Deaktivierungs-PIN ein,|die Sie soeben auf der FluidSIM-Internetseite erhalten haben."
+  },
+  {
+    "key": "r0468",
+    "en": "Please enter the following TAN to finish the deactivation procedure.",
+    "de": "Bitte geben Sie die unten stehende TAN in Ihren Internetbrowser ein, um den Deaktivierungsvorgang abzuschließen."
+  },
+  {
+    "key": "r0469",
+    "en": "Piston rod type",
+    "de": "Kolbenstangentyp"
+  },
+  {
+    "key": "r0470",
+    "en": "Flow [g/s]",
+    "de": "Durchfluss [g/s]"
+  },
+  {
+    "key": "r0471",
+    "en": "Cylinder",
+    "de": "Zylinder"
+  },
+  {
+    "key": "r0472",
+    "en": "Fixed interval",
+    "de": "Festes Intervall"
+  },
+  {
+    "key": "r0473",
+    "en": "Scroll automatically",
+    "de": "Automatisch durchlaufen"
+  },
+  {
+    "key": "r0474",
+    "en": "Deviation gain K1",
+    "de": "Abweichungs-Verstärkung K1"
+  },
+  {
+    "key": "r0475",
+    "en": "Velocity damping K2",
+    "de": "Geschwindigkeitsdämpfung K2"
+  },
+  {
+    "key": "r0476",
+    "en": "Acceleration damping K3",
+    "de": "Beschleunigungsdämpfung K3"
+  },
+  {
+    "key": "r0477",
+    "en": "Line thickness",
+    "de": "Linienstärke"
+  },
+  {
+    "key": "r0478",
+    "en": "Position [mm]",
+    "de": "Weg [mm]"
+  },
+  {
+    "key": "r0479",
+    "en": "Acceleration [m/s²]",
+    "de": "Beschleunigung [m/s²]"
+  },
+  {
+    "key": "r0480",
+    "en": "Configure Cylinder",
+    "de": "Zylinder"
+  },
+  {
+    "key": "r0481",
+    "en": "Total gain",
+    "de": "Gesamtverstärkung"
+  },
+  {
+    "key": "r0482",
+    "en": "Control quantity offset",
+    "de": "Stellgrößenoffset"
+  },
+  {
+    "key": "r0483",
+    "en": "Volume",
+    "de": "Volumen"
+  },
+  {
+    "key": "r0484",
+    "en": "Corresponding component of electrical circuit:",
+    "de": "Zugehörige Komponente im elektrischen Schaltkreis:"
+  },
+  {
+    "key": "r0485",
+    "en": "Corresponding component of pneumatic circuit:",
+    "de": "Zugehörige Komponente im pneumatischen Schaltkreis:"
+  },
+  {
+    "key": "r0486",
+    "en": "Corresponding component of hydraulic circuit:",
+    "de": "Zugehörige Komponente im hydraulischen Schaltkreis:"
+  },
+  {
+    "key": "r0487",
+    "en": "Corresponding component of digital circuit:",
+    "de": "Zugehörige Komponente im digitalen Schaltkreis:"
+  },
+  {
+    "key": "r0488",
+    "en": "Set value voltage",
+    "de": "Sollwertspannung"
+  },
+  {
+    "key": "r0489",
+    "en": "Hysteresis",
+    "de": "Hysterese"
+  },
+  {
+    "key": "r0490",
+    "en": "&Force [lbf]",
+    "de": "&Kraft [lbf]"
+  },
+  {
+    "key": "r0491",
+    "en": "Standard Nominal Flow Rate",
+    "de": "Normal-Nenndurchfluss"
+  },
+  {
+    "key": "r0492",
+    "en": "Hydraulic resistance",
+    "de": "Hydraulischer Widerstand"
+  },
+  {
+    "key": "r0493",
+    "en": "Flow",
+    "de": "Durchfluss"
+  },
+  {
+    "key": "r0494",
+    "en": "Pressure difference",
+    "de": "Druckdifferenz"
+  },
+  {
+    "key": "r0495",
+    "en": "Minimum hydraulic resistance",
+    "de": "Minimaler hydraulischer Widerstand"
+  },
+  {
+    "key": "r0496",
+    "en": "Monochrome (Fax Group 4)",
+    "de": "Monochrom (Fax Gruppe 4)"
+  },
+  {
+    "key": "r0497",
+    "en": "Internal leakage",
+    "de": "Interne Leckage"
+  },
+  {
+    "key": "r0498",
+    "en": "Displacement",
+    "de": "Schluckvolumen"
+  },
+  {
+    "key": "r0499",
+    "en": "Moment of inertia",
+    "de": "Trägheitsmoment"
+  },
+  {
+    "key": "r0500",
+    "en": "External torque ",
+    "de": "Externes Drehmoment"
+  },
+  {
+    "key": "r0501",
+    "en": "Friction",
+    "de": "Reibung"
+  },
+  {
+    "key": "r0502",
+    "en": "Maximum flow rate",
+    "de": "Maximaler Volumenstrom"
+  },
+  {
+    "key": "r0503",
+    "en": "Rotation angle",
+    "de": "Schwenkwinkel"
+  },
+  {
+    "key": "r0504",
+    "en": "Position [Degree]",
+    "de": "Stellung [Grad]"
+  },
+  {
+    "key": "r0505",
+    "en": "Position [Radian]",
+    "de": "Stellung [Bogenmaß]"
+  },
+  {
+    "key": "r0506",
+    "en": "Proportional gain KP",
+    "de": "Proportionalbeiwert KP"
+  },
+  {
+    "key": "r0507",
+    "en": "Integral gain KI",
+    "de": "Integrierbeiwert KI"
+  },
+  {
+    "key": "r0508",
+    "en": "Derivation gain KD",
+    "de": "Differenzierbeiwert KD"
+  },
+  {
+    "key": "r0509",
+    "en": "Revolution",
+    "de": "Drehzahl"
+  },
+  {
+    "key": "r0510",
+    "en": "Displacement",
+    "de": "Verdrängungsvolumen"
+  },
+  {
+    "key": "r0511",
+    "en": "Maximum pressure",
+    "de": "Maximaler Druck"
+  },
+  {
+    "key": "r0512",
+    "en": "Valve type",
+    "de": "Ventiltyp"
+  },
+  {
+    "key": "r0513",
+    "en": "One active area",
+    "de": "Eine Wirkfläche"
+  },
+  {
+    "key": "r0514",
+    "en": "Two active areas",
+    "de": "Zwei Wirkflächen"
+  },
+  {
+    "key": "r0515",
+    "en": "Area A",
+    "de": "Fläche A"
+  },
+  {
+    "key": "r0516",
+    "en": "Area B",
+    "de": "Fläche B"
+  },
+  {
+    "key": "r0517",
+    "en": "Spring pressure",
+    "de": "Federdruck"
+  },
+  {
+    "key": "r0518",
+    "en": "Polytropic exponent",
+    "de": "Polytropenexponent"
+  },
+  {
+    "key": "r0519",
+    "en": "Area ratio",
+    "de": "Flächenverhältnis"
+  },
+  {
+    "key": "r0520",
+    "en": "Active area ",
+    "de": "Wirkfläche"
+  },
+  {
+    "key": "r0521",
+    "en": "Volume [l]",
+    "de": "Volumen [l]"
+  },
+  {
+    "key": "r0522",
+    "en": "Volume [US gal]",
+    "de": "Volumen [US gal]"
+  },
+  {
+    "key": "r0523",
+    "en": "Volume [UK gal]",
+    "de": "Volumen [UK gal]"
+  },
+  {
+    "key": "r0524",
+    "en": "Volume [ccm]",
+    "de": "Volumen [ccm]"
+  },
+  {
+    "key": "r0525",
+    "en": "Total volume [l]",
+    "de": "Gesamtvolumen [l]"
+  },
+  {
+    "key": "r0526",
+    "en": "Total volume [US gal]",
+    "de": "Gesamtvolumen [US gal]"
+  },
+  {
+    "key": "r0527",
+    "en": "Total volume [UK gal]",
+    "de": "Gesamtvolumen [UK gal]"
+  },
+  {
+    "key": "r0528",
+    "en": "Total volume [ccm]",
+    "de": "Gesamtvolumen [ccm]"
+  },
+  {
+    "key": "r0529",
+    "en": "Display Pressure",
+    "de": "Druck einblenden"
+  },
+  {
+    "key": "r0530",
+    "en": "Range selection",
+    "de": "Bereichswahl"
+  },
+  {
+    "key": "r0531",
+    "en": "Control parameters",
+    "de": "Regelparameter"
+  },
+  {
+    "key": "r0532",
+    "en": "Signal type",
+    "de": "Signaltyp"
+  },
+  {
+    "key": "r0533",
+    "en": "Rectangle",
+    "de": "Rechteck"
+  },
+  {
+    "key": "r0534",
+    "en": "Sine",
+    "de": "Sinus"
+  },
+  {
+    "key": "r0535",
+    "en": "Triangle",
+    "de": "Dreieck"
+  },
+  {
+    "key": "r0536",
+    "en": "Signal parameters",
+    "de": "Signalparameter"
+  },
+  {
+    "key": "r0537",
+    "en": "Frequency",
+    "de": "Frequenz"
+  },
+  {
+    "key": "r0538",
+    "en": "Amplitude",
+    "de": "Amplitude"
+  },
+  {
+    "key": "r0539",
+    "en": "y offset",
+    "de": "y-Versatz"
+  },
+  {
+    "key": "r0540",
+    "en": "Thin",
+    "de": "Dünn"
+  },
+  {
+    "key": "r0541",
+    "en": "Thick",
+    "de": "Dick"
+  },
+  {
+    "key": "r0542",
+    "en": "Begin",
+    "de": "Anfang"
+  },
+  {
+    "key": "r0543",
+    "en": "End",
+    "de": "Ende"
+  },
+  {
+    "key": "r0544",
+    "en": "Instantaneous Flow",
+    "de": "Momentaner Durchfluss"
+  },
+  {
+    "key": "r0545",
+    "en": "Cumulative Flow",
+    "de": "Durchgeflossene Gesamtmenge"
+  },
+  {
+    "key": "r0546",
+    "en": "Display",
+    "de": "Anzeige"
+  },
+  {
+    "key": "r0547",
+    "en": "Reset",
+    "de": "Zurücksetzen"
+  },
+  {
+    "key": "r0548",
+    "en": "Throttle",
+    "de": "Drossel"
+  },
+  {
+    "key": "r0549",
+    "en": "Check valve",
+    "de": "Rückschlagventil"
+  },
+  {
+    "key": "r0550",
+    "en": "Curve...",
+    "de": "Kennlinie..."
+  },
+  {
+    "key": "r0551",
+    "en": "Accumulator",
+    "de": "Speicher"
+  },
+  {
+    "key": "r0552",
+    "en": "Way valve",
+    "de": "Wegeventil"
+  },
+  {
+    "key": "r0553",
+    "en": "Pneumatic spring",
+    "de": "Pneumatische Feder"
+  },
+  {
+    "key": "r0554",
+    "en": "External supply",
+    "de": "Externe Versorgung"
+  },
+  {
+    "key": "r0555",
+    "en": "Reversible",
+    "de": "Reversibel"
+  },
+  {
+    "key": "r0556",
+    "en": "Horizontal",
+    "de": "Horizontal"
+  },
+  {
+    "key": "r0557",
+    "en": "Vertical",
+    "de": "Vertikal"
+  },
+  {
+    "key": "r0558",
+    "en": "Dominant Signal",
+    "de": "Dominierendes Signal"
+  },
+  {
+    "key": "r0559",
+    "en": "One piston rod",
+    "de": "Eine Kolbenstange"
+  },
+  {
+    "key": "r0560",
+    "en": "Two piston rods",
+    "de": "Zwei Kolbenstangen"
+  },
+  {
+    "key": "r0561",
+    "en": "Through",
+    "de": "durchgehend"
+  },
+  {
+    "key": "r0562",
+    "en": "No piston rod",
+    "de": "Ohne Kolbenstange"
+  },
+  {
+    "key": "r0563",
+    "en": "with magnetic clutch",
+    "de": "mit Magnetkupplung"
+  },
+  {
+    "key": "r0564",
+    "en": "with slide",
+    "de": "mit Schlitten"
+  },
+  {
+    "key": "r0565",
+    "en": "Cylinder type",
+    "de": "Zylindertyp"
+  },
+  {
+    "key": "r0566",
+    "en": "Single acting (Extension)",
+    "de": "Einfachwirkend (Ausfahren)"
+  },
+  {
+    "key": "r0567",
+    "en": "Single acting (Retraction)",
+    "de": "Einfachwirkend (Einfahren)"
+  },
+  {
+    "key": "r0568",
+    "en": "Spring return",
+    "de": "Federrückstellung"
+  },
+  {
+    "key": "r0569",
+    "en": "Double acting",
+    "de": "Doppeltwirkend"
+  },
+  {
+    "key": "r0570",
+    "en": "Cushioning",
+    "de": "Endlagendämpfung"
+  },
+  {
+    "key": "r0571",
+    "en": "adjustable",
+    "de": "einstellbar"
+  },
+  {
+    "key": "r0572",
+    "en": "Sensing",
+    "de": "Abfrage"
+  },
+  {
+    "key": "r0573",
+    "en": "Properties",
+    "de": "Eigenschaften"
+  },
+  {
+    "key": "r0574",
+    "en": "Piston diameter",
+    "de": "Kolbendurchmesser"
+  },
+  {
+    "key": "r0575",
+    "en": "Piston rod diameter",
+    "de": "Kolbenstangendurchmesser"
+  },
+  {
+    "key": "r0576",
+    "en": "Mounting angle",
+    "de": "Einbauwinkel"
+  },
+  {
+    "key": "r0577",
+    "en": "Moving mass",
+    "de": "Bewegte Masse"
+  },
+  {
+    "key": "r0578",
+    "en": "Calculated parameters",
+    "de": "Abgeleitete Parameter"
+  },
+  {
+    "key": "r0579",
+    "en": "Angular degrees",
+    "de": "Winkelgrade"
+  },
+  {
+    "key": "r0580",
+    "en": "Radian measure",
+    "de": "Bogenmaß"
+  },
+  {
+    "key": "r0581",
+    "en": "Force profile",
+    "de": "Kraftprofil"
+  },
+  {
+    "key": "r0582",
+    "en": "Constant force",
+    "de": "Konstante Kraft"
+  },
+  {
+    "key": "r0583",
+    "en": "Variable force",
+    "de": "Variable Kraft"
+  },
+  {
+    "key": "r0584",
+    "en": "Range",
+    "de": "Bereich"
+  },
+  {
+    "key": "r0585",
+    "en": "Parameters",
+    "de": "Parameter"
+  },
+  {
+    "key": "r0586",
+    "en": "Actuating Labels",
+    "de": "Betätigungsmarken"
+  },
+  {
+    "key": "r0587",
+    "en": "Delete",
+    "de": "Löschen"
+  },
+  {
+    "key": "r0588",
+    "en": "Delete all",
+    "de": "Alle löschen"
+  },
+  {
+    "key": "r0589",
+    "en": "Static friction coefficient",
+    "de": "Haftreibungskoeffizient"
+  },
+  {
+    "key": "r0590",
+    "en": "Sliding friction coefficient",
+    "de": "Gleitreibungskoeffizient"
+  },
+  {
+    "key": "r0591",
+    "en": "Switching position",
+    "de": "Schaltstellung"
+  },
+  {
+    "key": "r0592",
+    "en": "Signal",
+    "de": "Signal"
+  },
+  {
+    "key": "r0593",
+    "en": "Corresponding components",
+    "de": "Zugehörige Komponenten"
+  },
+  {
+    "key": "r0594",
+    "en": "Max. Revolution",
+    "de": "Max. Drehzahl"
+  },
+  {
+    "key": "r0595",
+    "en": "Constant",
+    "de": "Konstant"
+  },
+  {
+    "key": "r0596",
+    "en": "&Force [kN]",
+    "de": "&Kraft [kN]"
+  },
+  {
+    "key": "r0597",
+    "en": "External link",
+    "de": "Externe Verknüpfung"
+  },
+  {
+    "key": "r0598",
+    "en": "Background",
+    "de": "Im Hintergrund"
+  },
+  {
+    "key": "r0599",
+    "en": "Foreground",
+    "de": "Im Vordergrund"
+  },
+  {
+    "key": "r0600",
+    "en": "File path",
+    "de": "Dateipfad"
+  },
+  {
+    "key": "r0601",
+    "en": "External load",
+    "de": "Externe Last"
+  },
+  {
+    "key": "r0602",
+    "en": "Select material",
+    "de": "Auswahl der Materialien"
+  },
+  {
+    "key": "r0603",
+    "en": "Steel on steel",
+    "de": "Stahl auf Stahl"
+  },
+  {
+    "key": "r0604",
+    "en": "Cast iron on cast iron",
+    "de": "Gusseisen auf Gusseisen"
+  },
+  {
+    "key": "r0605",
+    "en": "Wood on wood",
+    "de": "Holz auf Holz"
+  },
+  {
+    "key": "r0606",
+    "en": "Steel on wood",
+    "de": "Stahl auf Holz"
+  },
+  {
+    "key": "r0607",
+    "en": "Steel on ice",
+    "de": "Stahl auf Eis"
+  },
+  {
+    "key": "r0608",
+    "en": "Tire on asphalt",
+    "de": "Reifen auf Asphalt"
+  },
+  {
+    "key": "r0609",
+    "en": "Enter manually",
+    "de": "Manuelle Eingabe"
+  },
+  {
+    "key": "r0610",
+    "en": "Note",
+    "de": "Hinweis"
+  },
+  {
+    "key": "r0611",
+    "en": "Calculation of friction force also depends on cylinder's mounting angle (see \"%s\").",
+    "de": "Bei der Berechnung der Reibkraft wird der Einbauwinkel berücksichtigt (siehe \"%s\")."
+  },
+  {
+    "key": "r0612",
+    "en": "Voltage",
+    "de": "Spannung"
+  },
+  {
+    "key": "r0613",
+    "en": "Cylinder retracted",
+    "de": "Zylinder eingefahren"
+  },
+  {
+    "key": "r0614",
+    "en": "Cylinder extracted",
+    "de": "Zylinder ausgefahren"
+  },
+  {
+    "key": "r0615",
+    "en": "Configuration",
+    "de": "Konfiguration"
+  },
+  {
+    "key": "r0616",
+    "en": "Torque ",
+    "de": "Drehmoment"
+  },
+  {
+    "key": "r0617",
+    "en": "Selection",
+    "de": "Auswahl"
+  },
+  {
+    "key": "r0618",
+    "en": "All",
+    "de": "Alle"
+  },
+  {
+    "key": "r0619",
+    "en": "Options - Terminal assignment diagram",
+    "de": "Optionen - Klemmenbelegungsliste"
+  },
+  {
+    "key": "r0620",
+    "en": "Optimize",
+    "de": "Optimierung"
+  },
+  {
+    "key": "r0621",
+    "en": "Wire up",
+    "de": "Verdrahtung"
+  },
+  {
+    "key": "r0622",
+    "en": "Arrange terminals clearly",
+    "de": "Übersichtliche Klemmenbelegung"
+  },
+  {
+    "key": "r0623",
+    "en": "Reduce number of terminals",
+    "de": "Verringerte Klemmenanzahl"
+  },
+  {
+    "key": "r0624",
+    "en": "Logical order",
+    "de": "Logische Reihenfolge"
+  },
+  {
+    "key": "r0625",
+    "en": "Prefer bridges",
+    "de": "Brücken bevorzugen"
+  },
+  {
+    "key": "r0626",
+    "en": "Hydraulic pressure",
+    "de": "Hydraulischer Druck"
+  },
+  {
+    "key": "r0627",
+    "en": "Warning on vapor pressure",
+    "de": "Warnung beim Erreichen des Dampfdrucks ausgeben"
+  },
+  {
+    "key": "r0628",
+    "en": "Vapor pressure",
+    "de": "Dampfdruck"
+  },
+  {
+    "key": "r0629",
+    "en": "Terminal designation",
+    "de": "Klemmenbezeichnung"
+  },
+  {
+    "key": "r0630",
+    "en": "Vacuum",
+    "de": "Unterdruck"
+  },
+  {
+    "key": "r0631",
+    "en": "Direct EasyPort Connection",
+    "de": "Direkte EasyPort-Verbindung"
+  },
+  {
+    "key": "r0632",
+    "en": "Synchronize input and output",
+    "de": "Eingang und Ausgang synchronisieren"
+  },
+  {
+    "key": "r0633",
+    "en": "In use",
+    "de": "In Gebrauch"
+  },
+  {
+    "key": "r0634",
+    "en": "Not available",
+    "de": "Nicht verfügbar"
+  },
+  {
+    "key": "r0635",
+    "en": "Module",
+    "de": "Modul"
+  },
+  {
+    "key": "r0636",
+    "en": "Modules",
+    "de": "Module"
+  },
+  {
+    "key": "r0637",
+    "en": "Port number",
+    "de": "Port-Nummer"
+  },
+  {
+    "key": "r0638",
+    "en": "Serial port",
+    "de": "Serielle Schnittstelle"
+  },
+  {
+    "key": "r0639",
+    "en": "Connection color",
+    "de": "Anschlussfarbe"
+  },
+  {
+    "key": "r0640",
+    "en": "Connection established",
+    "de": "Verbindung intakt"
+  },
+  {
+    "key": "r0641",
+    "en": "No connection",
+    "de": "Keine Verbindung"
+  },
+  {
+    "key": "r0642",
+    "en": "List ports with connected EasyPorts only",
+    "de": "Nur Verbindungen mit angeschlossenen EasyPorts anzeigen"
+  },
+  {
+    "key": "r0643",
+    "en": "EasyPort Assignment",
+    "de": "EasyPort-Zuordnung"
+  },
+  {
+    "key": "r0644",
+    "en": "Duration",
+    "de": "Zeitdauer"
+  },
+  {
+    "key": "r0645",
+    "en": "Current limit",
+    "de": "Strombegrenzung"
+  },
+  {
+    "key": "r0646",
+    "en": "Idle revolution",
+    "de": "Leerlaufdrehzahl"
+  },
+  {
+    "key": "r0647",
+    "en": "The license is only released after you have called Festo.",
+    "de": "Die Lizenz wird erst freigegeben, nachdem Sie sich mit Festo in Verbindung gesetzt haben."
+  },
+  {
+    "key": "r0648",
+    "en": "Voltage profile",
+    "de": "Spannungsprofil"
+  },
+  {
+    "key": "r0649",
+    "en": "Time",
+    "de": "Zeit"
+  },
+  {
+    "key": "r0650",
+    "en": "Edit profile...",
+    "de": "Profil bearbeiten..."
+  },
+  {
+    "key": "r0651",
+    "en": "Loop",
+    "de": "Schleife"
+  },
+  {
+    "key": "r0652",
+    "en": "Measuring range",
+    "de": "Messbereich"
+  },
+  {
+    "key": "r0653",
+    "en": "Spool land",
+    "de": "Steuerkante"
+  },
+  {
+    "key": "r0654",
+    "en": "Jump current",
+    "de": "Sprungstrom"
+  },
+  {
+    "key": "r0655",
+    "en": "Port A",
+    "de": "Anschluss A"
+  },
+  {
+    "key": "r0656",
+    "en": "Port B",
+    "de": "Anschluss B"
+  },
+  {
+    "key": "r0657",
+    "en": "Relative spool overlap",
+    "de": "Relative Überdeckung"
+  },
+  {
+    "key": "r0658",
+    "en": "- Configurable cylinders",
+    "de": "- Konfigurierbare Zylinder"
+  },
+  {
+    "key": "r0659",
+    "en": "- Proportional technology and control engineering",
+    "de": "- Proportional- und Regelungstechnik"
+  },
+  {
+    "key": "r0660",
+    "en": "- Electric terminal assignment diagrams",
+    "de": "- Elektrische Klemmenbelegungslisten"
+  },
+  {
+    "key": "r0661",
+    "en": "Setpoints",
+    "de": "Sollwerte"
+  },
+  {
+    "key": "r0662",
+    "en": "Ramps",
+    "de": "Rampen"
+  },
+  {
+    "key": "r0663",
+    "en": "Operating mode",
+    "de": "Betriebsart"
+  },
+  {
+    "key": "r0664",
+    "en": "Switching time",
+    "de": "Umschaltzeit"
+  },
+  {
+    "key": "r0665",
+    "en": "Wait for switching time",
+    "de": "Umschaltzeit abwarten"
+  },
+  {
+    "key": "r0666",
+    "en": "Advance setpoints",
+    "de": "Sollwerte weiterschalten"
+  },
+  {
+    "key": "r0667",
+    "en": "External control",
+    "de": "Externe Auswahl"
+  },
+  {
+    "key": "r0668",
+    "en": "Search",
+    "de": "Suchen"
+  },
+  {
+    "key": "r0669",
+    "en": "Cross-reference",
+    "de": "Querverweis"
+  },
+  {
+    "key": "r0670",
+    "en": "Open cross-reference file",
+    "de": "Querverweis-Datei öffnen"
+  },
+  {
+    "key": "r0671",
+    "en": "Target text",
+    "de": "Zieltext"
+  },
+  {
+    "key": "r0672",
+    "en": "Display target text",
+    "de": "Zieltext anzeigen"
+  },
+  {
+    "key": "r0673",
+    "en": "Default",
+    "de": "Standard"
+  },
+  {
+    "key": "r0674",
+    "en": "Initial step",
+    "de": "Anfangsschritt"
+  },
+  {
+    "key": "r0675",
+    "en": "Enclosing step",
+    "de": "Einschließender Schritt"
+  },
+  {
+    "key": "r0676",
+    "en": "Initial enclosing step",
+    "de": "Einschließender Anfangsschritt"
+  },
+  {
+    "key": "r0677",
+    "en": "Macro-step",
+    "de": "Makroschritt"
+  },
+  {
+    "key": "r0678",
+    "en": "???FREI???",
+    "de": "???FREI???"
+  },
+  {
+    "key": "r0679",
+    "en": "Activation link",
+    "de": "Aktivierungsverbindung"
+  },
+  {
+    "key": "r0680",
+    "en": "Macro input",
+    "de": "Makroeingang"
+  },
+  {
+    "key": "r0681",
+    "en": "Macro output",
+    "de": "Makroausgang"
+  },
+  {
+    "key": "r0682",
+    "en": "Simple step",
+    "de": "Einfacher Schritt"
+  },
+  {
+    "key": "r0683",
+    "en": "Transition",
+    "de": "Transition"
+  },
+  {
+    "key": "r0684",
+    "en": "Step",
+    "de": "Schritt"
+  },
+  {
+    "key": "r0685",
+    "en": "Action",
+    "de": "Aktion"
+  },
+  {
+    "key": "r0686",
+    "en": "Simple action",
+    "de": "Einfache Aktion"
+  },
+  {
+    "key": "r0687",
+    "en": "Conditional action",
+    "de": "Bedingte Aktion"
+  },
+  {
+    "key": "r0688",
+    "en": "Action on activation",
+    "de": "Aktion bei Aktivierung"
+  },
+  {
+    "key": "r0689",
+    "en": "Action on deactivation",
+    "de": "Aktion bei Deaktivierung"
+  },
+  {
+    "key": "r0690",
+    "en": "Action on event",
+    "de": "Aktion bei Ereignis"
+  },
+  {
+    "key": "r0691",
+    "en": "Assignation",
+    "de": "Zuweisung"
+  },
+  {
+    "key": "r0692",
+    "en": "Allocation",
+    "de": "Zuordnung"
+  },
+  {
+    "key": "r0693",
+    "en": "Condition/event",
+    "de": "Bedingung/Ereignis"
+  },
+  {
+    "key": "r0694",
+    "en": "Description",
+    "de": "Beschreibung"
+  },
+  {
+    "key": "r0695",
+    "en": "Display description instead of formula",
+    "de": "Beschreibung statt Formel anzeigen"
+  },
+  {
+    "key": "r0696",
+    "en": "Variable/output",
+    "de": "Variable/Ausgang"
+  },
+  {
+    "key": "r0697",
+    "en": "Type",
+    "de": "Typ"
+  },
+  {
+    "key": "r0698",
+    "en": "Variable...",
+    "de": "Variable..."
+  },
+  {
+    "key": "r0699",
+    "en": "Condition",
+    "de": "Bedingung"
+  },
+  {
+    "key": "r0700",
+    "en": "GRAFCET variables",
+    "de": "GRAFCET-Variablen"
+  },
+  {
+    "key": "r0701",
+    "en": "Partial GRAFCET",
+    "de": "Teil-GRAFCET"
+  },
+  {
+    "key": "r0702",
+    "en": "Compulsory command",
+    "de": "Zwangssteuernder Befehl"
+  },
+  {
+    "key": "r0703",
+    "en": "Steps...",
+    "de": "Schritte..."
+  },
+  {
+    "key": "r0704",
+    "en": "Inputs",
+    "de": "Eingänge"
+  },
+  {
+    "key": "r0705",
+    "en": "Outputs",
+    "de": "Ausgänge"
+  },
+  {
+    "key": "r0706",
+    "en": "Partial GRAFCET...",
+    "de": "Teil-GRAFCET..."
+  },
+  {
+    "key": "r0707",
+    "en": "Command",
+    "de": "Befehl"
+  },
+  {
+    "key": "r0708",
+    "en": "Enclosed partial GRAFCETs",
+    "de": "Eingeschlossene Teil-GRAFCETs"
+  },
+  {
+    "key": "r0709",
+    "en": "Connection ID/target information",
+    "de": "Verbindungskennzeichen/Zielhinweis"
+  },
+  {
+    "key": "r0710",
+    "en": "On-delay",
+    "de": "Anzugverzögerung"
+  },
+  {
+    "key": "r0711",
+    "en": "Off-delay",
+    "de": "Abfallverzögerung"
+  },
+  {
+    "key": "r0712",
+    "en": "Variable",
+    "de": "Variable"
+  },
+  {
+    "key": "r0713",
+    "en": "Time limit",
+    "de": "Zeitbegrenzung"
+  },
+  {
+    "key": "r0714",
+    "en": "Delay",
+    "de": "Verzögerung"
+  },
+  {
+    "key": "r0715",
+    "en": "View - GRAFCET",
+    "de": "Ansicht - GRAFCET"
+  },
+  {
+    "key": "r0716",
+    "en": "Display",
+    "de": "Anzeige"
+  },
+  {
+    "key": "r0717",
+    "en": "Use settings of individual elements",
+    "de": "Einstellung der einzelnen Elemente verwenden"
+  },
+  {
+    "key": "r0718",
+    "en": "Description, if available",
+    "de": "Beschreibung, wenn vorhanden"
+  },
+  {
+    "key": "r0719",
+    "en": "Always show formula",
+    "de": "Immer Formel"
+  },
+  {
+    "key": "r0720",
+    "en": "Variables",
+    "de": "Variablen"
+  },
+  {
+    "key": "r0721",
+    "en": "Steps",
+    "de": "Schritte"
+  },
+  {
+    "key": "r0722",
+    "en": "Apply",
+    "de": "Übernehmen"
+  },
+  {
+    "key": "r0723",
+    "en": "Quantity values",
+    "de": "Zustandsgrößen"
+  },
+  {
+    "key": "r0724",
+    "en": "Priority for connected hardware",
+    "de": "Vorrang bei angeschlossener Hardware"
+  },
+  {
+    "key": "r0725",
+    "en": "Priority active",
+    "de": "Vorrang aktiv"
+  },
+  {
+    "key": "r0726",
+    "en": "Priority inactive",
+    "de": "Vorrang inaktiv"
+  }
+]
