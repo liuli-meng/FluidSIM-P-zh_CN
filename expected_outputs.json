@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "description": "Canonical byte-exact outputs of build_all_zh.py (optimized build, 2026-12-18). Paths are relative to the workspace root.",
+  "description": "Canonical byte-exact outputs of build_all_zh.py (2026-12-30: fix 0x41ba60 xor30k paste bug & shared actuator label).",
   "outputs": {
     "Pneumatic软件/Pneumatic/bin/fl_sim_p.exe": {
-      "size": 2486272,
-      "sha256": "5aeaaf0e516e1d5a0a5ea5b6aad468906518234b7c233a947c0e2a1a8f8e71cb"
+      "size": 2490368,
+      "sha256": "a54884022b3b352f27e5e69d1085ac0757f481168d5d95da348e03ef42c012b3"
     },
     "Pneumatic软件/Pneumatic/bin/lang_map.bin": {
-      "size": 25425,
-      "sha256": "6baec65d800eb68cf693b336fb9328b8ff215854504a15df68bbb0fab19d5f51"
+      "size": 25423,
+      "sha256": "6adf6aa1c0988563e832b5f5ead0a9df98c68c8b49fa52dde0609c6d6e7e236b"
     },
     "Pneumatic软件/Pneumatic/bin/lang001.bin": {
       "size": 30814,

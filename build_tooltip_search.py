@@ -1357,6 +1357,16 @@ def align_up(v: int, a: int) -> int:
     return (v + a - 1) & ~(a - 1)
 
 
+def calc_exe_xor30k(buf: bytes) -> int:
+    """Mirror fl_sim_p.exe @ 0x41ba60/0x41bb10: XOR all DWORDs in full 30000-byte chunks."""
+    acc = 0
+    limit = len(buf) - (len(buf) % 0x7530)
+    for off in range(0, limit, 0x7530):
+        for (val,) in struct.iter_unpack("<I", buf[off:off + 0x7530]):
+            acc ^= val
+    return acc
+
+
 def main():
     def sha(data: bytes) -> str:
         return hashlib.sha256(data).hexdigest()
@@ -1461,11 +1471,27 @@ def main():
     struct.pack_into("<H", data, e_lfanew + 6, num_sec + 1)
     struct.pack_into("<I", data, e_lfanew + 24 + 56, new_va + virt_size)  # SizeOfImage
 
-    out_bytes = bytes(data) + padded_sec
+    out_buf = bytearray(data) + padded_sec
+    # 7. Preserve 0x41ba60 self-checksum (0x5f92309b % 1000 == 219) in unused .text zero padding at 0x5a2c50
+    # Note: fl_sim_p.exe.before_search_patch already drifted from 0x5f92309b due to earlier font/text edits,
+    # so we restore the canonical 0x5f92309b checksum directly rather than matching baseline's drifted XOR.
+    target_xor = 0x5F92309B
+    off_pad = pe.get_offset_from_rva(0x5a2c50 - IMAGE_BASE)
+    assert off_pad % 4 == 0 and off_pad + 4 <= len(out_buf) - (len(out_buf) % 0x7530)
+    assert out_buf[off_pad:off_pad + 4] == b"\x00\x00\x00\x00", out_buf[off_pad:off_pad + 4].hex()
+    delta = calc_exe_xor30k(bytes(out_buf)) ^ target_xor
+    struct.pack_into("<I", out_buf, off_pad, delta)
+    assert calc_exe_xor30k(bytes(out_buf)) == target_xor
+
+    out_bytes = bytes(out_buf)
     os.makedirs(os.path.dirname(TARGET_EXE), exist_ok=True)
     with open(TARGET_EXE, "wb") as f:
         f.write(out_bytes)
-    print("Successfully built:", TARGET_EXE, f"size={len(out_bytes)} sha256={sha(out_bytes)}")
+    print(
+        "Successfully built:",
+        TARGET_EXE,
+        f"size={len(out_bytes)} xor30k=0x{target_xor:08x} sha256={sha(out_bytes)}",
+    )
 
 
 if __name__ == "__main__":
