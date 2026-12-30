@@ -1,11 +1,13 @@
 import json, os
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
+from zh_paths import BACKUP_DIR, BASE_DIR
+
 SCRATCH = _HERE
-BACKUP_ANM = os.path.join(SCRATCH, "backup", "bin", "ad_anm.dll")
-OUT_ANM = os.path.normpath(os.path.join(_HERE, "..", "Pneumatic软件", "Pneumatic", "bin", "ad_anm.dll"))
-BACKUP_TV = os.path.join(SCRATCH, "backup", "dida", "tv.ind")
-OUT_TV = os.path.normpath(os.path.join(_HERE, "..", "Pneumatic软件", "Pneumatic", "dida", "tv.ind"))
+BACKUP_ANM = str(BACKUP_DIR / "bin" / "ad_anm.dll")
+OUT_ANM = str(BASE_DIR / "bin" / "ad_anm.dll")
+BACKUP_TV = str(BACKUP_DIR / "dida" / "tv.ind")
+OUT_TV = str(BASE_DIR / "dida" / "tv.ind")
 
 ANM_MAP = {
     "[13] Signalsteuerung: Speicherprogrammierte Steuerungen": "[13] 信号控制: 可编程序控制器 (PLC)",

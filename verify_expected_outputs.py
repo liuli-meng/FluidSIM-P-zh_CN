@@ -12,6 +12,8 @@ import json
 import pathlib
 import sys
 
+from zh_paths import BASE_DIR
+
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 MANIFEST = HERE / "expected_outputs.json"
@@ -30,7 +32,8 @@ def main():
     outputs = spec["outputs"]
     failures = []
     for rel, expected in outputs.items():
-        path = ROOT / rel
+        parts = pathlib.PurePosixPath(rel).parts
+        path = BASE_DIR.joinpath(*parts[2:])
         if not path.is_file():
             failures.append("%s: missing" % rel)
             continue

@@ -1,0 +1,4314 @@
+049 Deutsch	
+001 English	
+034 Español	
+039 Italiano	
+033 Français	
+007 Ğóññêèé	
+090 Turkish	
+886 Chinese (Big5)	
+082 Korean	
+055 Portuguese	
+
+049 Abschalt-/Bremssenkventil	
+001 Shutoff/counteracting valve	
+034 Válvula de desconexión y frenado	
+039 Intercettazione/valvola antagonista	
+033 Réducteur de déconnexion/freinage	
+090 Kapama-/Frenleme valfi	
+090 Dışarıdan kontrollü basınç sınırlama valfi	
+886 ½ØÖ¹·§	
+886 Ğ¶ºÉ·§	
+082 ¼Ë-¿ÀÇÁ/Ä«¿îÅÍ ¹ë·±½º ¹ëºê	
+055 Válvula de fechamento/de contrabalanço	
+
+049 Absperrventil	
+001 Shutoff valve	
+034 Válvula de cierre	
+039 Valvola di intercettazione	
+033 Robinet d'isolement	
+090 Kapama valfi	
+886 ½ØÖ¹·§	
+886 ÓÍÂ·¿ª¹Ø	
+082 Ã¼Å© ¹ëºê	
+055 Válvula de fechamento	
+
+049 Zustandsanzeiger	
+001 Status indicator	
+034 Indicador de estado	
+039 Indicatore di stato	
+033 Indicateur d'état	
+007 Èíäèêàòîğ ñîñòîÿíèÿ	
+090 Durum göstergesi	
+886 Ö¸Ê¾Æ÷	
+886 ×´Ì¬Ö¸Ê¾Æ÷	
+082 »óÅÂ Ç¥½Ã±â	
+055 Indicador de status	
+
+049 Antriebsaggregat	
+001 Pump unit	
+034 Grupo motriz	
+039 Unità pompa	
+033 Unité d'entraînement	
+090 Tahrik organi birimi	
+090 Enerji besleme birimi	
+886 ±ÃÕ¾	
+886 ÒºÑ¹Ô´	
+082 ÆßÇÁ	
+055 Bomba	
+
+049 Antriebsaggregat, vereinfachte Darstellung	
+001 Pump unit (simplified representation)	
+034 Grupo motriz (simplificado)	
+039 {Unità pompa (semplificata)	
+039 Unità pompa (semplificata)	
+033 Unité d'entraînement, représentation simplifiée	
+090 Tahrik organi birimi, basitçe gösterim	
+090 Enerji besleme birimi, basitleştirilmiş gösterimi	
+886 ±Ã£¬¼ò»¯·ûºÅ	
+886 ÒºÑ¹Ô´£¬¼òÂÔ·ûºÅ	
+082 ÆßÇÁ (°£·«±âÈ£)	
+055 Bomba (simplificada)	
+
+049 Rückschlagventil	
+001 Check valve	
+034 Válvula antirretorno	
+039 Valvola di ritegno	
+033 Clapet antiretour	
+090 Çek valf	
+886 µ¥Ïò·§	
+082 Ã¼Å© ¹ëºê	
+055 Válvula de retenção	
+
+049 Wegeventil	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+001 Way Valve	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+034 Válvula de vías	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+039 Valvola a vie	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+033 Distributeur	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+090 Yön kontrol valfi	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+886 ·½Ïò·§	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+886 »»Ïò·§	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+082 Way ¹ëºê	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+055 Válvula de vias	; PN1.CT PN2.CT PN3.CT PN4.CT PN5.CT ME1.CT ME2.CT ME3.CT ME4.CT ME5.CT ME6.CT ME7.CT ME8.CT EL1.CT EL2.CT EL3.CT EL4.CT EL5.CT CV2.CT CV3.CT CV4.CT CV5
+
+049 Anschluss	
+001 Connection	
+034 Conexión	
+039 Connessione	
+033 Raccord	
+090 Baglanti	
+090 Bağlantı	
+886 ½Ó¿Ú	
+082 ¿¬°á	
+055 Conexão	
+
+049 Mehrstellungszylinder	; A8
+001 Multiple Position Cylinder	; A8
+034 Cilindro multiposicional	; A8
+039 Cilindro a posizione multipla	; A8
+033 Vérin à plusieurs positions	; A8
+090 Çok konumlu silindir	; A8
+886 ¶àÎ»¸×	; A8
+082 ´ÙÀ§Ä¡ Á¦¾î ½Ç¸°´õ	; A8
+055 Cilindro de posições múltiplas	; A8
+
+049 Mehrstellungszylinder, doppeltwirkend	; A8
+001 Multiple Position Cylinder, Double-acting	; A8
+034 Cilindro multiposicional	; A8
+039 Cilindro a posizione multipla	; A8
+033 Vérin à plusieurs positions	; A8
+090 Çift etkili çok konumlu silindir	; A8
+886 ¶àÎ»Æø¸×	; A8
+886 ¶àÎ»¸×	; A8
+082 ´ÙÀ§Ä¡ Á¦¾î ½Ç¸°´õ	; A8
+055 Cilindro de posições múltiplas	; A8
+
+049 Linearantrieb	; A10.CT A3.CT A9
+001 Linear Drive	; A10.CT A3.CT A9
+034 Actuador lineal	; A10.CT A3.CT A9
+039 Guida lineare	; A10.CT A3.CT A9
+033 Entraînement linéaire	; A10.CT A3.CT A9
+090 Dogrusal tahrik organi	; A10.CT A3.CT A9
+090 Doğrusal iş elemanı	; A10.CT A3.CT A9
+082 ·Îµå·¹½º ½Ç¸°´õ	; A10.CT A3.CT A9
+055 Atuador linear	; A10.CT A3.CT A9
+
+049 Linearantrieb, pneu., mit formschlüssiger Verbindung	; A9
+049 Linearantrieb, pneumatisch, mit formschlüssiger Verbindung	; A9
+001 Linear Drive, Pneumatic, with Shape-fitting Adaptor	; A9
+034 Actuador lineal neumático sin vástago	; A9
+039 Guida lineare pneumatica con adattatore di montaggio	; A9
+033 Vérin sans tige	; A9
+090 Sekil baglantili pnömatik dogrusal tahrik organi	; A9
+090 Şekil bağlı pnömatik doğrusal iş elemanı	; A9
+886 ÎŞ¸ËÆø¸×£¬Î´´øÖÕ¶Ë»º³å	; A9
+886 ÎŞ¸Ë¸×£¬»úĞµñîºÏÊ½	; A9
+082 º§Æ®Çü ·Îµå·¹½º ½Ç¸°´õ	; A9
+055 Atuador linear pneumático com acoplamento mecânico	; A9
+
+049 Linearantrieb	; A10.CT A3.CT A9
+001 Linear Drive	; A10.CT A3.CT A9
+034 Actuador lineal	; A10.CT A3.CT A9
+039 Guida lineare	; A10.CT A3.CT A9
+033 Entraînement linéaire	; A10.CT A3.CT A9
+090 Dogrusal tahrik organi	; A10.CT A3.CT A9
+090 Doğrusal iş elemanı	; A10.CT A3.CT A9
+886 ÎŞ¸ËÆø¸×£¬´øÖÕ¶Ë»º³å	; A10.CT A3.CT A9
+082 ·Îµå·¹½º ½Ç¸°´õ	; A10.CT A3.CT A9
+055 Atuador linear	; A10.CT A3.CT A9
+
+049 Linearantrieb, pneumatisch, mit formschlüssiger Verbindung, mit beidseitiger einstellbaren Endlagendämpfung	; A10
+049 Linearantrieb, pneumatisch, mit formschlüssiger Verbindung, mit beidseitiger einstellbarer Endlagendämpfung	; A10
+001 Linear Drive, Pneumatic, with Shape-fitting adaptor, wih Double-sided End Cushioning	; A10
+001 Linear Drive, Pneumatic, with Shape-fitting adaptor, with Double-sided End Cushioning	; A10
+034 Actuador lineal neumático sin vástago, con amortiguadores regulables	; A10
+039 Guida lineare pneumatica con adattatore di montaggio	; A10
+033 Vérin sans tige	; A10
+090 Sekil baglantili pnömatik dogrusal tahrik organi	; A10
+090 Şekil bağlı pnömatik doğrusal iş elemanı	; A10
+886 ÎŞ¸ËÆø¸×£¬´øÖÕ¶Ë»º³å	; A10
+886 »úĞµñîºÏÊ½ÎŞ¸ËÆø¸×£¬´øÖÕ¶Ë»º³å	; A10
+082 º§Æ®Çü ·Îµå·¹½º ½Ç¸°´õ	; A10
+055 Atuador linear pneumático com acoplamento mecânico	; A10
+
+049 Zylinder, doppeltwirkend	; A11.CT A12.CT A13
+001 Double acting cylinder	; A11.CT A12.CT A13
+034 Cilindro doble efecto	; A11.CT A12.CT A13
+039 Cilindro a doppio effetto	; A11.CT A12.CT A13
+033 Vérin à double effet	; A11.CT A12.CT A13
+090 Çift etkili silindir	; A11.CT A12.CT A13
+082 º¹µ¿ ½Ç¸°´õ	; A11.CT A12.CT A13
+055 Cilindro de dupla ação	; A11.CT A12.CT A13
+
+049 Doppeltwirkender Zylinder	; A11.CT A12.CT A13
+001 Double acting cylinder	; A11.CT A12.CT A13
+034 Cilindro doble efecto	; A11.CT A12.CT A13
+039 Cilindro a doppio effetto	; A11.CT A12.CT A13
+033 Vérin à double effet	; A11.CT A12.CT A13
+090 Çift etkili silindir	; A11.CT A12.CT A13
+082 º¹µ¿ ½Ç¸°´õ	; A11.CT A12.CT A13
+055 Cilindro de dupla ação	; A11.CT A12.CT A13
+
+049 Zylinder, doppeltwirk., zwei durchgehenden Kolbenst.	; A12
+049 Zylinder, doppeltwirkend, mit zwei durchgehenden Kolbenstangen und doppeltem Joch	; A12
+001 Cylinder, double-acting, with Two In and Out Piston Rods and Double Trestle	; A12
+034 Doble cilindro de doble efecto con vástagos dobles, unidos por yugos	; A12
+039 Cilindro a doppio effetto a due steli	; A12
+033 Vérin double effet à double piston avec tiges solidaires	; A12
+090 Iki tarafi piston kollu ve çift johlu çift etkili silindir	; A12
+090 İki taraflı piston kollu ikiz çift etkili silindir	; A12
+886 Ë«¶ËË«»îÈû¸ËÆø¸×	; A12
+886 Ë«¶ËË«»îÈû¸Ë¸×	; A12
+082 È¸Àü ¹æÁöÇü ¾ç·ÎµåÇü º¹µ¿ ½Ç¸°´õ	; A12
+055 Cilindro de dupla ação com haste passante vazada e dupla flange de ligação	; A12
+
+049 Zylinder, doppeltwirkend	; A11.CT A12.CT A13
+001 Double acting cylinder	; A11.CT A12.CT A13
+034 Cilindro doble efecto	; A11.CT A12.CT A13
+039 Cilindro a doppio effetto	; A11.CT A12.CT A13
+033 Vérin à double effet	; A11.CT A12.CT A13
+090 Çift etkili silindir	; A11.CT A12.CT A13
+082 º¹µ¿ ½Ç¸°´õ	; A11.CT A12.CT A13
+055 Cilindro de dupla ação	; A11.CT A12.CT A13
+
+049 Zylinder, doppeltwirkend, mit zwei Kolbenstangen	; A11
+049 Zylinder, doppeltwirkend, mit zwei Kolbenstangen und einem Joch	; A11
+001 Cylinder, Double-acting, with Two Piston Rods and Single Trestle	; A11
+034 Doble cilindro de doble efecto con vástagos unidos por un yugos	; A11
+034 Doble cilindro de doble efecto con vástagos unidos por un yugo	; A11
+039 Cilindro a doppio effetto a due steli	; A11
+033 Vérin double effet à double piston avec tiges solidaires	; A11
+090 Iki piston kollu ve bir johlu çift etkili silindir	; A11
+090 İkiz çift etkili silindir	; A11
+886 Ë«»îÈû¸ËÆø¸×	; A11
+886 Ë«»îÈû¸Ë¸×	; A11
+082 È¸Àü ¹æÁöÇü º¹µ¿ ½Ç¸°´õ	; A11
+055 Cilindro de dupla ação com uma flange de ligação	; A11
+
+049 Zylinder, einfachwirkend	; A1.CT A14
+001 Single acting cylinder	; A1.CT A14
+034 Cilindro de simple efecto	; A1.CT A14
+039 Cilindro a semplice effetto	; A1.CT A14
+033 Vérin à simple effet	; A1.CT A14
+090 Tek etkili silindir	; A1.CT A14
+886 µ¥×÷ÓÃ¸×	; A1.CT A14
+082 ´Üµ¿ ½Ç¸°´õ	; A1.CT A14
+055 Cilindro de simples ação	; A1.CT A14
+
+049 einfachwirkender Zylinder	; A1.CT A14
+001 Single acting cylinder	; A1.CT A14
+034 Cilindro de simple efecto	; A1.CT A14
+039 Cilindro a semplice effetto	; A1.CT A14
+033 Vérin à simple effet	; A1.CT A14
+090 Tek etkili silindir	; A1.CT A14
+886 µ¥×÷ÓÃ¸×	; A1.CT A14
+082 ´Üµ¿ ½Ç¸°´õ	; A1.CT A14
+055 Cilindro de simples ação	; A1.CT A14
+
+049 Zylinder, doppeltwirkend	; A11.CT A12.CT A13
+001 Double acting cylinder	; A11.CT A12.CT A13
+034 Cilindro doble efecto	; A11.CT A12.CT A13
+039 Cilindro a doppio effetto	; A11.CT A12.CT A13
+033 Vérin à double effet	; A11.CT A12.CT A13
+090 Çift etkili silindir	; A11.CT A12.CT A13
+886 Ë«×÷ÓÃ¸×	; A11.CT A12.CT A13
+886 µ¥×÷ÓÃ¸×	; A11.CT A12.CT A13
+082 º¹µ¿ ½Ç¸°´õ	; A11.CT A12.CT A13
+055 Cilindro de dupla ação	; A11.CT A12.CT A13
+
+049 Zylinder, doppeltwirkend	; A11.CT A12.CT A13
+001 Double acting cylinder	; A11.CT A12.CT A13
+034 Cilindro doble efecto	; A11.CT A12.CT A13
+039 Cilindro a doppio effetto	; A11.CT A12.CT A13
+033 Vérin à double effet	; A11.CT A12.CT A13
+090 Çift etkili silindir	; A11.CT A12.CT A13
+082 º¹µ¿ ½Ç¸°´õ	; A11.CT A12.CT A13
+055 Cilindro de dupla ação	; A11.CT A12.CT A13
+
+049 Zylinder, doppeltwirk., mit durchgeh. Kolbenstange	; A13
+049 Zylinder, doppeltwirkend, mit durchgehender Kolbenstange	; A13
+001 Cylinder, Double-acting, with in and out Piston Rod	; A13
+034 Cilindro de doble efecto y doble vástago, con amortiguación	; A13
+039 Cilindro a dopppio effetto	; A13
+033 Vérin double effet à tige traversante	; A13
+090 Çift tarafli piston kollu çift etkili silindir	; A13
+090 Çift piston kollu son konum yastıklamalı çift etkili silindir	; A13
+886 Ë«»îÈû¸ËÒºÑ¹¸×	; A13
+886 Ë«¶Ë»îÈû¸Ë¸×	; A13
+082 ¾ç·ÎµåÇü º¹µ¿ ½Ç¸°´õ	; A13
+055 Cilindro de dupla ação com haste passante	; A13
+
+049 Druckbegrenzungsventil	
+001 Pressure relief valve	
+034 Válvula limitadora de presión	
+039 Valvola limitatrice della pressione	
+033 Limiteur de pression	
+090 Basinç sinirlama valfi	
+090 Basınç sınırlama valfi	
+886 ÒçÁ÷·§	
+082 ¾Ğ·Â ¸±¸®ÇÁ ¹ëºê	
+055 Válvula limitadora de pressão	
+
+049 Druckbegrenzungsventil, vorgesteuert	
+001 Pressure relief valve with pilot control	
+034 Válvula limitadora de presión (precomandada)	
+039 Valvola limitatrice della pressione con comando pilota	
+033 Limiteur de pression (à commande pilote)	
+090 Basinç sinirlama valfi (ön kumandali)	
+090 Ön kumandalı basınç sınırlama valfi	
+886 ´øÏÈµ¼¿ØÖÆµÄÒçÁ÷·§	
+886 ÏÈµ¼Ê½ÒçÁ÷·§	
+082 °£Á¢ ÀÛµ¿Çü ¾Ğ·Â ¸±¸®ÇÁ ¹ëºê	
+055 Válvula limitadora de pressão pilotada	
+
+049 DDE-Eingang	; DDE2
+049 FluidSIM-Eingang	; DDE2
+001 DDE Input Port	; DDE2
+001 FluidSIM Input Port	; DDE2
+034 Puerto de entrada DDE	; DDE2
+034 Puerto de entrada FluidSIM	; DDE2
+039 Porta di ingresso FluidSIM	; DDE2
+033 Port d'entrées DDE	; DDE2
+033 Port d'entrées FluidSIM	; DDE2
+090 DDE-Girisi	; DDE2
+090 FluidSIM-Girişi	; DDE2
+886 ÊäÈë¿Ú	; DDE2
+886 FluidSIM ÊäÈë¿Ú	; DDE2
+082 DDE ÀÔ·Â ¿¬°á	; DDE2
+082 FluidSIM ÀÔ·Â ¿¬°á	; DDE2
+055 Porta de entrada do FluidSIM	; DDE2
+
+049 DDE-Ausgang	; DDE1
+049 FluidSIM-Ausgang	; DDE1
+001 DDE Output Port	; DDE1
+001 FluidSIM Output Port	; DDE1
+034 Puerto de salida DDE	; DDE1
+034 Puerto de salida FluidSIM	; DDE1
+039 Porta di uscita FluidSIM	; DDE1
+033 Port de sorties DDE	; DDE1
+033 Port de sorties FluidSIM	; DDE1
+090 DDE-Çikışı	; DDE1
+090 FluidSIM-Çıkışı	; DDE1
+886 DDE Êä³ö¿Ú	; DDE1
+886 FluidSIM Êä³ö¿Ú	; DDE1
+082 DDE Ãâ·Â ¿¬°á	; DDE1
+082 FluidSIM Ãâ·Â ¿¬°á	; DDE1
+055 Porta de saída do FluidSIM	; DDE1
+
+049 Drosselrückschlagventil	; SF4
+001 One-way flow control valve	; SF4
+034 Válvula antirretorno estranguladora	; SF4
+039 Valvola regolatrice di portata a una via	; SF4
+033 Clapet antiretour avec étranglement	; SF4
+007 Ğåãóëèğóåìûé äğîññåëü ñ îáğàòíûì êëàïàíîì	; SF4
+090 Ayarli çek valf	; SF4
+090 Tek yönlü akış kontrol valfi	; SF4
+886 ¿Éµ÷µ¥Ïò½ÚÁ÷·§	; SF4
+082 ÀÏ¹æÇâ À¯·®Á¦¾î ¹ëºê	; SF4
+055 Válvula reguladora de fluxo unidirecional	; SF4
+
+049 Drosselrückschlagventil	; ??
+001 Throttle check valve	; ??
+034 Válvula estranguladora antirretorno	; ??
+039 Valvola a farfalla di ritegno	; ??
+033 Clapet antiretour avec étranglement	; ??
+090 Ayarli çek valf	; ??
+090 Tek yönlü akış kontrol valfi	; ??
+886 µ¥Ïò·§	; ??
+886 ¿ª¹ØÔª¼ş	; ??
+082 ÀÏ¹æÇâ À¯·®Á¦¾î ¹ëºê	; ??
+055 Válvula reguladora de fluxo unidirecional	; ??
+
+049 3-Wege-Druckminderventil	
+049 3-Wege-Druckregelventil	
+001 3-way pressure reducing valve	
+034 Válvula direccional de 3 vías reductora de presión	
+039 Valvola riduttrice della pressione a 3 vie	
+033 Réducteur à 3 voies	
+090 3-Yönlü-Basinç düşürme valfi	
+090 3-Yollu basınç ayar valfi	
+886 ÒçÁ÷¼õÑ¹·§	
+082 3-way °¨¾Ğ ¹ëºê	
+055 Válvula redutora de pressão de 3 vias	
+
+049 Druckregelventil	
+001 Pressure control valve	
+034 Válvula reguladora de presión	
+039 Valvola di regolazione della pressione	
+033 Régulateur de pression	
+007 Ğåäóêöèîííûé êëàïàí	
+090 Basinç kontrol valfi	
+090 Basınç ayar valfi	
+082 ¾Ğ·Â Á¶Àı ¹ëºê	
+055 Válvula redutora de pressão	
+
+049 Druckregelventil mit Manometer	; SF8
+001 Pressure control valve with manometer	; SF8
+034 Válvula reguladora de presión con manómetro	; SF8
+039 Valvola di regolazione della pressione con manometro	; SF8
+033 Régulateur de pression avec manomètre	; SF8
+007 Ğåäóêöèîííûé êëàïàí ñ ìàíîìåòğîì	; SF8
+090 Manometreli basinç kontrol valfi	; SF8
+090 Manometreli basınç ayar valfi	; SF8
+886 ¼õÑ¹·§£¬´øÑ¹Á¦±í	; SF8
+886 ´øÑ¹Á¦±íµÄ¼õÑ¹·§	; SF8
+082 ¾Ğ·Â Á¶Àı ¹ëºê, ¾Ğ·Â°è ºÎÂø	; SF8
+055 Válvula de pressão com manômetro	; SF8
+
+049 Drosselventil	
+001 Throttle valve	
+034 Válvula estranguladora	
+039 Valvola a farfalla	
+033 Clapet d'étranglement	
+090 Ayarli valf	
+090 İki yönlü akış kontrol valfi	
+886 ¿Éµ÷½ÚÁ÷·§	
+082 ±³Ãà ¹ëºê	
+055 Válvula de fluxo	
+
+049 Druckschalter	
+001 Pressure sensor	
+034 Presóstato	
+039 Sensore di pressione analogico	
+033 Manocontacteur	
+090 Basinç salteri	
+090 Basınç şalteri	
+886 Ä£ÄâÊ½Ñ¹Á¦´«¸ĞÆ÷	
+886 ¿Éµ÷Ñ¹Á¦¿ª¹Ø	
+082 ¾Æ³¯·Î±× ¾Ğ·Â ¼¾¼­	
+055 Pressostato	
+
+049 Analog-Drucksensor	; PS1
+001 Analog pressure sensor	; PS1
+034 Presóstato	; PS1
+039 Sensore di pressione analogico	; PS1
+033 Manocontacteur	; PS1
+007 Íàñòğàèâàåìîå ğåëå äàâëåíèÿ	; PS1
+090 Basinç salteri	; PS1
+090 Analog-Basınç algılayıcı (basıç şalteri)	; PS1
+886 Ä£ÄâÊ½Ñ¹Á¦´«¸ĞÆ÷	; PS1
+886 ¿Éµ÷Ñ¹Á¦¿ª¹Ø	; PS1
+082 ¾Æ³¯·Î±× ¾Ğ·Â ¼¾¼­	; PS1
+055 Sensor analógico de pressão	; PS1
+
+049 Druckschaltkopf	
+001 Pressure switching head	
+886 Ñ¹Á¦¿ª¹ØÍ·	
+886 Ñ¹Á¦¿ª¹Ø	
+082 ¾Ğ·Â ½ºÀ§Äª Çìµå	
+
+049 Druckschaltventil	; PG1
+001 Pressure sequence valve	; PG1
+034 Válvula de presóstato	; PG1
+039 Valvola di sequenza a pressione	; PG1
+033 Soupape séquentielle	; PG1
+007 Êëàïàí ïîñëåäîâàòåëüíîñòè äàâëåíèÿ	; PG1
+090 Basinç salt valfi	; PG1
+886 Ñ¹Á¦Ë³Ğò·§	; PG1
+082 ¾Ğ·Â ½ÃÄö½º ¹ëºê	; PG1
+055 Válvula de seqüência	; PG1
+
+049 Durchflussmesser	
+001 Flow meter	
+034 Medidor de caudal	
+039 Flussometro	
+033 Débitmètre	
+090 Debi metre	
+886 Á÷Á¿±í	
+886 Á÷Á¿¼Æ	
+082 À¯·®°è	
+055 Medidor de vazão	
+
+033 Raccord	
+007 Ìåñòî ñîåäèíåíèÿ	
+886 µçÁ¬½Ó	
+
+049 Anschluss (elektrisch)	
+001 Electrical connection	
+034 Conexión (eléctrica)	
+039 Connessione (elettrica)	
+033 Raccord (électrique)	
+007 Ìåñòî ñîåäèíåíèÿ (ıëåêòğè÷åñêîå)	
+090 Elektrik (baglantisi)	
+090 Elektrik bağlantısı	
+886 µçÁ¬½Ó	
+886 ½ÓÏß¶Ë	
+082 ¿¬°á (Àü±â)	
+055 Conexão (elétrica)	
+
+039 Convertitore	
+033 Transducteur	
+007 Ïğåîáğàçîâàòåëü	
+886 Æøµç×ª»»Æ÷	
+886 Æø£­µç×ª»»Æ÷	
+
+049 Pneumatisch-elektrischer Wandler	; PE1
+001 Pneumatic to electric converter	; PE1
+034 Conversor eléctrico-Neumático	; PE1
+034 Conversor eléctrico-neumático	; PE1
+039 Convertitore pneumatico-elettrico	; PE1
+033 Transducteur pneumatique - électrique	; PE1
+007 Ïíåâìîıëåêòğè÷åñêèé ïğåîáğàçîâàòåëü	; PE1
+090 Pnömatik-Elektrik Dönüstürücü	; PE1
+090 Pnömatik-Elektrik Çevirici	; PE1
+886 Æøµç×ª»»Æ÷	; PE1
+886 Æø£­µç×ª»»Æ÷	; PE1
+082 °ø¾Ğ-Àü±â ½ÅÈ£º¯È¯±â	; PE1
+055 Conversor pneumático-elétrico	; PE1
+
+033 Conduite	
+007 Ëèíèÿ	
+886 µçÆøÏßÂ·?	
+886 µçÀÂ	
+
+049 Leitung (elektrisch)	
+001 Electrical line	
+034 Conducto (eléctrico)	
+039 Linea (elettrica)	
+033 Conduite (électrique)	
+007 Ëèíèÿ (ıëåêòğè÷åñêàÿ)	
+090 Hat (elektrik)	
+090 Elektrik hattı	
+886 µçÆøÏßÂ·	
+886 µçÀÂ	
+082 ¶óÀÎ (Àü±â)	
+055 Linha (elétrica)	
+
+033 Liaison en T	
+007 Ò-îáğàçíîå ñîåäèíåíèå	
+886 µçÆøTĞÍ½ÓÍ·	
+886 TĞÎ½ÓÏß¶Ë	
+
+049 T-Verteiler (elektrisch)	
+001 Electrical T-connection	
+034 Distribuidor-T (eléctrico)	
+039 Giunzione a T (elettrica)	
+033 Liaison en T (électrique)	
+007 Ò-îáğàçíîå ñîåäèíåíèå (ıëåêòğè÷åñêîå)	
+090 T-Dağıtici elemani (elektrik)	
+090 Elektrik T-Bağlantı (dağıtıcı) elemanı	
+886 µçÆøTĞÍ½ÓÍ·	
+886 TĞÎ½ÓÏß¶Ë	
+082 TÇü ¿¬°á (Àü±â)	
+055 União em T (elétrica)	
+
+049 2-Wege-Stromregelventil	
+001 2-way flow control valve	
+034 Válvula direccional de 2 vías reguladora de corriente	
+039 Valvola di regolazione della portata a 2 vie	
+033 Régulateur de débit à 2 voies	
+090 2-Yönlü-Akim kontrol valfi	
+886 ÆÕÍ¨Ê½µ÷ËÙ·§	
+886 Á÷Á¿·§	
+082 ¾Ğ·Â º¸»óÇü À¯·®Á¦¾î ¹ëºê	
+055 Válvula reguladora de fluxo bidirecional	
+
+033 Raccord	
+886 ÒºÑ¹½Ó¿Ú	
+886 ÓÍ¿Ú	
+
+049 Anschluss (hydraulisch)	
+001 Hydraulic connection	
+034 Conexión (hidráulica)	
+039 Connessione (idraulica)	
+033 Raccord (hydraulique)	
+090 Baglanti (hidrolik)	
+090 Bağlantı (hidrolik)	
+886 ÒºÑ¹½Ó¿Ú	
+886 ÓÍ¿Ú	
+082 ¿¬°á (À¯¾Ğ)	
+055 Conexão (hidráulica)	
+
+033 Conduite	
+886 ÒºÑ¹¹ÜÏß	
+886 ÓÍ¹Ü	
+
+049 Leitung (hydraulisch)	
+001 Hydraulic line	
+034 Conducto (hidráulico)	
+039 Linea (idraulica)	
+033 Conduite (hydraulique)	
+090 Hat (hidrolik)	
+886 ÒºÑ¹¹ÜÏß	
+886 ÓÍ¹Ü	
+082 ¶óÀÎ (À¯¾Ğ)	
+055 Linha (hidráulica)	
+
+033 Liaison en T	
+886 ÒºÑ¹T ĞÍ½ÓÍ·	
+886 TĞÎ¹Ü½ÓÍ·£¨ÒºÑ¹£©	
+
+049 T-Verteiler (hydraulisch)	
+001 Hydraulic T-connection	
+034 Distribuidor-T (hidráulico)	
+039 Giunzione a T (idraulica)	
+033 Liaison en T (hydraulique)	
+090 T-Dağıtici eleman (hidrolik)	
+090 T-bağlantı elemanı (hidrolik)	
+886 ÒºÑ¹T ĞÍ½ÓÍ·	
+886 TĞÎ¹Ü½ÓÍ·£¨ÒºÑ¹£©	
+082 T¿¬°á (À¯¾Ğ)	
+055 União em T (hidráulica)	
+
+049 Hörmelder	; SI2
+001 Buzzer	; SI2
+034 Indicador acústico	; SI2
+039 Cicalino	; SI2
+033 Indicateur sonore	; SI2
+007 İëåêòğè÷åñêèé çâîíîê (ãóäîê)	; SI2
+090 Buzzer	; SI2
+090 Sesli ikaz	; SI2
+886 ·äÃùÆ÷	; SI2
+082 ºÎÀú	; SI2
+055 Alarme sonoro	; SI2
+
+049 Hydromotor	
+001 Hydraulic motor	
+034 Hidromotor	
+039 Motore idraulico	
+033 Moteur hydraulique	
+090 Hidrolik motor	
+886 ÒºÑ¹Âí´ï	
+082 À¯¾Ğ ¸ğÅÍ	
+055 Motor hidráulico	
+
+049 Taster (Öffner Ladder)	; L5
+001 Pushbutton (break, Ladder)	; L5
+034 Pulsador (normalmente cerrado, diagrama en escalera)	; L5
+034 Pulsador (normalmente cerrado, Ladder)	; L5
+039 Pulsante (interruzione, Ladder)	; L5
+033 Bouton-poussoir à ouverture (ladder)	; L5
+090 Tus (Açar kontakli, Ladder)	; L5
+090 Tuş (Normalde kapalı kontak)	; L5
+886 °´Å¥ £¨³£¿ª£¬ ÌİĞÎÍ¼£©	; L5
+886 °´Å¥¿ª¹Ø£¨³£±Õ£©	; L5
+082 ´©¸§ ¹öÆ° (ºê·¹ÀÌÅ©, ·¡´õ)	; L5
+055 Botão de acionamento (NF, ladder)	; L5
+
+049 Spannungsquelle (24V, Ladder)	; L12
+001 Electrical connection 24V	; L12
+034 Conexión eléctrica 24 V (diagrama en escalera)	; L12
+034 Conexión eléctrica 24 V (Ladder)	; L12
+039 Collegamento elettrico 24V (Ladder)	; L12
+033 Connexion Electrique 24V (ladder)	; L12
+090 Gerilim kaynağı (24V)	; L12
+886 µçÔ´ £¨24V £¬ÌİĞÎÍ¼£©	; L12
+886 µçÔ´Õı¼«24V	; L12
+082 Àü¿ø ¿¬°á 24V (·¡´õ)	; L12
+055 Conexão elétrica 24V (ladder)	; L12
+
+049 Spannungsquelle (0V, Ladder)	; L13
+001 Electrical connection 0V	; L13
+034 Conexión eléctrica 0 V (diagrama en escalera)	; L13
+034 Conexión eléctrica 0 V (Ladder)	; L13
+039 Collegamento elettrico 0V (Ladder)	; L13
+033 Connexion Electrique 0V (ladder)	; L13
+090 Gerilim kaynağı (0V)	; L13
+886 µçÔ´ £¨0V£¬ÌİĞÎÍ¼£©	; L13
+886 µçÔ´¸º¼«0V	; L13
+082 Àü¿ø ¿¬°á 0V (·¡´õ)	; L13
+055 Conexão elétrica 0V (ladder)	; L13
+
+049 Öffner (Ladder)	; L2
+001 Brake switch	; L2
+001 Brake switch (Ladder)	; L2
+034 Contacto normalmente cerrado (diagrama en escalera)	; L2
+034 Contacto normalmente cerrado (Ladder)	; L2
+039 Interruttore di interruzione (Ladder)	; L2
+033 Contact à ouverture (ladder)	; L2
+090 Açar kontak (Ladder)	; L2
+090 Normalde kapalı kontak	; L2
+886 ³£±Õ´¥µã £¨ÌİĞÎÍ¼£©	; L2
+886 ³£±Õ´¥µã	; L2
+082 ºê·¹ÀÌÅ© ½ºÀ§Ä¡(bÁ¢Á¡, ·¡´õ)	; L2
+055 Contato NF (ladder)	; L2
+
+049 Schließer (Ladder)	; L1
+001 Make switch	; L1
+001 Make switch (Ladder)	; L1
+034 Contacto normalmente abierto (diagrama en escalera)	; L1
+034 Contacto normalmente abierto (Ladder)	; L1
+039 Interruttore di chiusura contatto (Ladder)	; L1
+033 Contact à fermeture (ladder)	; L1
+090 Kapar kontak (Ladder)	; L1
+090 Normalde açık kontak	; L1
+886 ³£¿ª´¥µã £¨ÌİĞÎÍ¼£©	; L1
+886 ³£¿ª´¥µã	; L1
+082 ¸ŞÀÌÅ© ½ºÀ§Ä¡ (aÁ¢Á¡, ·¡´õ)	; L1
+055 Contato NA (ladder)	; L1
+
+049 Relais (Ladder)	; L9
+001 Relay	; L9
+001 Relay (Ladder)	; L9
+034 Relé (diagrama en escalera)	; L9
+034 Relé (Ladder)	; L9
+039 Relé (Ladder)	; L9
+039 Relè (Ladder)	; L9
+033 Relais (ladder)	; L9
+090 Röle (Ladder)	; L9
+090 Röle	; L9
+886 ¼ÌµçÆ÷£¨ÌİĞÎÍ¼£©	; L9
+886 ¼ÌµçÆ÷	; L9
+082 ¸±·¹ÀÌ (·¡´õ)	; L9
+055 Relé (ladder)	; L9
+
+049 Relais (abfallverzögert, Ladder)	; L10
+001 Relay with switch-off delay	; L10
+001 Relay with switch-off delay (Ladder)	; L10
+034 Relé con retardo a la desconexión (diagrama en escalera)	; L10
+034 Relé con retardo a la desconexión (Ladder)	; L10
+039 Relè con ritardo di disinserzione (Ladder)	; L10
+033 Relais temporisé à l'ouverture (ladder)	; L10
+090 Röle (düsme gecikmeli, Ladder)	; L10
+090 Kapama gecikmeli röle	; L10
+886 ¼ÌµçÆ÷£¨¶ÏµçÑÓ³Ù£¬ÌİĞÎÍ¼£©	; L10
+886 ÑÓÊ±¶Ï¿ª¼ÌµçÆ÷	; L10
+082 ½ºÀ§Ä¡-¿ÀÇÁ Áö¿¬ ¸±·¹ÀÌ (·¡´õ)	; L10
+055 Relé com retardo na desativação (ladder)	; L10
+
+049 Relais (anzugverzögert, Ladder)	; L11
+001 Relay with switch-on delay	; L11
+001 Relay with switch-on delay (Ladder)	; L11
+034 Relé con retardo a la conexión (diagrama en escalera)	; L11
+034 Relé con retardo a la conexión (Ladder)	; L11
+039 Relè con ritardo di inserzione (Ladder)	; L11
+033 Relais temporisé à la fermeture (ladder)	; L11
+090 Röle (çekem gecikmeli, Ladder)	; L11
+090 Açma gecikmeli röle	; L11
+886 ¼ÌµçÆ÷£¨Í¨µçÑÓÊ±£¬ÌİĞÎÍ¼£©	; L11
+886 ÑÓÊ±±ÕºÏ¼ÌµçÆ÷	; L11
+082 ½ºÀ§Ä¡-¿Â Áö¿¬ ¸±·¹ÀÌ (·¡´õ)	; L11
+055 Relé com retardo na ativação (ladder)	; L11
+
+049 Taster (Schließer Ladder)	; L4
+001 Pushbutton (make, Ladder)	; L4
+034 Pulsador (normalmente abierto, diagrama en escalera)	; L4
+034 Pulsador (normalmente abierto, Ladder)	; L4
+039 Pulsante (chiusura di contatto, Ladder)	; L4
+033 Bouton-poussoir à fermeture (ladder)	; L4
+090 Tus (Kapar kontak, Ladder)	; L4
+090 Tuş (Normalde açık kontak)	; L4
+886 °´¼ü¿ª¹Ø£¨³£¿ª£¬ÌİĞÎÍ¼£©	; L4
+886 °´Å¥¿ª¹Ø£¨³£¿ª£©	; L4
+082 ´©¸§ ¹öÆ° (¸ŞÀÌÅ©, ·¡´õ)	; L4
+055 Botão de acionamento (NA, ladder)	; L4
+
+049 Ventilmagnet	; MI1
+001 Valve solenoid	; MI1
+034 Solenoide de válvula	; MI1
+039 Solenoide di valvola	; MI1
+033 Aimant de la soupape	; MI1
+090 Valf selenoidi (mıknatısı)	; MI1
+090 Valf selenoidi	; MI1
+886 µç´ÅÏßÈ¦	; MI1
+082 ¹ëºê ¼Ö·¹³ëÀÌµå	; MI1
+055 Solenóide da válvula	; MI1
+
+049 Taster (Wechsler Ladder)	; L6
+001 Pushbutton (changeover, Ladder)	; L6
+034 Pulsador (conmutador, diagrama en escalera)	; L6
+034 Pulsador (conmutador, Ladder)	; L6
+039 Pulsante (commutazione, Ladder)	; L6
+033 Contact inverseur (ladder)	; L6
+090 Tus (Degistirici kontakli anahtar, Ladder)	; L6
+090 Tuş (Değiştirici kontak)	; L6
+886 °´¼ü¿ª¹Ø£¨×ª»»´¥µã£¬ÌİĞÎÍ¼£©	; L6
+886 °´Å¥×ª»»¿ª¹Ø	; L6
+082 ´©¸§ ¹öÆ° (ÀüÈ¯, ·¡´õ)	; L6
+055 Botão de acionamento (comutador, ladder)	; L6
+
+049 Leuchtmelder	; SI1.CT L8
+001 Indicator light	; SI1.CT L8
+034 Indicador luminoso	; SI1.CT L8
+039 Spia luminosa	; SI1.CT L8
+033 Témoin lumineux	; SI1.CT L8
+007 İëåêòğîëàìïà	; SI1.CT L8
+090 Işikli ikaz	; SI1.CT L8
+090 Işıklı ikaz	; SI1.CT L8
+886 Ö¸Ê¾µÆ	; SI1.CT L8
+082 Ç¥½Ã ·¥ÇÁ	; SI1.CT L8
+055 Lâmpada de indicação	; SI1.CT L8
+
+049 Leitung	
+001 Line	
+034 Conducto	
+039 Linea	
+033 Conduite	
+090 Hat	
+886 ÏßÂ·	
+886 ¹ÜÂ·	
+082 ¶óÀÎ	
+055 Linha	
+
+049 Druckmeßgerät	; MEA
+049 Druckmessgerät	; MEA
+001 Manometer	; MEA
+034 Aparato de medición de presión	; MEA
+039 Manometro	; MEA
+033 Manomètre	; MEA
+090 Basinç ölçme cihazi	; MEA
+090 Basınç ölçme aleti	; MEA
+886 ÆøÑ¹±í	; MEA
+886 Ñ¹Á¦±í	; MEA
+082 ¾Ğ·Â°è	; MEA
+055 Manômetro	; MEA
+
+049 Druckmessgerät	; MEA
+001 Manometer	; MEA
+034 Aparato de medición de presión	; MEA
+039 Manometro	; MEA
+033 Manomètre	; MEA
+007 Ìàíîìåòğ	; MEA
+090 Basinç ölçme cihazi	; MEA
+090 Basınç ölçme aleti	; MEA
+886 ÆøÑ¹±í	; MEA
+886 Ñ¹Á¦±í	; MEA
+082 ¾Ğ·Â°è	; MEA
+055 Manômetro	; MEA
+
+049 Membranspeicher	
+001 Diaphragm accumulator	
+034 Acumulador a membrana	
+039 Accumulatore a diaframma	
+033 Accumulateur à membrane	
+090 Emniyet bloklu diyaframli depo	
+886 ĞîÄÜÆ÷	
+886 ¸ôÄ¤Ê½ĞîÄÜÆ÷	
+082 Â÷´Ü ºí·ÏÀ» °¡Áø °İÆÇ½Ä Ãà¾Ğ±â	
+055 Acumulador tipo membrana	
+
+049 Pneumatischer Motor	
+049 Motor, pneumatisch	
+001 Air motor	
+034 Motor neumático	
+039 Motore a aria	
+033 Moteur pneumatique	
+007 Ğåâåğñèâíûé ïíåâìîìîòîğ	
+090 Pnömatik motor	
+090 Hava motoru	
+886 ÆøÂí´ï	
+082 °ø¾Ğ ¸ğÅÍ	
+055 Motor pneumático	
+
+049 Schaltnocken	
+001 Cam switch	
+034 Leva de conexión	
+039 Interruttore a camma	
+033 Came de commande	
+007 Êóëà÷îê	
+090 kontak kamı	
+090 Kontak kamı	
+886 Í¹ÂÖ¿ª¹Ø	
+886 Í¹ÂÖ	
+082 Ä· ½ºÀ§Ä¡	
+055 Contato do came	
+
+033 Raccord	
+007 Ìåñòî ñîåäèíåíèÿ	
+886 Æø½Ó¿Ú	
+
+049 Anschluss (pneumatisch)	
+001 Pneumatic connection	
+034 Conexión (neumática)	
+039 Connessione (pneumatica)	
+033 Raccord (pneumatique)	
+007 Ìåñòî ñîåäèíåíèÿ (ïíåâìàòè÷åñêîå)	
+090 Baglanti (pnömatik)	
+090 Bağlantı (pnömatik)	
+886 Æø½Ó¿Ú	
+082 ¿¬°á (°ø¾Ğ)	
+055 Conexão (pneumática)	
+
+049 Differenzdruckschalter	; PS2
+001 Differential pressure switch	; PS2
+034 Interruptor de presión diferencial	; PS2
+039 Pressostato a pressione differenziale	; PS2
+033 Manocontacteur différentiel	; PS2
+007 Íàñòğàèâàåìîå ğåëå ïåğåïàäà äàâëåíèÿ	; PS2
+090 Diferansiyel basinç salteri	; PS2
+090 Basınç farkı şalteri	; PS2
+886 ²îÑ¹¿ª¹Ø	; PS2
+886 Ñ¹²î¿ª¹Ø	; PS2
+082 Â÷µî¾Ğ·Â ½ºÀ§Ä¡	; PS2
+055 Pressostato diferencial	; PS2
+
+033 Conduite	
+007 Ëèíèÿ	
+886 Æø¶¯¹ÜÂ·	
+886 Æø¹ÜÂ·	
+
+049 Leitung (pneumatisch)	
+001 Pneumatic line	
+034 Conducto (neumático)	
+039 Linea (pneumatica)	
+033 Conduite (pneumatique)	
+007 Ëèíèÿ (ïíåâìàòè÷åñêàÿ)	
+090 Hat (pnömatik)	
+886 Æø¶¯¹ÜÂ·	
+886 Æø¹ÜÂ·	
+082 ¶óÀÎ (°ø¾Ğ)	
+055 Linha (pneumática)	
+
+033 Liaison en T	
+007 Ò-îáğàçíîå ñîåäèíåíèå	
+886 Æø¶¯TĞÍ½ÓÍ·	
+886 TĞÎ½ÓÍ·£¨Æø¶¯£©	
+
+049 T-Verteiler (pneumatisch)	
+001 Pneumatic T-connection	
+034 Distribuidor-T (neumático)	
+039 Giunzione a T (pneumatica)	
+033 Liaison en T (pneumatique)	
+007 Ò-îáğàçíîå ñîåäèíåíèå (ïíåâìàòè÷åñêîå)	
+090 T-Dağıtici (pnömatik)	
+090 T-bağlantı elemanı (pnömatik)	
+886 Æø¶¯TĞÍ½ÓÍ·	
+886 TĞÍ½ÓÍ·£¨Æø¶¯£©	
+082 T-¿¬°á±¸ (°ø¾Ğ)	
+055 União em T (pneumática)	
+
+049 Spannungsquelle (24V)	; ES2
+001 Electrical connection 24V	; ES2
+034 Fuente de tensión (24V)	; ES2
+039 Collegamento elettrico 24V	; ES2
+033 Source de tension (24 V)	; ES2
+007 İëåêòğè÷åñêàÿ øèíà 24 Âîëüò	; ES2
+090 Gerilim kaynağı (24V)	; ES2
+886 µçÔ´£¨24V£©	; ES2
+886 µçÔ´Õı¼«24V	; ES2
+082 Àü¿ø ¿¬°á 24V	; ES2
+055 Conexão elétrica 24V	; ES2
+
+049 Spannungsquelle (0V)	; ES1
+001 Electrical connection 0V	; ES1
+034 Fuente de tensión (0V)	; ES1
+039 Collegamento elettrico a 0V	; ES1
+033 Source de tension (0 V)	; ES1
+007 İëåêòğè÷åñêàÿ øèíà 0 Âîëüò	; ES1
+090 Gerilim kaynağı (0V)	; ES1
+886 µçÔ´£¨0V£©	; ES1
+886 µçÔ´¸º¼«0V	; ES1
+082 Àü¿ø ¿¬°á 0V	; ES1
+055 Conexão elétrica 0V	; ES1
+
+049 Druckbegrenzungsventil	
+001 Pressure relief valve	
+034 Válvula limitadora de presión	
+039 Valvola limitatrice della pressione	
+033 Limiteur de pression	
+090 Basinç sinirlama valfi	
+886 ÒçÁ÷·§	
+082 ¾Ğ·Â ¸±¸®ÇÁ ¹ëºê	
+055 Válvula limitadora de pressão	
+
+049 Druckschaltventil	; PG1
+001 Pressure sequence valve	; PG1
+034 Válvula de presóstato	; PG1
+039 Valvola di sequenza a pressione	; PG1
+033 Soupape séquentielle	; PG1
+090 Basinç salt valfi	; PG1
+090 Basınç sıralama valfi	; PG1
+886 Ë³Ğò·§	; PG1
+886 Ñ¹Á¦Ë³Ğò·§	; PG1
+082 ¾Ğ·Â ½ÃÄö½º ¹ëºê	; PG1
+055 Válvula de seqüência	; PG1
+
+049 Rückschlagventil	
+001 Check valve	
+034 Válvula antirretorno	
+039 Valvola di ritegno	
+033 Clapet antiretour	
+090 Çek valf	
+886 µ¥Ïò·§	
+082 Ã¼Å© ¹ëºê	
+055 Válvula de retenção	
+
+049 Rückschlagventil, entsperrbar	
+001 Check valve with pilot control	
+034 Válvula antirretorno (desbloqueable)	
+039 Valvola di ritegno con comando pilota	
+033 Clapet antiretour déverrouillable	
+090 Çek valf (açilabilir)	
+090 Açılabilir çek valf	
+886 Íâ¿Øµ¥Ïò·§	
+886 Òº¿Øµ¥Ïò·§	
+082 ÆÄÀÏ·µ ÀÛµ¿Çü Ã¼Å© ¹ëºê	
+055 Válvula de retenção pilotada	
+
+039 Valvola di ritegno	
+007 Óïğàâëÿåìûé îáğàòíûé êëàïàí	
+090 Çek valf	
+886 Æø¿Øµ¥Ïò·§	
+
+049 Entsperrbares Rückschlagventil	; SF5
+001 Piloted operated check valve	; SF5
+034 Valvula antirretorno desbloqueable	; SF5
+039 Valvola di ritegno azionata da pilota	; SF5
+033 Clapet antiretour déverrouillable	; SF5
+007 Óïğàâëÿåìûé îáğàòíûé êëàïàí	; SF5
+090 Açilabilir çek valf	; SF5
+090 Açılabilir çek valf (açılabilir kapama valfi)	; SF5
+886 Æø¿Øµ¥Ïò·§	; SF5
+082 ÆÄÀÏ·µ ÀÛµ¿Çü Ã¼Å© ¹ëºê	; SF5
+055 Válvula de retenção pilotada	; SF5
+
+049 Ringstrahlsensor (Reflexauge)	; SF6
+001 Ring sensor	; SF6
+034 Sensor de anillo	; SF6
+039 Sensore a anello	; SF6
+033 Détecteur à faisceau annulaire (détecteur fluidique de proximité)	; SF6
+007 Ñòğóéíûé äàò÷èê ïîëîæåíèÿ ñ êîëüöåâûì ñîïëîì	; SF6
+090 Yansima algilayici (Reflexauge)	; SF6
+090 Pnömatik temassız algılayıcı	; SF6
+886 ´«¸ĞÆ÷	; SF6
+886 ·´ÉäÊ½´«¸ĞÆ÷	; SF6
+082 ¹İÇâ °¨Áö±â	; SF6
+055 Sensor por reflexão	; SF6
+
+049 Öffner	; GS1
+001 Break switch	; GS1
+034 Franqueador	; GS1
+039 Interruttore di interruzione	; GS1
+033 Rupteur	; GS1
+007 Íîğìàëüíî çàìêíóòûé êîíòàêò	; GS1
+090 Açar kontak	; GS1
+090 Normalde kapalı kontak	; GS1
+886 ³£±Õ´¥µã	; GS1
+082 ºê·¹ÀÌÅ© ½ºÀ§Ä¡(bÁ¢Á¡)	; GS1
+055 Contato NF	; GS1
+
+049 Schließer	; GS2
+001 Make switch	; GS2
+034 Obturador	; GS2
+039 Interruttore di chiusura contatto	; GS2
+033 Contacteur	; GS2
+007 Íîğìàëüíî ğàçîìêíóòûé êîíòàêò	; GS2
+090 Kapar kontak	; GS2
+090 Normalde açık kontak	; GS2
+886 ±ÕºÏ¿ª¹Ø	; GS2
+886 ³£¿ª´¥µã	; GS2
+082 ¸ŞÀÌÅ© ½ºÀ§Ä¡ (aÁ¢Á¡)	; GS2
+055 Contato NA	; GS2
+
+049 Wechsler	; GS3
+001 Changeover switch	; GS3
+034 Conmutador	; GS3
+039 Commutatore	; GS3
+033 Inverseur	; GS3
+007 Ïåğåêëş÷àåìûé êîíòàêò	; GS3
+090 Degistirici kontakli anahtar	; GS3
+090 Değiştirici kontak	; GS3
+886 ×ª»»´¥µã	; GS3
+082 ÀüÈ¯ ½ºÀ§Ä¡ (cÁ¢Á¡)	; GS3
+055 Comutador	; GS3
+
+049 Relais	; RE2
+001 Relay	; RE2
+034 Relé	; RE2
+039 Relé	; RE2
+039 Relè	; RE2
+033 Relais	; RE2
+007 Ğåëå	; RE2
+090 Röle	; RE2
+886 ¼ÌµçÆ÷	; RE2
+886 ¼ÌµçÆ÷ÏßÈ¦	; RE2
+082 ¸±·¹ÀÌ	; RE2
+055 Relé	; RE2
+
+039 Relè	
+007 Ğåëå	
+886 ¶ÏµçÑÓÊ±¼ÌµçÆ÷	
+886 ÑÓÊ±¶Ï¿ª¼ÌµçÆ÷	
+
+049 Relais (abfallverzögert)	; RE3
+001 Relay with switch-off delay	; RE3
+034 Relé con deceleración de arranque	; RE3
+034 Relé con deceleración de caída	; RE3
+039 Relè con ritardo di disinserzione	; RE3
+033 Relais (à déclenchement temporisé)	; RE3
+007 Ğåëå âğåìåíè ñ çàäåğæêîé ïî çàäíåìó ôğîíòó	; RE3
+090 Röle (düsme gecikmeli)	; RE3
+090 Kapama gecikmeli röle	; RE3
+886 ¼ÌµçÆ÷£¬¶Ï¿ªÑÓÊ±	; RE3
+886 ÑÓÊ±¶Ï¿ª¼ÌµçÆ÷	; RE3
+082 ½ºÀ§Ä¡-¿ÀÇÁ Áö¿¬ ¸±·¹ÀÌ	; RE3
+055 Relé com retardo na desativação	; RE3
+
+039 Relè	
+007 Ğåëå	
+886 Í¨µçÑÓÊ±¼ÌµçÆ÷	
+886 ÑÓÊ±±ÕºÏ¼ÌµçÆ÷	
+
+049 Relais (anzugverzögert)	; RE4
+001 Relay with switch-on delay	; RE4
+034 Relé con deceleración de arranque	; RE4
+039 Relè con ritardo di inserzione	; RE4
+033 Relais (à actionnement temporisé)	; RE4
+007 Ğåëå âğåìåíè ñ çàäåğæêîé ïî ïåğåäíåìó ôğîíòó	; RE4
+090 Röle (çekme gecikmeli)	; RE4
+090 Açma gecikmeli röle	; RE4
+886 ¼ÌµçÆ÷£¨Í¨µçÑÓÊ±£©	; RE4
+886 ÑÓÊ±±ÕºÏ¼ÌµçÆ÷	; RE4
+082 ½ºÀ§Ä¡-¿Â Áö¿¬ ¸±·¹ÀÌ	; RE4
+055 Relé com retardo na ativação	; RE4
+
+049 Vorwahlzähler	; RE1
+001 Relay counter	; RE1
+034 Contador-selector eléctrico	; RE1
+039 Relé contatore	; RE1
+033 Compteur	; RE1
+886 ¼ÆÊıÆ÷	; RE1
+886 µç×Ó¼ÆÊıÆ÷	; RE1
+082 Ä«¿îÅÍ ¸±·¹ÀÌ	; RE1
+055 Relé contador	; RE1
+
+049 Elektrischer Vorwahlzähler	; RE1
+001 Relay counter	; RE1
+034 Contador-selector eléctrico	; RE1
+039 Relé contatore	; RE1
+033 Compteur électrique préréglé	; RE1
+007 Ğåëåéíûé ñ÷åò÷èê ıëåêòğè÷åñêèõ èìïóëüñîâ	; RE1
+090 Elektrikli sayici	; RE1
+090 Sayıcı röle	; RE1
+886 ¼ÆÊıÆ÷	; RE1
+886 µç×Ó¼ÆÊıÆ÷	; RE1
+082 Ä«¿îÅÍ ¸±·¹ÀÌ	; RE1
+055 Relé contador	; RE1
+
+049 2-Wege-Stromregelventil	
+001 2-way flow control valve	
+034 Válvula direccional de 2 vías reguladora de corriente	
+039 Valvola di regolazione della portata a 2 vie	
+033 Régulateur de débit à 2 voies	
+090 2-Yönlü-Akim kontrol valfi	
+090 2-Yollu akış ayar valfi	
+886 ¶şÎ»Á÷Á¿·§	
+886 µ÷ËÙ·§	
+082 ¾Ğ·Â º¸»óÇü À¯·®Á¦¾î ¹ëºê	
+055 Válvula reguladora de fluxo bidirecional	
+
+049 Saugnapf	; A6
+001 Sucker	; A6
+034 Tubo de aspiración	; A6
+039 Ventosa	; A6
+033 Ventouse	; A6
+007 Âàêóóìíàÿ ïğèñîñêà	; A6
+090 Vantuz	; A6
+886 ÎüÅÌ	; A6
+082 ÈíÂøÄÅ	; A6
+055 Ventosa	; A6
+
+049 Vakuumsaugdüse	; A5
+001 Vacuum suction nozzle	; A5
+034 Tobero de succión de vacío	; A5
+039 Bocchello di aspirazione vuoto	; A5
+033 Tuyère d'aspiration	; A5
+007 Ãåíåğàòîğ âàêóóìà	; A5
+090 Vakum jeneratörü	; A5
+886 Õæ¿ÕÅç×ì	; A5
+886 Õæ¿Õ·¢ÉúÆ÷	; A5
+082 Áø°ø ÈíÀÔ ³ëÁñ	; A5
+055 Gerador de vácuo	; A5
+
+039 Interruttore di arresto	
+007 İëåêòğè÷åñêàÿ êíîïêà ñ ôèêñàöèåé	
+886 ³£±Õ	
+886 °´¼ü¿ª¹Ø£¨³£±Õ£©	
+
+049 Schalter (Öffner)	; MS2
+001 Detent switch (break)	; MS2
+034 Interruptor (Franqueador)	; MS2
+039 Interruttore di arresto (interruzione)	; MS2
+033 Commutateur (rupteur)	; MS2
+007 Íîğìàëüíî çàìêíóòàÿ ıëåêòğè÷åñêàÿ êíîïêà ñ ôèêñàöèåé	; MS2
+090 Salter (Açar kontak)	; MS2
+090 Tutmalı normalde kapalı kontak	; MS2
+886 ¿ª¹Ø£¨³£±Õ£©	; MS2
+886 °´¼ü¿ª¹Ø£¨³£±Õ£© 	; MS2
+082 Àá±İ ½ºÀ§Ä¡ (ºê·¹ÀÌÅ©)	; MS2
+055 Botão com trava (NF)	; MS2
+
+039 Interruttore di arresto	
+007 İëåêòğè÷åñêàÿ êíîïêà ñ ôèêñàöèåé	
+886 ³£¿ª	
+886 °´¼ü¿ª¹Ø£¨³£¿ª£©	
+
+049 Schalter (Schließer)	; MS1
+001 Detent switch (make)	; MS1
+034 Interruptor (Obturador)	; MS1
+039 Interruttore di arresto (chiusura di contatto)	; MS1
+033 Commutateur (contacteur)	; MS1
+007 Íîğìàëüíî ğàçîìêíóòàÿ ıëåêòğè÷åñêàÿ êíîïêà ñ ôèêñàöèåé	; MS1
+090 Salter (Kapar kontak)	; MS1
+090 Tutmalı normalde açık kontak	; MS1
+886 ¿ª¹Ø£¨³£¿ª£©	; MS1
+886 °´¼ü¿ª¹Ø£¨³£¿ª£©	; MS1
+082 Àá±İ ½ºÀ§Ä¡ (¸ŞÀÌÅ©)	; MS1
+055 Botão com trava (NA)	; MS1
+
+039 Interruttore di arresto	
+007 İëåêòğè÷åñêàÿ êíîïêà ñ ôèêñàöèåé	
+886 ×ª»»¿ª¹Ø	
+886 °´¼ü×ª»»¿ª¹Ø	
+
+049 Schalter (Wechsler)	; MS3
+001 Detent switch (changeover)	; MS3
+034 Interruptor (Conmutador)	; MS3
+039 Interruttore di arresto (commutazione)	; MS3
+033 Commutateur (inverseur)	; MS3
+007 İëåêòğè÷åñêàÿ êíîïêà ñ ïåğåêëş÷àşùèìñÿ êîíòàêòîì è ôèêñàöèåé	; MS3
+090 Salter (Degistirici kontakli anahtar)	; MS3
+090 Tutmalı değiştirici kontak	; MS3
+886 ¿ª¹Ø£¬£¨×ª»»£©	; MS3
+886 °´¼ü×ª»»¿ª¹Ø	; MS3
+082 Àá±İ ½ºÀ§Ä¡ (ÀüÈ¯)	; MS3
+055 Botão com trava (comutador)	; MS3
+
+049 Schlauchleitung mit Schnellverschlusskupplung	
+001 Hose with quick-action coupling	
+034 Tubo flexible con acoplamiento de cierre rápido	
+039 Tubo flessibile con accoppiamento rapido	
+033 Flexible avec raccord rapide	
+090 Çabuk birlestirme elemanli hortum baglantisi	
+090 Çabuk birleştirme elemanlı hortum bağlantısı	
+886 ÓÍ¹Ü£¬´ø¿ì²åÊ½¹Ü½ÓÍ·	
+886 ÓÍ¹Ü£¬´ø¿ì²å¹Ü½ÓÍ·	
+082 Äü Ä¿ÇÃ¸µÀ» °¡Áø È£½º	
+055 Mangueira com engate rápido	
+
+049 Schnellentlüftungsventil	; SF3
+001 Quick exhaust valve	; SF3
+034 Válvula purgadora rápida	; SF3
+039 Valvola di scarico rapido	; SF3
+033 Soupape d'échappement rapide	; SF3
+007 Êëàïàí áûñòğîãî âûõëîïà	; SF3
+090 Çabuk hava bosaltma valfi	; SF3
+090 Çabuk boşaltma valfi	; SF3
+886 ¿ìËÙÅÅÆø·§	; SF3
+082 ±Ş¼Ó ¹è±â ¹ëºê	; SF3
+055 Válvula de escape rápido	; SF3
+
+049 Schwenkzylinder	; A4
+001 Semi-rotary actuator	; A4
+034 Cilindro de semi-rotación	; A4
+034 Actuador semi-giratorio	; A4
+039 Attuatore semi-rotante	; A4
+033 Vérin rotatif	; A4
+007 Ğåâåğñèâíûé íåïîëíîïîâîğîòíûé äâèãàòåëü	; A4
+090 Mafsalli silindir	; A4
+090 Salınım motoru	; A4
+886 °Ú¶¯Æø¸×	; A4
+886 °Ú¶¯¸×	; A4
+082 È¸Àü ½Ç¸°´õ	; A4
+055 Atuador semi-giratório	; A4
+
+049 Schwenkzylinder	; A4
+001 Semi-rotary actuator	; A4
+034 Actuador semi-giratorio	; A4
+039 Attuatore semi-rotante	; A4
+033 Vérin rotatif	; A4
+090 Mafsalli silindir	; A4
+090 Salınım motoru	; A4
+886 °Ú¶¯Æø¸×	; A4
+886 °Ú¶¯¸×	; A4
+082 È¸Àü ½Ç¸°´õ	; A4
+055 Atuador semi-giratório	; A4
+
+039 Interruttore di prossimità	
+007 Äàò÷èê ïîëîæåíèÿ	
+886 µç¸ĞÊ½´«¸ĞÆ÷	
+886 µç¸ĞÊ½½Ó½ü¿ª¹Ø	
+
+049 Näherungsschalter, induktiv	; PX1
+001 Inductive proximity switch	; PX1
+034 Interruptor de alimentación inductiva	; PX1
+039 Interruttore di prossimità induttivo	; PX1
+033 Détecteur de proximité, inductif	; PX1
+007 Èíäóêòèâíûé äàò÷èê ïîëîæåíèÿ	; PX1
+090 Yakinlik salteri, indüktif	; PX1
+090 İndüktif temassız algılayıcı	; PX1
+886 µç¸ĞÊ½´«¸ĞÆ÷	; PX1
+886 µç¸ĞÊ½½Ó½ü¿ª¹Ø	; PX1
+082 À¯µµÇü ±ÙÁ¢ ½ºÀ§Ä¡	; PX1
+055 Sensor indutivo de proximidade	; PX1
+
+039 Interruttore di prossimità	
+007 Äàò÷èê ïîëîæåíèÿ	
+886 µçÈİÊ½´«¸ĞÆ÷	
+886 µçÈİÊ½½Ó½ü¿ª¹Ø	
+
+049 Näherungsschalter, kapazitiv	; PX2
+001 Capacitive proximity switch	; PX2
+034 Interruptor de alimentación capacitativa	; PX2
+039 Interruttore di prossimità capacitivo	; PX2
+033 Détecteur de proximité, capacitif	; PX2
+007 Åìêîñòíîé äàò÷èê ïîëîæåíèÿ	; PX2
+090 Yakinlik salteri, kapasitif	; PX2
+090 Kapasitif temassız algılayıcı	; PX2
+886 µçÈİÊ½´«¸ĞÆ÷	; PX2
+886 µçÈİÊ½½Ó½ü¿ª¹Ø	; PX2
+082 Á¤Àü ¿ë·®Çü ±ÙÁ¢ ½ºÀ§Ä¡	; PX2
+055 Sensor capacitivo de proximidade	; PX2
+
+039 Interruttore di prossimità	
+007 Äàò÷èê ïîëîæåíèÿ	
+886 µç´ÅÊ½´«¸ĞÆ÷	
+886 ´Å¸ĞÓ¦Ê½½Ó½ü¿ª¹Ø	
+
+049 Näherungsschalter, magnetisch	; PX4
+001 Magnetic proximity switch	; PX4
+034 Interruptor de alimentación magnética	; PX4
+039 Interruttore di prossimità magnetico	; PX4
+033 Détecteur de proximité, magnétique	; PX4
+007 Ìàãíèòíûé äàò÷èê ïîëîæåíèÿ	; PX4
+090 Yakinlik salteri, manyetik	; PX4
+090 Manyetik temassız algılayıcı	; PX4
+886 ´ÅĞÔ¿ª¹Ø	; PX4
+886 ´Å¸ĞÓ¦Ê½½Ó½ü¿ª¹Ø	; PX4
+082 ÀÚ±â ±ÙÁ¢ ½ºÀ§Ä¡	; PX4
+055 Sensor magnético de proximidade	; PX4
+
+039 Interruttore di prossimità	
+007 Äàò÷èê ïîëîæåíèÿ	
+886 ¹âµçÊ½´«¸ĞÆ÷	
+886 ¹âµçÊ½½Ó½ü¿ª¹Ø	
+
+049 Näherungsschalter, optisch	; PX3
+001 Optical proximity switch	; PX3
+034 Interruptor de alimentación óptica	; PX3
+039 Interruttore di prossimità ottico	; PX3
+033 Détecteur de proximité, optique	; PX3
+007 Îïòè÷åñêèé äàò÷èê ïîëîæåíèÿ	; PX3
+090 Yakinlik salteri, optik	; PX3
+090 Optik temassız algılayıcı	; PX3
+886 ¹âµçÊ½´«¸ĞÆ÷	; PX3
+886 ¹âµçÊ½½Ó½ü¿ª¹Ø	; PX3
+082 ±¤Àü ½ºÀ§Ä¡	; PX3
+055 Sensor óptico de proximidade	; PX3
+
+049 Membranspeicher mit Sicherheitsblock	
+001 Diaphragm accumulator with shutoff block	
+034 Acumulador a membrana con bloque de cierre	
+039 Accumulatore a diaframma con blocco di chiusura	
+033 Accumulateur à membrane avec bloc de sécurité	
+090 Emniyet bloklu diyaframli depo	
+090 Emniyet bloklu diyaframlı hidrolik akümülatör	
+886 ¸ôÄ¤Ê½ĞîÄÜÆ÷£¬´ø¹Ø±Õ×°ÖÃ	
+082 Â÷´Ü ºí·ÏÀ» °¡Áø °İÆÇ½Ä Ãà¾Ğ±â	
+055 Acumulador tipo membrana com bloco de segurança	
+
+007 İëåêòğîìàãíèò	
+886 µç´Å·§(ÌİĞÎ)	
+886 µç´ÅÏßÈ¦	
+
+049 Ventilmagnet (Ladder)	; L7
+001 Valve solenoid (Ladder)	; L7
+034 Solenoide de válvula (Ladder)	; L7
+039 Solenoide di valvola (Ladder)	; L7
+033 Aimant de la soupape (Ladder)	; L7
+090 Valf selenoidi (Laddar)	; L7
+090 Valf selenoidi (Amerikan Normu)	; L7
+886 µç´Å·§(ÌİĞÎ)	; L7
+886 µç´ÅÏßÈ¦	; L7
+082 ¹ëºê ¼Ö·¹³ëÀÌµå (·¡´õ)	; L7
+055 Solenóide da válvula (ladder)	; L7
+
+049 Stromteilerventil	
+001 Flow divider valve	
+034 Válvula distribuidora de corriente	
+039 Valvola distributrice di portata	
+033 Diviseur de débit	
+090 Akim bölme valfi	
+090 Akış bölücü valf	
+886 ·ÖÁ÷·§	
+082 À¯·® ºĞ¹è±â	
+055 Válvula divisora de fluxo	
+
+049 T-Verteiler	
+001 T-connection	
+034 Distribuidor-T	
+039 Giunzione a T	
+033 Liaison en T	
+090 T-Dağıtici eleman	
+090 T-bağlantı elemanı	
+886 TĞÎÈıÍ¨½ÓÍ·	
+886 TĞÎ¹Ü½ÓÍ·	
+082 T¿¬°á	
+055 União em T	
+
+049 Text	; MI3
+001 Text	; MI3
+034 Componentes de texto	; MI3
+039 Testo	; MI3
+033 Texte	; MI3
+007 Òåêñòîâûå êîìïîíåíòû	; MI3
+090 Metin	; MI3
+090 Metin (yazı)	; MI3
+886 ÎÄ±¾	; MI3
+082 ÅØ½ºÆ®	; MI3
+055 Texto	; MI3
+
+049 Taktstufen-Baustein Typ TAA	; PG5
+001 Stepper module, type TAA	; PG5
+034 Módulo de paso, tipo TAA	; PG5
+039 Modulo passo-passo tipo TAA	; PG5
+033 Elément séquenceur type TAA	; PG5
+007 Òàêòîâàÿ ïíåâìàòè÷åñêàÿ öåïî÷êà, òèï ÒÀÀ	; PG5
+090 Adimlar-Modül tipi TAA	; PG5
+090 Adımlayıcı-valf modülü TAA tipi	; PG5
+886 ²½½øÄ£¿é£¬TAAĞÍ	; PG5
+082 ½ºÅÜÆÛ ¸ğµâ, TAAÇü	; PG5
+055 Módulo seqüencial, tipo TAA	; PG5
+
+049 Taktstufen-Baustein Typ TAB	; PG6
+001 Stepper module, type TAB	; PG6
+034 Módulo de paso, tipo TAB	; PG6
+039 Modulo passo-passo tipo TAB	; PG6
+033 Elément séquenceur type TAB	; PG6
+007 Òàêòîâàÿ ïíåâìàòè÷åñêàÿ öåïî÷êà, òèï ÒÀÂ (êîíöåâàÿ)	; PG6
+090 Adimlar-Modül tipi TAB	; PG6
+090 Adımlayıcı-valf modülü TAB tipi	; PG6
+886 ²½½øÄ£¿é£¬TABĞÍ?	; PG6
+886 ²½½øÄ£¿é£¬TABĞÍ	; PG6
+082 ½ºÅÜÆÛ ¸ğµâ, TABÇü	; PG6
+055 Módulo seqüencial, tipo TAB	; PG6
+
+049 Tank	
+001 Tank	
+034 Tanque	
+039 Serbatoio	
+033 Réservoir	
+090 Depo	
+090 Tank	
+886 ÓÍÏä	
+082 ÅÊÅ©	
+055 Reservatório	
+
+039 Pulsante	
+007 İëåêòğè÷åñêàÿ êíîïêà áåç ôèêñàöèè	
+886 °´Å¥³£±Õ	
+886 °´Å¥¿ª¹Ø£¨³£±Õ£©	
+
+049 Taster (Öffner)	; MS5
+001 Pushbutton (break)	; MS5
+034 Pulsador (Franqueador)	; MS5
+039 Pulsante (interruzione)	; MS5
+033 Bouton poussoir (rupteur)	; MS5
+007 Íîğìàëüíî çàìêíóòàÿ ıëåêòğè÷åñêàÿ êíîïêà áåç ôèêñàöèè	; MS5
+090 Tus (Açar kontak)	; MS5
+090 Normalde kapalı kontaklı anahtar	; MS5
+886 °´Å¥³£±Õ	; MS5
+886 °´Å¥¿ª¹Ø£¨³£±Õ£©	; MS5
+082 ´©¸§ ¹öÆ° (ºê·¹ÀÌÅ©)	; MS5
+055 Botão de acionamento (NF)	; MS5
+
+039 Pulsante	
+007 İëåêòğè÷åñêàÿ êíîïêà áåç ôèêñàöèè	
+886 °´Å¥³£¿ª	
+886 °´Å¥¿ª¹Ø£¨³£¿ª£©	
+
+049 Taster (Schließer)	; MS4
+001 Pushbutton (make)	; MS4
+034 Pulsador (Obturador)	; MS4
+039 Pulsante (chiusura di contatto)	; MS4
+033 Bouton poussoir (contacteur)	; MS4
+007 Íîğìàëüíî ğàçîìêíóòàÿ ıëåêòğè÷åñêàÿ êíîïêà áåç ôèêñàöèè	; MS4
+090 Tus (Kapar kontak)	; MS4
+090 Normalde açık kontaklı anahtar	; MS4
+886 °´Å¥³£¿ª	; MS4
+886 °´Å¥¿ª¹Ø£¨³£¿ª£©	; MS4
+082 ´©¸§ ¹öÆ° (¸ŞÀÌÅ©)	; MS4
+055 Botão de acionamento (NA)	; MS4
+
+039 Pulsante	
+007 İëåêòğè÷åñêàÿ êíîïêà áåç ôèêñàöèè	
+886 °´Å¥£¨×ª»»£©	
+886 °´Å¥×ª»»¿ª¹Ø	
+
+049 Taster (Wechsler)	; MS6
+001 Pushbutton (changeover)	; MS6
+034 Pulsador (Conmutador)	; MS6
+039 Pulsante (commutazione)	; MS6
+033 Bouton poussoir (inverseur)	; MS6
+007 İëåêòğè÷åñêàÿ êíîïêà ñ ïåğåêëş÷àşùèìñÿ êîíòàêòîì	; MS6
+090 Tus (Degistirici kontakli anahtar)	; MS6
+090 Tuş (Değiştirici kontak)	; MS6
+886 °´Å¥£¨×ª»»£©	; MS6
+886 °´Å¥×ª»»¿ª¹Ø	; MS6
+082 ´©¸§ ¹öÆ° (ÀüÈ¯)	; MS6
+055 Botão de acionamento (comutador)	; MS6
+
+049 Drosselventil	
+001 Throttle valve	
+034 Válvula estranguladora	
+039 Valvola a farfalla	
+033 Clapet d'étranglement	
+090 Ayarli valf	
+886 ½ÚÁ÷·§	
+886 ¿Éµ÷½ÚÁ÷·§	
+082 ±³Ãà ¹ëºê	
+055 Válvula de fluxo	
+
+049 T-Verbindung	
+001 T-junction	
+034 Conexión tipo T	
+039 Giunzione a T	
+033 Liaison en T	
+090 T-Dağıtici eleman	
+090 T-bağlantı elemanı	
+886 TĞÍ½ÓÍ·	
+886 TĞÎ½ÓÍ·	
+082 TÇü ¿¬°á	
+055 União em T	
+
+033 Raccord	
+886 µç´ÅÏßÈ¦	
+
+049 Anschluss (Ventilmagnet)	
+001 Valve solenoid connection	
+034 Conexión (Magneto de válvula)	
+039 Connessione (Solenoide di valvola)	
+033 Raccord (Aimant de la soupape)	
+090 Bağlantı	
+886 µç´ÅÏßÈ¦	
+082 ¿¬°á	
+055 Conexão (Solenóide da válvula)	
+
+033 Raccord	
+007 Ìåñòî ñîåäèíåíèÿ	
+886 »úĞµÁ¬½Ó	
+886 Ôª¼ş¹ØÁª	
+
+049 Anschluss (mechanisch)	
+001 Mechanical connection	
+034 Conexión (mecánica)	
+039 Connessione (meccanica)	
+033 Raccord (mécanique)	
+007 Ìåñòî ñîåäèíåíèÿ (ìåõàíè÷åñêîå)	
+090 Bağlantı (mekanik)	
+886 »úĞµÁ¬½Ó	
+886 Ôª¼ş¹ØÁª	
+082 ¿¬°á (±â°èÀû)	
+055 Conexão (mecânica)	
+
+039 Valvola regolabile con attuatore a depressione	
+007 Êëàïàí (óïğàâëåíèå îò âàêóóìà)	
+
+049 Vakuumschaltventil	; PG2
+049 Vakuumschaltkopf	; PG2
+001 Adjustable vacuum actuator valve	; PG2
+034 Cabezal de interruptor de vacío	; PG2
+039 Valvola regolabile con attuatore a depressione	; PG2
+033 Tête de commutation à vide	; PG2
+007 Êëàïàí ïîñëåäîâàòåëüíîñòè (óïğàâëåíèå îò âàêóóìà)	; PG2
+090 Ayarlanabilir vakumlu is organi	; PG2
+090 Ayarlanablir vakum valfi	; PG2
+886 Õæ¿Õ·¢ÉúÆ÷	; PG2
+886 Õæ¿Õ¿ØÖÆ·§	; PG2
+082 Á¶Àı °¡´ÉÇÑ Áø°ø Á¦¾î ¹ëºê	; PG2
+055 Vacuostato ajustável	; PG2
+
+007 Èñòî÷íèê ñæàòîãî âîçäóõà	
+
+049 Druckluftquelle	; S1
+001 Compressed air supply	; S1
+034 Fuente de aire comprimido	; S1
+039 Alimentazione aria compressa	; S1
+033 Source d'air comprimé	; S1
+007 Èñòî÷íèê ñæàòîãî âîçäóõà, óïğîùåííîå îáîçíà÷åíèå	; S1
+090 Basinçli hava kaynağı	; S1
+886 ÆøÔ´ÏµÍ³	; S1
+886 ÆøÔ´	; S1
+082 ¾ĞÃà°ø±âÀÇ °ø±Ş¿ø	; S1
+055 Alimentação de ar comprimido	; S1
+
+049 3/2-Wegeventil mit Drucktaster	; ME2.CT ME3
+001 3/2-way valve with pushbutton	; ME2.CT ME3
+034 Válvula direccional triple de 2 vías con pulsador de presión	; ME2.CT ME3
+039 Valvola a 3/2 vie con pulsante	; ME2.CT ME3
+033 Distributeur 3/2 avec bouton poussoir	; ME2.CT ME3
+007 3/2-ğàñïğåäåëèòåëü ñ ğó÷íûì óïğàâëåíèåì	; ME2.CT ME3
+090 3/2-Basma dügmeli	; ME2.CT ME3
+090 3/2-Buton kumandalı	; ME2.CT ME3
+082 3/2-way ´©¸§ ¹öÆ° ¹ëºê	; ME2.CT ME3
+055 Válvula de 3/2 vias com botão de acionamento	; ME2.CT ME3
+
+049 3/2-Wegeventil mit Drucktaster, in Ruhestellung gesperrt	
+001 3/2-way valve with pushbutton, normally closed	
+034 Válvula direccional triple de 2 vías con pulsador de presión, normalmente cerrada	
+039 Valvola a 3/2 vie con pulsante, normalmente chiusa	
+033 Distributeur 3/2 avec bouton poussoir, obturé en position de repos	
+007 3/2-ğàñïğåäåëèòåëü ñ ğó÷íûì óïğàâëåíèåì, íîğìàëüíî çàêğûòûé	
+090 3/2-Basma dügmeli yön kontrol valfi, normal durumda kapali	
+090 3/2-Buton kumandalı yön kontrol valfi, normaldea kapalı	
+886 °´Å¥Ê½¶şÎ»ÈıÍ¨·§£¬³£¶Ï	
+886 °´Å¥·§£¬³£¿ªÊ½	
+082 3/2-way ´©¸§ ¹öÆ° ¹ëºê, Á¤»ó»óÅÂ ´İÈû	
+055 Válvula de 3/2 vias com botão de acionamento, normalmente fechada	
+
+049 3/2-Wegeventil mit Drucktaster	; ME2.CT ME3
+001 3/2-way valve with pushbutton	; ME2.CT ME3
+034 Válvula direccional triple de 2 vías con pulsador de presión	; ME2.CT ME3
+039 Valvola a 3/2 vie con pulsante	; ME2.CT ME3
+033 Distributeur 3/2 avec bouton poussoir	; ME2.CT ME3
+007 3/2-ğàñïğåäåëèòåëü ñ ğó÷íûì óïğàâëåíèåì	; ME2.CT ME3
+090 3/2-Basma dügmeli	; ME2.CT ME3
+090 3/2-Buton kumandalı yön kontrol valfi	; ME2.CT ME3
+082 3/2-way ´©¸§ ¹öÆ° ¹ëºê	; ME2.CT ME3
+055 Válvula de 3/2 vias com botão de acionamento	; ME2.CT ME3
+
+049 3/2-Wegeventil mit Drucktaster, in Ruhestellung geöffnet	
+001 3/2-way valve with pushbutton, normally open	
+034 Válvula direccional triple de 2 vías con pulsador de presión, normalmente abierta	
+039 valvola a 3/2 vie con pulsante, normalmente aperta	
+033 Distributeur 3/2 avec bouton poussoir, ouvert en position de repos	
+007 3/2-ğàñïğåäåëèòåëü ñ ğó÷íûì óïğàâëåíèåì, íîğìàëüíî çàêğûòûé	
+090 3/2-Basma dügmeli yön kontrol valfi, normal konumda açik	
+090 3/2-Buton kumandalı yön kontrol valfi, normalde açık	
+886 °´Å¥Ê½¶şÎ»ÈıÍ¨·§£¬³£Í¨	
+886 °´Å¥·§£¬³£±ÕÊ½	
+082 3/2-way ´©¸§ ¹öÆ° ¹ëºê, Á¤»ó»óÅÂ ¿­¸²	
+055 Válvula de 3/2 vias com botão de acionamento, normalmente aberta	
+
+049 3/2-Wege-Kipprollenventil	; ME7
+001 3/2-way idle return roller valve	; ME7
+034 Válvula direccional triple de 2 vías	; ME7
+039 valvola a 3/2 vie con rullo folle di rinvio	; ME7
+033 Distributeur 3/2	; ME7
+007 3/2-ğàñïğåäåëèòåëü ñ ìåõàíè÷åñêèì óïğàâëåíèåì	; ME7
+090 3/2-Yönlü-Makara kollu valf	; ME7
+090 3/2-Mafsal makaralı yön kontrol valfi	; ME7
+082 3/2-way ¹æÇâ¼º ·Ñ·¯ ·¹¹ö ¹ëºê	; ME7
+055 Válvula de rolete escamoteável de 3/2 vias	; ME7
+
+049 3/2-Wege-Kipprollenventil, in Ruhestellung gesperrt	
+001 3/2-way idle return roller valve, normally closed	
+034 Válvula direccional triple de 2 vías con rodillo basculante, normalmente abierta	
+039 Valvola a rullo folle di rinvio a 3/2 vie, normalmente chiusa	
+033 Distributeur 3/2 à rouleau basculant, obturé en position de repos	
+007 3/2-ğàñïğåäåëèòåëü ñ ìåõàíè÷åñêèì óïğàâëåíèåì îò ëîìàşùåãîñÿ ğû÷àãà ñ ğîëèêîì, íîğìàëüíî çàêğûòûé	
+090 3/2-Yönlü-Makara kollu valf, normal konumda kapali	
+090 3/2-Mafsal makaralı yön kontrol valfi, normalde kapalı	
+886 ¶èÂÖ¸ËÊ½¶şÎ»ÈıÍ¨·§£¬³£¶Ï	
+886 µ¥Ïò¹öÂÖ¸Ü¸Ë·§£¬³£¿ªÊ½	
+082 3/2-way ¹æÇâ¼º ·Ñ·¯ ·¹¹ö ¹ëºê, Á¤»ó»óÅÂ ´İÈû	
+055 Válvula de rolete escamoteável de 3/2 vias, normalmente fechada	
+
+049 3/2-Wege-Magnetventil	; EL1.CT EL2
+001 3/2-way solenoid	; EL1.CT EL2
+001 3/2-way solenoid valve	; EL1.CT EL2
+034 Válvula de solenoide direccional triple de 2 vías	; EL1.CT EL2
+039 Elettrovalvola a 3/2 vie	; EL1.CT EL2
+033 Distributeur 3/2 magnétique	; EL1.CT EL2
+007 3/2-ğàñïğåäåëèòåëü c ıëåêòğîìàãíèòíûì óïğàâëåíèåì	; EL1.CT EL2
+090 3/2-Yönlü-Selenoid valf	; EL1.CT EL2
+090 3/2-Selenoid kumandalı yön kontrol valfi	; EL1.CT EL2
+082 3/2-way ¼Ö·¹³ëÀÌµå ¹ëºê	; EL1.CT EL2
+055 Válvula solenóide de 3/2 vias	; EL1.CT EL2
+
+049 3/2-Wege-Magnetventil, in Ruhestellung gesperrt	
+001 3/2-way solenoid valve, normally closed	
+034 Válvula de solenoide direccional triple de 2 vías, normalmente cerrada	
+039 Elettrovalvola a 3/2 vie, normalmente chiusa	
+033 Distributeur 3/2 magnétique, obturé en position de repos	
+007 3/2-ğàñïğåäåëèòåëü ñ îäíîñòîğîííèì ıëåêòğîìàãíèòíûì ïèëîòíûì óïğàâëåíèåì è ğó÷íûì äóáëèğîâàíèåì, íîğìàëüíî çàêğûòûé	
+090 3/2-Yönlü-Selenoid valf, normal konumda kapali	
+090 3/2-Selenoid kumandalı yön kontrol valfi, normalde kapalı	
+886 ¶şÎ»ÈıÍ¨µç´Å·§£¬³£¶Ï	
+886 µ¥µç¿Ø¶şÎ»ÈıÍ¨·§£¬³£¿ªÊ½	
+082 3/2-way ¼Ö·¹³ëÀÌµå ¹ëºê, Á¤»ó»óÅÂ ´İÈû	
+055 Válvula solenóide de 3/2 vias, normalmente fechada	
+
+049 3/2-Wege-Magnetventil	; EL1.CT EL2
+001 3/2-way solenoid valve	; EL1.CT EL2
+034 Válvula de solenoide direccional triple de 2 vías	; EL1.CT EL2
+039 elettrovalvola a 3/2 vie	; EL1.CT EL2
+039 Elettrovalvola a 3/2 vie	; EL1.CT EL2
+033 Distributeur 3/2 magnétique	; EL1.CT EL2
+007 3/2-ğàñïğåäåëèòåëü ñ ıëåêòğîìàãíèòíûì óïğàâëåíèåì	; EL1.CT EL2
+090 3/2-Yönlü-Selenoid valf	; EL1.CT EL2
+090 3/2-Selenoid kumandalı yön kontrol valfi	; EL1.CT EL2
+082 3/2-way ¼Ö·¹³ëÀÌµå ¹ëºê	; EL1.CT EL2
+055 Válvula solenóide de 3/2 vias	; EL1.CT EL2
+
+049 3/2-Wege-Magnetventil, in Ruhestellung geöffnet	
+001 3/2-way solenoid valve, normally open	
+034 Válvula de solenoide direccional triple de 2 vías, normalmente abierta	
+039 Elettrovalvola a3/2 vie, normalmente aperta	
+033 Distributeur 3/2 magnétique, ouvert en position de repos	
+033 Distributeur 3/2 magnétique	
+007 3/2-ğàñïğåäåëèòåëü ñ îäíîñòîğîííèì ıëåêòğîìàãíèòíûì ïèëîòíûì óïğàâëåíèåì è ğó÷íûì äóáëèğîâàíèåì, íîğìàëüíî îòêğûòûé	
+090 {3/2-Yönlü-Selenoid valf, normal konumda açik	
+090 3/2-Selenoid kumandalı yön kontrol valfi, normalde açık	
+886 ¶şÎ»ÈıÍ¨µç´Å·§£¬³£Í¨	
+886 µ¥µç¿Ø¶şÎ»ÈıÍ¨·§£¬³£±ÕÊ½	
+082 3/2-way ¼Ö·¹³ëÀÌµå ¹ëºê, Á¤»ó»óÅÂ ¿­¸²	
+055 Válvula solenóide de 3/2 vias, normalmente aberta	
+
+049 Pneumatischer Näherungsschalter	; ME8
+001 Pneumatic proximity valve	; ME8
+034 Válvula de proximidad neumática	; ME8
+039 Interruttore di prossimità pneumatico	; ME8
+033 Distributeur 3/2	; ME8
+007 Ïíåâìàòè÷åñêèé äàò÷èê ïîëîæåíèÿ	; ME8
+090 Pnömatik yakinlik salteri	; ME8
+090 Pnömatik temassız algılayıcı	; ME8
+082 °ø¾Ğ ±ÙÁ¢ ½ºÀ§Ä¡	; ME8
+055 Sensor magnético de proximidade pneumático	; ME8
+
+049 Pneumatischer Näherungsschalter, magnetisch betätigt	
+001 Pneumatic proximity switch, solenoid operated	
+034 Válvula de proximidad neumática, accionada magnéticamente	
+039 Interruttore di prossimità pneumatico, con comando a solenoide	
+033 Détecteur de proximité pneumatique, à commande magnétique	
+007 Ïíåâìàòè÷åñêèé äàò÷èê ïîëîæåíèÿ ñ ìàãíèòíûì óïğàâëåíèåì	
+090 Pnömatik yakinlik salteri, manyetik kumandali	
+090 Pnömatik temassız algılayıcı, mıknatıs kumandalı	
+886 ½Ó½ü¿ª¹Ø	
+886 Æø¿Ø½Ó½ü¿ª¹Ø	
+082 °ø¾Ğ ±ÙÁ¢ ½ºÀ§Ä¡, ¼Ö·¹³ëÀÌµå ÀÛµ¿	
+055 Sensor magnético de proximidade pneumático, acionado por ímã	
+
+049 3/2-Wege-Rollenhebelventil	; ME5.CT ME6
+001 3/2-way roller lever valve	; ME5.CT ME6
+034 Válvula direccional triple de 2 vías	; ME5.CT ME6
+039 valvola a leva rullo a 3/2 vie	; ME5.CT ME6
+033 Distributeur 3/2	; ME5.CT ME6
+090 3/2-Yönlü-Makara kollu valf	; ME5.CT ME6
+090 3/2-Makara kumandalı yön kontrol valfi	; ME5.CT ME6
+082 3/2-way ·Ñ·¯ ·¹¹ö ¹ëºê	; ME5.CT ME6
+055 Válvula de rolete de 3/2 vias	; ME5.CT ME6
+
+049 3/2-Wege-Rollenhebelventil, in Ruhestellung gesperrt	
+001 3/2-way roller lever valve, normally closed	
+034 Válvula direccional triple de 2 vías con palanca de rodillo, normalmente cerrada	
+039 Valvola a leva rullo a 3/2 vie, normalmente chiusa	
+033 Distributeur 3/2 à levier à rouleau, obturé en position de repos	
+007 3/2-ğàñïğåäåëèòåëü ñ ìåõàíè÷åñêèì óïğàâëåíèåì îò ğû÷àãà ñ ğîëèêîì (êîíöåâîé âûêëş÷àòåëü), íîğìàëüíî çàêğûòûé	
+090 3/2-Yönlü-Makara kollu valf, normal konumda kapali	
+090 3/2-Makara kumandalı yön kontrol valfi, normalde kapalı	
+886 ¹öÂÖÊ½¶şÎ»ÈıÍ¨·§£¬³£±Õ	
+886 ¹öÂÖ¸Ü¸Ë·§£¬³£¿ªÊ½	
+082 3/2-way ·Ñ·¯ ·¹¹ö ¹ëºê, Á¤»ó»óÅÂ ´İÈû	
+055 Válvula de rolete de 3/2 vias, normalmente fechada	
+
+049 3/2-Wege-Rollenhebelventil	; ME5.CT ME6
+001 3/2-way roller lever valve	; ME5.CT ME6
+034 Válvula direccional triple de 2 vías	; ME5.CT ME6
+039 valvola a leva rullo a 3/2 vie	; ME5.CT ME6
+033 Distributeur 3/2	; ME5.CT ME6
+007 3/2-ğàñïğåäåëèòåëü ñ óïğàâëåíèåì îò ğû÷àãà	; ME5.CT ME6
+090 3/2-Yönlü-Makara kollu valf	; ME5.CT ME6
+090 3/2-Makara kumandalı yön kontrol valfi	; ME5.CT ME6
+082 3/2-way ·Ñ·¯ ·¹¹ö ¹ëºê	; ME5.CT ME6
+055 Válvula de rolete de 3/2 vias	; ME5.CT ME6
+
+049 3/2-Wege-Rollenhebelventil, in Ruhestellung geöffnet	
+001 3/2-way roller lever valve, normally open	
+034 Válvula direccional triple de 2 vías con palanca de rodillo, normalmente abierta	
+039 Valvola a leva rullo a 3/2 vie, normalmente aperta	
+033 Distributeurs à commande mécanique (suite)	
+033 Distributeur à commande mécanique (suite)	
+007 3/2-ğàñïğåäåëèòåëü ñ ìåõàíè÷åñêèì óïğàâëåíèåì îò ğû÷àãà ñ ğîëèêîì (êîíöåâîé âûêëş÷àòåëü), íîğìàëüíî îòêğûòûé	
+090 3/2-Yönlü-Makara kollu valf, normal konumda açik	
+090 3/2-Makara kumandalı yön kontrol valfi, normalde açık	
+886 ¹öÂÖÊ½¶şÎ»ÈıÍ¨·§£¬³£Í¨	
+886 ¹öÂÖ¸Ü¸Ë·§£¬³£±ÕÊ½	
+082 3/2-way ·Ñ·¯·¹¹ö ¹ëºê, Á¤»ó»óÅÂ ¿­¸²	
+055 Válvula de rolete de 3/2 vias, normalmente aberta	
+
+049 3/2-Wegeventil mit Wahlschalter	; ME1
+001 3/2-way valve, manually operated	; ME1
+034 Válvula direccional triple de 2 vías	; ME1
+039 Valvola a 3/2 vie con selettore o pulsante a scatto, a comando manuale	; ME1
+033 Distributeur 3/2	; ME1
+007 3/2-ğàñïğåäåëèòåëü ñ ğó÷íûì óïğàâëåíèåì	; ME1
+090 3/2-Yön kontrol valfi, el kumandali	; ME1
+090 3/2-Yön kontrol valfi, el kumandalı	; ME1
+082 3/2-way ¼±ÅÃ ½ºÀ§Ä¡ ¹ëºê	; ME1
+055 Válvula de 3/2 vias, acionamento manual	; ME1
+
+049 3/2-Wegeventil mit Wahlschalter bzw. Schlagtaster, in Ruhestellung gesperrt	
+001 3/2-way valve with selection switch or striking button	
+034 Válvula direccional triple de 2 vías con interruptor de selección o de percusión, normalmente cerrada	
+039 Valvola a 3/2 vie con selettore o pulsante a scatto	
+033 Distributeur 3/2 avec sélecteur ou poussoir, obturé en position de repos	
+007 3/2-ğàñïğåäåëèòåëü ñ ğó÷íûì óïğàâëåíèåì è ôèêñàöèåé, íîğìàëüíî çàêğûòûé	
+090 3/2-Seçici salterli yön kontrol valfi yada mantar dügmesi, normal konumda kapali	
+090 3/2-Tutmalı seçici anahtar kumandalı yön kontrol valfi, normalde kapalı	
+886 ¶şÎ»ÈıÍ¨·½Ïò·§£¬ÊÖ¶¯×ª»»³£±Õ	
+886 ÊÖ¿Ø·§£¬³£¿ªÊ½	
+082 3/2-way ¼±ÅÃ ½ºÀ§Ä¡ ¹ëºê	
+055 Válvula de 3/2 vias com seletor ou botão de emergência	
+
+049 Staudruckventil	; ME9
+001 Pressurizing valve	; ME9
+034 Válvula accionada por obturación de fuga	; ME9
+039 Valvola di pressurizzazione	; ME9
+033 Distributeur de pression dynamique	; ME9
+007 Ïíåâìàòè÷åñêèé äàò÷èê ïîëîæåíèÿ ñ ìåõàíè÷åñêèì óïğàâëåíèåì	; ME9
+090 Geri basinç valfi	; ME9
+090 Düşük basınç yükseltici valf	; ME9
+886 Ñ¹Á¦·§	; ME9
+886 ¼ÓÑ¹·§	; ME9
+082 ÇÃ·±Àú ÀÛµ¿ ¹ëºê	; ME9
+055 Válvula por contato apalpador	; ME9
+
+049 3/2-Wege-Pneumatikventil	; PN1.CT PN2
+001 3/2-way valve, pneumatically operated	; PN1.CT PN2
+034 Válvula neumática direccional triple de 2 vías	; PN1.CT PN2
+039 valvola a 3/2 vie, a comando pneumatico	; PN1.CT PN2
+033 Distributeur 3/2 pneumatique	; PN1.CT PN2
+007 3/2-ğàñïğåäåëèòåëü ñ ïíåâìàòè÷åñêèì óïğàâëåíèåì	; PN1.CT PN2
+090 3/2-Yönlü-Pnömatik valf	; PN1.CT PN2
+090 3/2-Pnömatik kumandalı yön kontrol valfi	; PN1.CT PN2
+082 (3/2-way ¹ëºê, °ø¾Ğ ÀÛµ¿Çü	; PN1.CT PN2
+055 Válvula de 3/2 vias, acionamento pneumático	; PN1.CT PN2
+
+049 3/2-Wege-Pneumatikventil, in Ruhestellung gesperrt	
+001 3/2-way valve, pneumatically operated, normally closed	
+034 Válvula neumática direccional triple de 2 vías, normalmente cerrada	
+039 Valvola a 3/2 vie, a comando pneumatico, normalmente chiusa	
+033 Distributeur 3/2 pneumatique, obturé en position de repos	
+007 3/2-ğàñïğåäåëèòåëü ñ îäíîñòîğîííèì ïíåâìàòè÷åñêèì óïğàâëåíèåì, íîğìàëüíî çàêğûòûé	
+090 3/2-Yönlü-Pnömatik valf, normal konumda kapali	
+090 3/2-Pnömatik kumandalı yön kontrol valfi, normalde kapalı	
+886 Æø¿Ø¶şÎ»ÈıÍ¨·§£¬³£¶Ï	
+886 µ¥Æø¿Ø¶şÎ»ÈıÍ¨·§£¬³£¿ªÊ½	
+082 3/2-way ¹ëºê, °ø¾Ğ ÀÛµ¿Çü, Á¤»ó»óÅÂ ´İÈû	
+055 Válvula de 3/2 vias, acionamento pneumático, normalmente fechada	
+
+049 Niederdruck-Verstärker-Baustein	; PN6
+001 Low pressure amplifier unit	; PN6
+034 Módulo amplificador	; PN6
+039 Unità amplificatore di bassa pressione	; PN6
+033 Distributeur 3/2	; PN6
+007 Ïíåâìîóñèëèòåëü ñèãíàëîâ íèçêîãî äàâëåíèÿ	; PN6
+090 Düşük basinçli-Yükseltici-Modül	; PN6
+090 İki basamaklı düşük basınç yükseltici valf	; PN6
+082 Àú¾Ğ ÁõÆø±â	; PN6
+055 Módulo amplificador de baixa pressão	; PN6
+
+049 Niederdruck-Verstärker-Baustein, 2-fach	; PN6
+001 Low pressure amplifier unit, 2 compartments	; PN6
+034 Módulo amplificador de baja presión de 2 compartimientos	; PN6
+039 Unità amplificatore di bassa pressione, a 2 comparti	; PN6
+033 Elément amplificateur basse pression double	; PN6
+007 Äâóõêàñêàäíûé ïíåâìîóñèëèòåëü ñèãíàëîâ íèçêîãî äàâëåíèÿ, 2 ıëåìåíòà	; PN6
+090 Düşük basinç-Yükseltici-Modül, 2-kisimli	; PN6
+090 İki basamaklı düşük basınç yükseltici valf	; PN6
+886 µÍÑ¹·Å´óµ¥Ôª£¬2¸öÊÒ	; PN6
+886 µÍÑ¹Á½¼¶·Å´óÆ÷	; PN6
+082 Àú¾Ğ ÁõÆø±â, 2´Ü	; PN6
+055 Módulo amplificador de baixa pressão, 2 unidades	; PN6
+
+049 3/2-Wege-Pneumatikventil	; PN1.CT PN2
+001 3/2-way valve, pneumatically	; PN1.CT PN2
+034 Válvula neumática direccional triple de 2 vías	; PN1.CT PN2
+039 valvola a 3/2 vie, a comando pneumatico	; PN1.CT PN2
+039 Valvola a 3/2 vie, a comando pneumatico	; PN1.CT PN2
+033 Distributeur 3/2 pneumatique	; PN1.CT PN2
+007 3/2-ğàñïğåäåëèòåëü ñ ïíåâìàòè÷åñêèì óïğàâëåíèåì	; PN1.CT PN2
+090 3/2-Yönlü-Pnömatik valf	; PN1.CT PN2
+090 3/2-Pnömatik kumandalı yön kontrol valfi	; PN1.CT PN2
+082 (3/2-way ¹ëºê, °ø¾Ğ ÀÛµ¿Çü	; PN1.CT PN2
+055 Válvula de 3/2 vias, acionamento pneumático	; PN1.CT PN2
+
+049 3/2-Wege-Pneumatikventil, in Ruhestellung geöffnet	
+001 3/2-way valve, pneumatically operated, normally open	
+034 Válvula neumática direccional triple de 2 vías, normalmente abierta	
+039 Valvola a 3/2 vie, a comando pneumatico, normalmente aperta	
+033 Distributeur 3/2 pneumatique, ouvert en position de repos	
+007 3/2-ğàñïğåäåëèòåëü ñ îäíîñòîğîííèì ïíåâìàòè÷åñêèì óïğàâëåíèåì, íîğìàëüíî îòêğûòûé	
+090 3/2-Yönlü-Pnömatik valf, normal konumda açik	
+090 3/2-Pnömatik kumandalı yön kontrol valfi, normalde açık	
+886 ¶şÎ»ÈıÍ¨·§£¬Æø¿Ø£¬³£Í¨	
+886 µ¥Æø¿Ø¶şÎ»ÈıÍ¨·§£¬³£±ÕÊ½	
+082 3/2-way ¹ëºê, °ø¾Ğ ÀÛµ¿Çü, Á¤»ó»óÅÂ ¿­¸²	
+055 Válvula de 3/2 vias, acionamento pneumático, normalmente aberta	
+
+007 5/2-ğàñïğåäåëèòåëü ñ ıëåêòğîìàãíèòíûì óïğàâëåíèåì	
+
+049 5/2-Wege-Magnetventil	; EL3
+001 5/2-way solenoid valve	; EL3
+034 Válvula de solenoide direccional quíntuple de 2 vías	; EL3
+039 Elettrovalvola a 5/2 vie	; EL3
+033 Distributeur 5/2 magnétique	; EL3
+007 5/2-ğàñïğåäåëèòåëü ñ îäíîñòîğîííèì ıëåêòğîìàãíèòíûì ïèëîòíûì óïğàâëåíèåì è ğó÷íûì äóáëèğîâàíèåì	; EL3
+090 5/2-Yönlü-Selenoid valf	; EL3
+090 5/2-Selenoid kumandalı yön kontrol valfi	; EL3
+886 ¶şÎ»ÎåÍ¨µç´Å·§	; EL3
+886 µ¥µç¿Ø¶şÎ»ÎåÍ¨·§	; EL3
+082 5/2-way ¼Ö·¹³ëÀÌµå ¹ëºê	; EL3
+055 Válvula solenóide de 5/2 vias	; EL3
+
+049 5/2-Wegeventil	
+001 5/2-way valve	
+034 Válvula de 5/2	
+039 Valvola a 5/2 vie	
+033 Distributeur 5/2	
+090 5/2-Yönlü valf	
+886 ¶şÎ»ÎåÍ¨·§	
+886 Ë«µç¿Ø¶şÎ»ÎåÍ¨·§	
+082 5/2-way ¼Ö·¹³ëÀÌµå ¹ëºê	
+055 Válvula de 5/2 vias	
+
+049 5/2-Wege-Magnet-Impulsventil	; EL4
+001 5/2-way solenoid impulse valve	; EL4
+034 Válvula de impulsos solenoide direccional quíntuple de 2 vías	; EL4
+039 Elettrovalvola a impulsi a 5/2 vie	; EL4
+033 Distributeur 5/2 magnétique à impulsions	; EL4
+007 5/2-ğàñïğåäåëèòåëü ñ äâóñòîğîííèì ıëåêòğîìàãíèòíûì ïèëîòíûì óïğàâëåíèåì è ğó÷íûì äóáëèğîâàíèåì	; EL4
+090 5/2-Yönlü-Selenoid-Impuls valfi	; EL4
+090 5/2-Çift selenoid kumandalı yön kontrol valfi (İmpuls valfi)	; EL4
+886 µ¥µç¿Ø¶şÎ»ÎåÍ¨µç´Å·§	; EL4
+886 Ë«µç¿Ø¶şÎ»ÎåÍ¨·§	; EL4
+082 5/2-way ¾ç ¼Ö·¹³ëÀÌµå ¹ëºê	; EL4
+055 Válvula duplo solenóide de 5/2 vias	; EL4
+
+049 5/2-Wegeventil mit Wahlschalter	; ME4
+001 5/2-way valve, with selection switch	; ME4
+034 Válvula direccional quíntuple de 2 vías con interruptor de selección	; ME4
+039 Valvola a 5/2 vie con selettore	; ME4
+033 Distributeur 5/2 avec sélecteur	; ME4
+007 5/2-ğàñïğåäåëèòåëü ñ ğó÷íûì óïğàâëåíèåì è ôèêñàöèåé	; ME4
+090 5/2-Seçici salterli yön kontrol valfi	; ME4
+090 5/2-Tutmalı seçici anahtar kumandalı yön kontrol valfi	; ME4
+886 ¶şÎ»ÎåÍ¨·§´øµç´Å	; ME4
+886 ÊÖ¿Ø¶şÎ»ÎåÍ¨·§	; ME4
+082 5/2-way ¹ëºê, ¼±ÅÃ ½ºÀ§Ä¡ ºÎÂø	; ME4
+055 Válvula de 5/2 vias, com seletor	; ME4
+
+049 5/2-Wege-Pneumatikventil	; PN3
+001 5/2-way valve, pneumatically operated	; PN3
+034 Válvula neumática direccional quíntuple de 2 vías	; PN3
+039 Valvola a 5/2 vie, a comando pneumatico	; PN3
+033 Distributeur 5/2 pneumatique	; PN3
+007 5/2- ğàñïğåäåëèòåëü ñ îäíîñòîğîííèì ïíåâìàòè÷åñêèì óïğàâëåíèåì	; PN3
+090 5/2-Yönlü-Pnömatik valf	; PN3
+090 5/2-Pnömatik kumandalı yön kontrol valfi	; PN3
+886 ¶şÎ»ÎåÍ¨·§£¬Æø¿Ø	; PN3
+886 µ¥Æø¿Ø¶şÎ»ÎåÍ¨·§	; PN3
+082 5/2-way ¹ëºê, °ø¾Ğ ÀÛµ¿Çü	; PN3
+055 Válvula de 5/2 vias, acionamento pneumático	; PN3
+
+049 5/2-Wege-Pneumatik-Impulsventil	
+001 5/2-way impulse valve	
+034 Válvula de impulsos neumático	
+039 valvola a 5/2 vie a impulsi	
+033 Distributeur 5/2	
+007 5/2-ğàñïğåäåëèòåëü (èìïóëüñíûé)	
+090 5/2-Yönlü-Impuls valfi	
+090 İmpuls valfi	
+082 5/2-way ¸Ş¸ğ¸® ¹ëºê, °ø¾Ğ ÀÛµ¿Çü	
+055 Válvula de impulso de 5/2 vias	
+
+049 5/2-Wege-Pneumatik-Impulsventil	; PN4
+001 5/2-way impulse valve, pneumatically operated	; PN4
+034 Válvula de impulsos neumático-direccional quíntuple de 2 vías	; PN4
+039 Valvole a 5/2 vie a impulsi a comando pneumatico	; PN4
+033 Distributeur 5/2 pneumatique à impulsions	; PN4
+007 5/2-ğàñïğåäåëèòåëü ñ äâóñòîğîííèì ïíåâìàòè÷åñêèì óïğàâëåíèåì (èìïóëüñíûé)	; PN4
+090 5/2-Yönlü-Pnömatik-Impuls valfi	; PN4
+090 5/2 Çift pnömatik kumandalı yön kontrol valfi (İmpuls valfi)	; PN4
+886 ¶şÎ»ÎåÍ¨Âö³å·§£¬Æø¿Ø	; PN4
+886 Ë«Æø¿Ø¶şÎ»ÎåÍ¨·§	; PN4
+082 5/2-way ¸Ş¸ğ¸® ¹ëºê, °ø¾Ğ ÀÛµ¿Çü	; PN4
+055 Válvula de impulso de 5/2 vias, acionamento pneumático	; PN4
+
+049 5/3-Wege-Magnetventil	; EL5
+001 5/3-way solenoid valve	; EL5
+034 Válvula de solenoide direccional quíntuple de 3 vías	; EL5
+039 elettrovalvola a 5/3 vie	; EL5
+033 Distributeur 5/3 magnétique	; EL5
+007 5/3-ğàñïğåäåëèòåëü ñ ıëåêòğîìàãíèòíûì óïğàâëåíèåì	; EL5
+090 5/3-Yönlü-Selenoid valf	; EL5
+090 5/3-Yön kontrol valfi	; EL5
+886 ÈıÎ»ÎåÍ¨µç´Å·§	; EL5
+886 Ë«µç¿ØÈıÎ»ÎåÍ¨·§	; EL5
+082 5/3-way ¼Ö·¹³ëÀÌµå ¹ëºê	; EL5
+055 Válvula duplo solenóide de 5/3 vias	; EL5
+
+049 5/3-Wege-Magnetventil, in Mittelstellung gesperrt	
+001 5/3-way solenoid valve, mid-position closed	
+034 Válvula de solenoide direccional quíntuple de 3 vías	
+039 Elettrovalvola a 5/3 vie chiusa in posizione centrale	
+033 Distributeur 5/3 magnétique, obturé en position médiane	
+007 5/3-ğàñïğåäåëèòåëü ñ äâóñòîğîííèì ıëåêòğîìàãíèòíûì ïèëîòíûì óïğàâëåíèåì, ğó÷íûì äóáëèğîâàíèåì è çàêğûòîé ñğåäíåé ïîçèöèåé	
+090 5/3-Yönlü-Selenoid valf, orta konumu kapali	
+090 5/3-Selenoid kumandalı yön kontrol valfi, yay merkezlemeli kapalı orta konumlu	
+886 ÈıÎ»ÎåÍ¨µç´Å·§£¬ÖĞ·â	
+886 Ë«µç¿ØÈıÎ»ÎåÍ¨·§£¬ÖĞ·âÊ½	
+082 5/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, Áß¸³À§Ä¡ ´İÈû	
+055 Válvula duplo solenóide de 5/3 vias, posição intermediária fechada	
+
+049 5/3-Wege-Pneumatikventil	; PN5
+001 5/3-way pneumatic valve	; PN5
+034 Válvula neumática direccional quíntuple de 3 vías	; PN5
+039 valvola pneumatica a 5/3 vie	; PN5
+033 Distributeur 5/3 pneumatique	; PN5
+007 5/3-ğàñïğåäåëèòåëü ñ ïíåâìàòè÷åñêèì óïğàâëåíèåì	; PN5
+090 5/3-Yönlü-Pnömatik valf	; PN5
+090 5/3-Pnömatik kumandalı yön kontrol valfi	; PN5
+886 ÈıÎ»ÎåÍ¨Æø¿Ø·§	; PN5
+886 Ë«Æø¿ØÈıÎ»ÎåÍ¨·§	; PN5
+082 5/3-way °ø¾Ğ ÀÛµ¿ ¹ëºê	; PN5
+055 Válvula pneumática de 5/3 vias	; PN5
+
+049 5/3-Wege-Pneumatikventil, in Mittelstellung gesperrt	
+001 5/3-way pneumatic valve, mid-position closed	
+034 Válvula neumática direccional quíntuple de 3 vías, cerrada en la posición media	
+039 Valvola pneumatica a 5/3 vie, chiusa in posizione centrale	
+033 Distributeur 5/3 pneumatique, obturé en position médiane	
+007 5/3-ğàñïğåäåëèòåëü ñ äâóñòîğîííèì ïíåâìàòè÷åñêèì óïğàâëåíèåì è çàêğûòîé ñğåäíåé ïîçèöèåé	
+090 5/3-Yönlü-Pnömatik valf, orta konumu kapali	
+090 5/3-Pnömatik kumandalı yön kontrol valfi, yay merkezlemeli kapalı orta konumlu	
+886 ÈıÎ»ÎåÍ¨Æø¿Ø·§£¬ÖĞ·â	
+886 Ë«Æø¿ØÈıÎ»ÎåÍ¨·§£¬ÖĞ·âÊ½	
+082 5/3-way °ø¾Ğ ÀÛµ¿ ¹ëºê, Áß¸³À§Ä¡ ´İÈû	
+055 Válvula pneumática de 5/3 vias, posição intermediária fechada	
+
+007 Áëîê ïîäãîòîâêè âîçäóõà	
+
+049 Wartungseinheit	; S2.CT S3
+001 Air service unit	; S2.CT S3
+034 Unidad de mantenimiento	; S2.CT S3
+039 Unità aria di servizio	; S2.CT S3
+033 Conditionneur	; S2.CT S3
+007 Áëîê ïîäãîòîâêè âîçäóõà áåç ìàñëîğàñïûëèòåëÿ	; S2.CT S3
+090 Bakim birimi	; S2.CT S3
+886 ¿ÕÆø´¦Àíµ¥Ôª	; S2.CT S3
+886 ¶şÁª¼ş	; S2.CT S3
+082 ¼­ºñ½º À¯´ÏÆ®	; S2.CT S3
+055 Unidade de conservação de ar	; S2.CT S3
+
+049 Wartungseinheit	; S2.CT S3
+001 Air service unit	; S2.CT S3
+034 Unidad de mantenimiento	; S2.CT S3
+039 unità aria di servizio	; S2.CT S3
+033 Conditionneur	; S2.CT S3
+007 Áëîê ïîäãîòîâêè âîçäóõà	; S2.CT S3
+090 Bakim birimi	; S2.CT S3
+090 Şartlandırıcı	; S2.CT S3
+082 ¼­ºñ½º À¯´ÏÆ®	; S2.CT S3
+055 Unidade de conservação de ar	; S2.CT S3
+
+049 Wartungseinheit, vereinfachte Darstellung	; S2
+001 Air service unit, simplified representation	; S2
+034 Unidad de mantenimiento, representación simplificada	; S2
+039 Unità aria di servizio, rappresentazione semplificata	; S2
+033 Conditionneur, représentation simplifiée	; S2
+007 Áëîê ïîäãîòîâêè âîçäóõà, óïğîùåííîå îáîçíà÷åíèå	; S2
+090 Bakim birimi, basit gösterim	; S2
+090 Şartlandırıcı, basitleştirilmiş gösterim	; S2
+886 ¿ÕÆø´¦Àíµ¥Ôª£¬¼òµ¥·ûºÅ	; S2
+886 ¶şÁª¼ş£¬¼òÂÔ·ûºÅ	; S2
+082 ¼­ºñ½º À¯´ÏÆ® (´Ü¼øÇ¥Çö)	; S2
+055 Unidade de conservação de ar, representação simplificada	; S2
+
+049 Wechselventil	; SF1
+001 Shuttle valve	; SF1
+034 Válvula de conmutación	; SF1
+034 Válvula selectora	; SF1
+039 Valvola pilota	; SF1
+033 Soupape à alternance	; SF1
+007 İëåìåíò ÈËÈ (ïåğåêèäíîé êëàïàí)	; SF1
+090 Degistirici kontrol valf	; SF1
+090 "VEYA" valfi	; SF1
+886 Ëó·§	; SF1
+082 ¼ÅÆ² ¹ëºê	; SF1
+055 Válvula alternadora	; SF1
+
+049 Wegmaßstab	; MI2
+001 Distance rule	; MI2
+034 Regla de distancia	; MI2
+039 Righello distanziatore	; MI2
+033 Echelle	; MI2
+007 Äèñòàíöèîííàÿ ëèíåéêà	; MI2
+090 Uzunluk ölçüsü	; MI2
+090 Mesafe cetveli	; MI2
+886 ±ê³ß	; MI2
+082 À§Ä¡È®ÀÎ ¼¾¼­ºÎÂø	; MI2
+055 Régua de posicionamento	; MI2
+
+049 2/2-Wege-Stösselventil (i)	
+049 2/2-Wege-Stößelventil (i)	
+001 2/2-way stem-actuated valve (i)	
+034 Válvula direccional doble de 2 vías tope	
+039 Valvola a 2/2 vie azionata dallo stelo (i)	
+033 Distributeur 2/2 à poussoir (i)	
+090 2/2-Yönlü-Çubuk kumandali valf (i)	
+090 2/2-Pim kumandalı yön kontrol valfi (i)	
+886 ¶şÎ»¶şÍ¨¸ËÊ½·§(i)	
+886 ¶şÎ»¶şÍ¨»»Ïò·§£¬ÍÆ¸ËÇı¶¯(i)	
+082 2/2-way ½ºÅÛ ÀÛµ¿ ¹ëºê (i)	
+055 Válvula de 2/2 vias acionada por came (i)	
+
+049 2/2-Wege-Stösselventil (ii)	
+049 2/2-Wege-Stößelventil (ii)	
+001 2/2-way stem-actuated valve (ii)	
+034 Válvula direccional doble de 2 vías tope	
+039 Valvola a 2/2 vie azionata dallo stelo (ii)	
+033 Distributeur 2/2 à poussoir (ii)	
+090 2/2-Yönlü-Çubuk kumandali valf (ii)	
+090 2/2-Pim kumandalı yön kontrol valfi (ii)	
+886 ¶şÎ»¶şÍ¨¸ËÊ½·§(ii)	
+886 ¶şÎ»¶şÍ¨»»Ïò·§£¬ÍÆ¸ËÇı¶¯(ii)	
+082 2/2-way ½ºÅÛ ÀÛµ¿ ¹ëºê (ii)	
+055 Válvula de 2/2 vias acionada por came (ii)	
+
+049 3/2-Wege-Handhebelventil	
+001 3/2-way hand-lever valve	
+034 Válvula direccional triple de 2 vías de palanca manual	
+039 Valvola a leva manuale a 3/2 vie	
+033 Distributeur 3/2 à levier	
+090 3/2-Yönlü-Kol kumandali kontrol valfi	
+090 3/2-Kol kumandalı yön kontrol valfi	
+886 ¶şÎ»ÈıÍ¨ÊÖ±ú·§	
+886 ¶şÎ»ÈıÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷	
+082 3/2-way ÇÚµå-·¹¹ö ¹ëºê	
+055 Válvula manual por alavanca de 3/2 vias	
+
+049 4/2-Wege-Handhebelventil (i)	
+001 4/2-way hand-lever valve (i)	
+034 Válvula direccional cuádruple de 2 vías de palanca manual	
+039 Valvola a leva manuale a 4/2 vie (i)	
+033 Distributeur 4/2 à levier (i)	
+090 4/2-Yönlü-Kol kumandali kontrol valfi (i)	
+090 4/2-Kol kumandalı yön kontrol valfi (i)	
+886 ¶şÎ»ËÄÍ¨ÊÖ±ú·§(i)	
+886 ¶şÎ»ÈıÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷(i)	
+082 4/2-way ÇÚµå-·¹¹ö ¹ëºê (i)	
+055 Válvula manual por alavanca de 4/2 vias (i)	
+
+049 4/2-Wege-Handhebelventil (ii)	
+001 4/2-way hand-lever valve (ii)	
+034 Válvula direccional cuádruple de 2 vías de palanca manual	
+039 Valvola a leva manuale a 4/2 vie (ii)	
+033 Distributeur 4/2 à levier (ii)	
+090 4/2-Yönlü-Kol kumandali kontrol valfi (ii)	
+090 4/2-Kol kumandalı yön kontrol valfi (ii)	
+886 ¶şÎ»ËÄÍ¨ÊÖ±ú·§(ii)	
+886 ¶şÎ»ÈıÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷(ii)	
+082 4/2-way ÇÚµå-·¹¹ö ¹ëºê (ii)	
+055 Válvula manual por alavanca de 4/2 vias (ii)	
+
+049 4/2-Wege-Magnetventil (i)	
+001 4/2-way solenoid valve (i)	
+034 Válvula direccional cuádruple de 2 vías a solenoide	
+039 Valvola elettromagnetica a 4/2 vie (i)	
+033 Distributeur 4/2 magnétique (i)	
+090 4/2-Yönlü-Selenoid kumandali kontrol valfi (i)	
+090 4/2-Selenoid kumandalı yön kontrol valfi (i)	
+886 ¶şÎ»ËÄÍ¨µç´Å·§(i)	
+886 ¶şÎ»ËÄÍ¨µç´Å»»Ïò·§(i)	
+082 4/2-way ¼Ö·¹³ëÀÌµå ¹ëºê (i)	
+055 Válvula solenóide de 4/2 vias (i)	
+
+049 4/2-Wege-Magnetventil (ii)	
+001 4/2-way solenoid valve (ii)	
+034 Válvula direccional cuádruple de 2 vías a solenoide	
+039 Valvola elettromagnetica a 4/2 vie (ii)	
+033 Distributeur 4/2 magnétique (ii)	
+090 4/2-Yönlü-Selenoid kumandali kontrol valfi (ii)	
+090 4/2-Selenoid kumandalı yön kontrol valfi (ii)	
+886 ¶şÎ»ËÄÍ¨µç´Å·§(ii)	
+886 ¶şÎ»ËÄÍ¨µç´Å»»Ïò·§(ii)	
+082 4/2-way ¼Ö·¹³ëÀÌµå ¹ëºê (ii)	
+055 Válvula solenóide de 4/2 vias (ii)	
+
+049 4/3-Wege-Handhebelventil mit Sperrstellung (i)	
+001 4/3-way hand-lever valve with shutoff position (i)	
+034 Válvula direccional cuádruple de 3 vías de palanca manual con posición de bloqueo	
+039 Valvola a leva manuale a 4/3 vie con posizione di chiusura (i)	
+033 Distributeur 4/3 à levier avec position d'obturation (i)	
+090 4/3-Yönlü-Kapali konumlu kol kumandali kontrol valfi (i)	
+090 4/3-Kapalı orta konumlu kol kumandalı yön kontrol valfi (i)	
+886 ÈıÎ»ËÄÍ¨ÊÖ±ú·§£¬ÖĞ·â(i)	
+886 ÈıÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷£¬ÖĞÎ»»úÄÜOĞÍ(i)	
+082 4/3-way ÇÚµå·¹¹ö ¹ëºê, Áß¸³À§Ä¡ ´İÈû (i)	
+055 Válvula manual por alavanca de 4/3 vias com centro fechado (i)	
+
+049 4/3-Wege-Handhebelventil mit Sperrstellung (ii)	
+001 4/3-way hand-lever valve with shutoff position (ii)	
+034 Válvula direccional cuádruple de 3 vías de palanca manual con posición de bloqueo	
+039 Valvola a leva manuale a 4/3 vie con posizione di chiusura (ii)	
+033 Distributeur 4/3 à levier avec position d'obturation (ii)	
+090 4/3-Yönlü-Kapali konumlu kol kumandali kontrol valfi (ii)	
+090 4/3-Kapalı orta konumlu kol kumandalı yön kontrol valfi (ii)	
+886 ÈıÎ»ËÄÍ¨ÊÖ±ú·§ÖĞ·â£¨ii£©	
+886 ÈıÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷£¬ÖĞÎ»»úÄÜOĞÍ£¨ii£©	
+082 4/3-way ÇÚµå·¹¹ö ¹ëºê, Áß¸³À§Ä¡ ´İÈû (ii)	
+055 Válvula manual por alavanca de 4/3 vias com centro fechado (ii)	
+
+049 4/3-Wege-Magnetventil mit Sperrstellung (i)	
+001 4/3-way solenoid valve with shutoff position (i)	
+034 Válvula direccional cuádruple de 3 vías a solenoide con posición de bloqueo	
+039 Valvola elettromagnetica a 4/3 vie con posizione di chiusura (i)	
+033 Distributeur 4/3 magnétique avec position d'obturation (i)	
+090 4/3-Yönlü-Kapali konumlu selenoid kumandali kontrol valfi (i)	
+090 4/3-Kapalı orta konumlu selenoid kumandalı yön kontrol valfi (i)	
+886 ÈıÎ»ËÄÍ¨µç´Å·§ÖĞ·â£¨i£©	
+886 ÈıÎ»ËÄÍ¨µç´Å»»Ïò·§£¬ÖĞÎ»»úÄÜOĞÍ£¨i£©	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, Áß¸³À§Ä¡ ´İÈû (i)	
+055 Válvula solenóide de 4/3 vias com centro fechado (i)	
+
+049 4/3-Wege-Magnetventil mit Sperrstellung (ii)	
+001 4/3-way solenoid valve with shutoff position (ii)	
+034 Válvula direccional cuádruple de 3 vías a solenoide con posición de bloqueo	
+039 Valvola elettromagnetica a 4/3 vie con posizione di chiusura (ii)	
+033 Distributeur 4/3 magnétique avec position d'obturation (ii)	
+090 4/3-Yönlü-Kapali konumlu selenoid kumandali kontrol valfi (ii)	
+090 4/3-Kapalı orta konumlu selenoid kumandalı yön kontrol valfi (ii)	
+886 ÈıÎ»ËÄÍ¨µç´Å·§ÖĞ·â	
+886 ÈıÎ»ËÄÍ¨µç´Å»»Ïò·§£¬ÖĞÎ»»úÄÜOĞÍ(ii)	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, Áß¸³À§Ä¡ ´İÈû (ii)	
+055 Válvula solenóide de 4/3 vias com centro fechado (ii)	
+
+049 4/3-Wege-Magnetventil mit Stuhlstellung (i)	
+001 4/3-way solenoid valve with floating position (i)	
+034 Válvula direccional cuádruple de 3 vías a solenoide con posición de silla	
+039 Valvola elettromagnetica a 4/3 vie con posizione flottante (i)	
+033 Distributeur 4/3 magnétique avec position neutre (i)	
+090 4/3-Yönlü-Sandalye konumlu selenoid kumandali kontrol valfi (i)	
+090 4/3-İş hatları basınçsız orta konumlu selenoid kumandalı yön kontrol valfi (i)	
+886 ÈıÎ»ËÄÍ¨µç´Å·§£¬ÖĞĞ¹(i)	
+886 ÈıÎ»ËÄÍ¨µç´Å»»Ïò·§£¬ÖĞÎ»»úÄÜYĞÍ(i)	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, ABTÁ¢¼ÓÇü (i)	
+055 Válvula solenóide de 4/3 com A e B abertas para T (i)	
+
+049 4/3-Wege-Magnetventil mit Stuhlstellung (ii)	
+001 4/3-way solenoid valve with floating position (ii)	
+034 Válvula direccional cuádruple de 3 vías a solenoide con posición de silla	
+039 Valvola elettromagnetica a 4/3 vie con posizione flottante (ii)	
+033 Distributeur 4/3 magnétique avec position neutre (ii)	
+090 4/3-Yönlü-Sandalye konumlu selenoid kumandali kontrol valfi (iI)	
+090 4/3-İş hatları basınçsız orta konumlu selenoid kumandalı yön kontrol valfi (ii)	
+886 ÈıÎ»ËÄÍ¨µç´Å·§£¬ÖĞĞ¹(ii)	
+886 ÈıÎ»ËÄÍ¨µç´Å»»Ïò·§£¬ÖĞÎ»»úÄÜYĞÍ(ii)	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, ABTÁ¢¼ÓÇü (ii)	
+055 Válvula solenóide de 4/3 com A e B abertas para T (ii)	
+
+049 4/3-Wege-Magnetventil mit Umlaufstellung (i)	
+001 4/3-way solenoid valve with bypass position (i)	
+034 Válvula direccional de 3 vías a solenoide con posición de corriente	
+039 Valvola elettromagnetica a 4/3 vie con posizione di by-pass (i)	
+033 Distributeur 4/3 magnétique avec position de circulation (i)	
+090 4/3-Yönlü-Döngü konumlu selenoid kumandali kontrol valfi (i)	
+090 4/3-Pompa dönüşlü orta konumlu selenoid kumandalı yön kontrol valfi (i)	
+886 ÈıÎ»ËÄÍ¨µç´Å·§£¬ÖĞÑ¹(i)	
+886 ÈıÎ»ËÄÍ¨µç´Å»»Ïò·§£¬ÖĞÎ»»úÄÜMĞÍ(i)	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, Áß¸³À§Ä¡ ¹ÙÀÌÆĞ½ºÇü (i)	
+055 Válvula solenóide de 4/3 vias com centro tandem (i)	
+
+049 4/3-Wege-Magnetventil mit Umlaufstellung (ii)	
+001 4/3-way solenoid valve with bypass position (ii)	
+034 Válvula direccional de 3 vías a solenoide con posición de corriente	
+039 Valvola elettromagnetica a 4/3 vie con posizione di by-pass (ii)	
+033 Distributeur 4/3 magnétique avec position de circulation (ii)	
+090 4/3-Yönlü-Döngü konumlu selenoid kumandali kontrol valfi (ii)	
+090 4/3-Pompa dönüşlü orta konumlu selenoid kumandalı yön kontrol valfi (ii)	
+886 ÈıÎ»ËÄÍ¨µç´Å·§£¬ÖĞÑ¹(ii)	
+886 ÈıÎ»ËÄÍ¨µç´Å»»Ïò·§£¬ÖĞÎ»»úÄÜMĞÍ(ii)	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, Áß¸³À§Ä¡ ¹ÙÀÌÆĞ½ºÇü (ii)	
+055 Válvula solenóide de 4/3 vias com centro tandem (ii)	
+
+049 4/3-Wege-Handhebelventil mit Stuhlstellung (i)	
+001 4/3-way hand-lever valve with floating position (i)	
+034 Válvula direccional cuádruple de 3 vías de palanca manual con posición de silla	
+039 Valvola a leva manuale a 4/3 vie con posizione flottante (i)	
+033 Distributeur 4/3 à levier avec position neutre (i)	
+090 4/3-Yönlü-Sandalye konumlu kol kumandali kontrol valfi (i)	
+090 4/3-iş hatları basınçsız orta konumlu kol kumandalı yön kontrol valfi (i)	
+886 ÈıÎ»ËÄÍ¨ÊÖ±ú·§£¬ÖĞĞ¹ (i)	
+886 ÈıÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷£¬ÖĞÎ»»úÄÜYĞÍ (i)	
+082 4/3-way ÇÚµå-·¹¹ö ¹ëºê, ABTÁ¢¼ÓÇü (i)	
+055 Válvula manual por alavanca de 4/3 vias com A e B abertas para T (i)	
+
+049 4/3-Wege-Handhebelventil mit Stuhlstellung (ii)	
+001 4/3-way hand-lever valve with floating position (ii)	
+034 Válvula direccional cuádruple de 3 vías de palanca manual con posición de silla	
+039 Valvola a leva manuale a 4/3 vie con posizione flottante (ii)	
+033 Distributeur 4/3 à levier avec position neutre (ii)	
+090 4/3-Yönlü-Sandalye konumlu kol kumandali kontrol valfi (ii)	
+090 4/3-iş hatları basınçsız orta konumlu kol kumandalı yön kontrol valfi (ii)	
+886 ÈıÎ»ËÄÍ¨ÊÖ±ú·§£¬ÖĞĞ¹(ii)	
+886 ÈıÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷£¬ÖĞÎ»»úÄÜYĞÍ(ii)	
+082 4/3-way ÇÚµå-·¹¹ö ¹ëºê, ABTÁ¢¼ÓÇü (ii)	
+055 Válvula manual por alavanca de 4/3 vias com A e B abertas para T (ii)	
+
+049 4/3-Wege-Handhebelventil mit Umlaufstellung (i)	
+001 4/3-way hand-lever valve with bypass position (i)	
+034 Válvula direccional cuádruple de 3 vías de palanca manual con posición de circulación	
+039 Valvola a leva manuale a 4/3 vie con posizione di by-pass (i)	
+033 Distributeur 4/3 à levier avec position de circulation (i)	
+090 4/3-Yönlü-Döngü konumlu kol kumandali kontrol valfi (i)	
+090 4/3-pompa dönüşlü orta konumlu kol kumandalı yön kontrol valfi (i)	
+886 ÈıÎ»ËÄÍ¨ÊÖ±ú·§£¬ÖĞÑ¹ (i)	
+886 ÈıÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷£¬ÖĞÎ»»úÄÜMĞÍ (i)	
+082 4/3-way ÇÚµå-·¹¹ö ¹ëºê, Áß¸³À§Ä¡ ¹ÙÀÌÆĞ½ºÇü  (i)	
+055 Válvula manual por alavanca de 4/3 vias com centro tandem (i)	
+
+049 4/3-Wege-Handhebelventil mit Umlaufstellung (ii)	
+001 4/3-way hand-lever valve with bypass position (ii)	
+034 Válvula direccional cuádruple de 3 vías de palanca manual con posición de circulación	
+039 Valvola a leva manuale a 4/3 vie con posizione di by-pass (ii)	
+033 Distributeur 4/3 à levier avec position de circulation (ii)	
+090 4/3-Yönlü-Döngü konumlu kol kumandali kontrol valfi (ii)	
+090 4/3-pompa dönüşlü orta konumlu kol kumandalı yön kontrol valfi (ii)	
+886 ÈıÎ»ËÄÍ¨ÊÖ±ú·§£¬ÖĞÑ¹(ii)	
+886 ÈıÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷£¬ÖĞÎ»»úÄÜMĞÍ(ii)	
+082 4/3-way ÇÚµå-·¹¹ö ¹ëºê, Áß¸³À§Ä¡ ¹ÙÀÌÆĞ½ºÇü  (ii)	
+055 Válvula manual por alavanca de 4/3 vias com centro tandem (ii)	
+
+049 Pneumatischer Vorwahlzähler	; SF7
+001 Pneumatic counter	; SF7
+034 Contador neumático	; SF7
+039 Contatore pneumatico	; SF7
+033 Compteur pneumatique	; SF7
+007 Ïíåâìàòè÷åñêèé ñ÷åò÷èê ñ ïğåäâàğèòåëüíîé óñòàíîâêîé ÷èñëà	; SF7
+090 Pnömatik sayici	; SF7
+090 Pnömatik sayıcı	; SF7
+886 Æø¶¯¼ÆÊıÆ÷	; SF7
+082 °ø¾Ğ °è¼ö±â	; SF7
+055 Contador pneumático	; SF7
+
+049 Verzögerungsventil	; PG3.CT PG4
+001 Time delay valve	; PG3.CT PG4
+034 Válvula de deceleración	; PG3.CT PG4
+039 Valvola a ritardo di tempo	; PG3.CT PG4
+033 Soupape de temporisation	; PG3.CT PG4
+007 Êëàïàí âûäåğæêè âğåìåíè	; PG3.CT PG4
+090 Zaman gecikmeli valf	; PG3.CT PG4
+090 Zaman geciktirme valfi	; PG3.CT PG4
+886 ÑÓÊ±·§	; PG3.CT PG4
+082 ½Ã°£Áö¿¬ ¹ëºê	; PG3.CT PG4
+055 Válvula temporizadora	; PG3.CT PG4
+
+049 Verzögerungsventil, in Ruhestellung gesperrt	; PG3
+001 Time delay valve, normally closed	; PG3
+034 Válvula de deceleración, normalmente cerrada	; PG3
+039 Valvola a ritardo di tempo, normalmente chiusa	; PG3
+033 Soupape de temporisation, obturée en position de repos	; PG3
+007 Êëàïàí âûäåğæêè âğåìåíè, íîğìàëüíî çàêğûòûé	; PG3
+090 Zaman geçikmeli valf, normal konumda kapali	; PG3
+090 Zaman geçiktirme valfi, normalde kapalı	; PG3
+886 ÑÓÊ±·§£¬³£¶Ï	; PG3
+886 ÑÓÊ±·§£¬³£¿ªÊ½	; PG3
+082 ½Ã°£Áö¿¬ ¹ëºê, Á¤»ó»óÅÂ ´İÈû	; PG3
+055 Válvula temporizadora, normalmente fechada	; PG3
+
+049 Verzögerungsventil	; PG3.CT PG4
+001 Time delay valve	; PG3.CT PG4
+034 Válvula de deceleración	; PG3.CT PG4
+039 Valvola a ritardo di tempo	; PG3.CT PG4
+033 Soupape de temporisation	; PG3.CT PG4
+007 Êëàïàí âûäåğæêè âğåìåíè	; PG3.CT PG4
+090 Zaman gecikmeli valf	; PG3.CT PG4
+090 Zaman geciktirme valfi	; PG3.CT PG4
+886 ÑÓÊ±·§	; PG3.CT PG4
+082 ½Ã°£Áö¿¬ ¹ëºê	; PG3.CT PG4
+055 Válvula temporizadora	; PG3.CT PG4
+
+049 Verzögerungsventil, in Ruhestellung geöffnet	; PG4
+001 Time delay valve, normally open	; PG4
+034 Válvula de deceleración, normalmente abierta	; PG4
+039 Valvola a ritardo di tempo, normalmente aperta	; PG4
+033 Soupape de temporisation, ouverte en position de repos	; PG4
+007 Êëàïàí âûäåğæêè âğåìåíè, íîğìàëüíî îòêğûòûé	; PG4
+090 Zaman gecikmeli valf, normal konumda açik	; PG4
+090 Zaman geçiktirme valfi, normalde açık	; PG4
+886 ÑÓÊ±·§£¬³£Í¨	; PG4
+886 ÑÓÊ±·§£¬³£±ÕÊ½	; PG4
+082 ½Ã°£Áö¿¬ ¹ëºê, Á¤»ó»óÅÂ ¿­¸²	; PG4
+055 Válvula temporizadora, normalmente aberta	; PG4
+
+049 Zweidruckventil	; SF2
+001 Two pressure valve	; SF2
+034 Válvula de presión doble	; SF2
+034 Válvula de simultaneidad	; SF2
+039 Valvola a due pressioni	; SF2
+033 Soupape double	; SF2
+007 İëåìåíò È (êëàïàí äâóõ äàâëåíèé)	; SF2
+090 Iki basinçli valf	; SF2
+090 "VE" valfi	; SF2
+886 Á½¼¶Ñ¹Á¦·§	; SF2
+886 Ë«Ñ¹·§	; SF2
+082 ÀÌ¾Ğ ¹ëºê	; SF2
+055 Válvula de simultaneidade	; SF2
+
+049 Zylinder	
+001 Cylinder	
+034 Cilindro	
+039 Cilindro	
+033 Vérin	
+090 Silindir	
+886 ¸×	
+082 ½Ç¸°´õ	
+055 Cilindro	
+
+049 Zylinder, doppelwirkend	; A2
+049 Zylinder, doppeltwirkend	; A2
+001 Double acting cylinder	; A2
+034 Cilindro doble efecto	; A2
+039 Cilindro a doppio effetto	; A2
+033 Vérin à double effet	; A2
+007 Öèëèíäğ äâóñòîğîííåãî äåéñòâèÿ	; A2
+090 Çift etkili silindir	; A2
+886 Ë«×÷ÓÃ¸×	; A2
+082 º¹µ¿ ½Ç¸°´õ	; A2
+055 Cilindro de dupla ação	; A2
+
+049 Zylinder, einfachwirkend	; A1.CT A14
+001 Single acting cylinder	; A1.CT A14
+034 Cilindro de simple efecto	; A1.CT A14
+039 Cilindro a semplice effetto	; A1.CT A14
+033 Vérin à simple effet	; A1.CT A14
+007 Öèëèíäğ îäíîñòîğîííåãî äåéñòâèÿ	; A1.CT A14
+090 Tek etkili silindir	; A1.CT A14
+886 µ¥×÷ÓÃ¸×	; A1.CT A14
+082 ´Üµ¿ ½Ç¸°´õ	; A1.CT A14
+055 Cilindro de simples ação	; A1.CT A14
+
+049 Zylinder, einfachwirkend	; A1.CT A14
+001 Single acting cylinder	; A1.CT A14
+034 Cilindro de simple efecto	; A1.CT A14
+039 Cilindro a semplice effetto	; A1.CT A14
+033 Vérin à simple effet	; A1.CT A14
+090 Tek etkili silindir	; A1.CT A14
+082 ´Üµ¿ ½Ç¸°´õ	; A1.CT A14
+055 Cilindro de simples ação	; A1.CT A14
+
+049 Zylinder, einfachwirk., Rückstellfeder im Kolbenraum	; A14
+049 Zylinder, einfachwirkend, Rückstellfeder im Kolbenraum	; A14
+001 Cylinder, Single-acting, Return Spring in Piston Chamber	; A14
+034 Cilindro de simple efecto con muelle de avance	; A14
+039 Cilindro a semplice effetto con ritorno a molla	; A14
+033 Vérin simple effet à rappel par ressort	; A14
+090 Piston odasinda geri getirmeli yayi olan tek etkili silindir	; A14
+090 Getirme yayı piston odasında olan tek etkili silindir	; A14
+886 µ¥×÷ÓÃÆø¸×£¬µ¯»É¸´Î»	; A14
+886 µ¥×÷ÓÃ¸×£¬µ¯»É¸´Î»	; A14
+082 ´Üµ¿ ½Ç¸°´õ, ÃÊ±â ÀüÁø ¸ğµå	; A14
+055 Cilindro de simples ação com avanço por mola	; A14
+
+049 Linearantrieb	; A10.CT A3.CT A9
+001 Linear Drive	; A10.CT A3.CT A9
+034 Actuador lineal	; A10.CT A3.CT A9
+039 Cilindro a doppia asta	; A10.CT A3.CT A9
+033 Entraînement linéaire	; A10.CT A3.CT A9
+007 Áåñøòîêîâûé öèëèíäğ	; A10.CT A3.CT A9
+090 Dogrusal tahrik	; A10.CT A3.CT A9
+090 Doğrusal iş elemanı	; A10.CT A3.CT A9
+082 ·Îµå·¹½º ½Ç¸°´õ	; A10.CT A3.CT A9
+055 Atuador linear	; A10.CT A3.CT A9
+
+049 Linearantrieb, pneumatisch, mit Magnetkupplung	; A3
+001 Linear Drive with solenoid coupling	; A3
+034 Cilindro de accionamiento	; A3
+034 Actuador lineal neumático sin vástago	; A3
+039 Cilindro a doppia asta con accoppiamento a solenoide	; A3
+033 Entraînement linéaire	; A3
+007 Áåñøòîêîâûé öèëèíäğ äâóñòîğîííåãî äåéñòâèÿ	; A3
+090 Manyetik kavramali pnömatik dogrusal tahrik	; A3
+090 Manyetik kavramalı pnömatik doğrusal iş elemanı	; A3
+886 ´ÅñîºÏÊ½ÎŞ¸ËÆø¸×	; A3
+886 ÎŞ¸Ë¸×£¬´ÅñîºÏÊ½	; A3
+082 º§Æ®Çü ·Îµå·¹½º ½Ç¸°´õ	; A3
+055 Atuador linear com acoplamento magnético	; A3
+
+049 Rechteck	; SYM002
+001 Rectangle	; SYM002
+034 Rectángulos	; SYM002
+034 Rectángulo	; SYM002
+039 Rettangolo	; SYM002
+033 Rectangle	; SYM002
+090 Dik dörtgen	; SYM002
+886 ¾ØĞÎ	; SYM002
+082 »ç°¢Çü	; SYM002
+055 Retângulo	; SYM002
+
+049 Ellipse	; SYM001
+001 Ellipse	; SYM001
+034 Elipses	; SYM001
+034 Elipse	; SYM001
+039 Rettangolo	; SYM001
+039 Ellissi	; SYM001
+033 Ellipse	; SYM001
+090 Elips	; SYM001
+886 ÍÖÔ²	; SYM001
+082 Å¸¿ø	; SYM001
+055 Elipse	; SYM001
+
+049 Quadrat	; SYM003
+001 Square	; SYM003
+034 Cuadrado	; SYM003
+039 Quadrato	; SYM003
+033 Carré	; SYM003
+090 Kare	; SYM003
+886 ·½ĞÎ	; SYM003
+082 »ç°¢Çü	; SYM003
+055 Quadrado	; SYM003
+
+049 Kreis	; SYM000
+001 Circle	; SYM000
+034 Círculo	; SYM000
+039 Cerchio	; SYM000
+033 Cercle	; SYM000
+090 Daire	; SYM000
+886 Ô²ĞÎ	; SYM000
+082 ¿ø	; SYM000
+055 Círculo	; SYM000
+
+049 Allgemeine Schalter	
+001 General Switches	
+034 Interruptores comunes	
+039 Interruttori generali	
+033 Commutateurs généraux	
+090 Genel salter	
+090 Kontaklar	
+886 Í¨ÓÃ¿ª¹Ø	
+886 ¿ª¹Ø´¥µã	
+082 ÀÏ¹İ ½ºÀ§Ä¡	
+055 Contatos de acionamento geral	
+
+049 Antriebe	
+001 Actuators	
+034 Actuadores	
+039 Attuatori	
+033 Actionneurs	
+090 Kumanda organlari	
+886 Çı¶¯Æ÷	
+886 Ö´ĞĞÔª¼ş	
+082 °ø¾Ğ ¾×Ãò¿¡ÀÌÅÍ	
+055 Atuadores	
+
+049 Asksim 2.0	
+001 Asksim 2.0	
+034 Asksim 2.0	
+039 Asksim 2.0	
+033 Asksim 2.0	
+090 Asksim 2.0	
+886 Asksim Èí¼ş °æ±¾ 2.0	
+082 Asksim 2.0	
+055 Asksim 2.0	
+
+049 DDE-Komponenten	
+049 OPC/DDE-Komponenten	
+001 DDE Components	
+001 OPC/DDE Components	
+034 Componentes DDE	
+034 Componentes OPC/DDE	
+039 Componenti OPC/DDE	
+033 Les composants DDE	
+033 Les composants OPC/DDE	
+090 DDE-Elemanlar	
+090 OPC/DDE-Elemanlar	
+886 DDE Ôª¼ş	
+886 OPC/DDE Ôª¼ş	
+082 DDE ¿ä¼Ò	
+082 OPC/DDE ¿ä¼Ò	
+055 Componentes OPC/DDE	
+
+049 Didaktikunterlagen	
+001 Didactics Material	
+034 Documentación sobre didáctica	
+039 Materiale didattico	
+033 Les supports didactiques	
+090 Didactic belgeleri	
+886 ½ÌÑ§Ã½Ìå	
+886 ½ÌÑ§×ÊÁÏ	
+082 ±³À° ±âÀÚÀç	
+055 Material Didático	
+
+049 Druckbetätigte Schalter	
+001 Pressure Operated Switches	
+034 Interruptores accionados por presión	
+039 Pressostati	
+033 Commutateurs commandés par la pression	
+090 Basinç kumandali salter	
+090 Basınç kumandalı şalter	
+886 Ñ¹Á¦¿ØÖÆ¿ª¹Ø	
+886 Ñ¹Á¦¿ª¹Ø	
+082 ¾Ğ·Â ½ºÀ§Ä¡	
+055 Pressostatos	
+
+049 Elektrische Komponenten	
+001 Electrical Components	
+034 Componentes eléctricos	
+039 Componenti elettrici	
+033 Composants électriques	
+090 Elektrik devre elemanlari	
+886 µçÆ÷Ôª¼ş	
+886 µçÆøÔª¼ş	
+082 Àü±âÀûÀÎ ¿ä¼Ò	
+055 Componentes Elétricos	
+
+049 Elektromagnetisch betätigt	
+001 Solenoid Operated	
+034 Accionado electromagnéticamente	
+039 Azionato elettromagneticamente	
+033 Actionné de manière electro-magnétique	
+090 Bobin kumandalı	
+886 µç´Å»»Ïò·§	
+886 µç¿Ø»»Ïò·§	
+082 ¼Ö·¹³ëÀÌµå ÀÛµ¿Áß	
+055 Acionamento por solenóide	
+
+049 FluidSIM Schaltkreise	
+001 FluidSIM Circuits	
+034 Circuitos de FluidSIM	
+039 Circuiti di FluidSIM 	
+033 Les schémas de circuit FluidSIM	
+090 FluidSIM devre planları	
+886 FluidSIM »ØÂ·Í¼	
+886 FluidSIMÈí¼ş »ØÂ·Í¼	
+082 FluidSIM È¸·Îµé	
+055 Circuitos FluidSIM	
+
+049 FluidSIM Version 2 - Komponentenbibliothek	
+001 FluidSIM Version 2 - Component Library	
+034 FluidSIM Versión 2 - Biblioteca de componentes	
+039 FluidSIM Versione 2 - Legenda dei componenti 	
+039 FluidSIM Versione 2 - Libreria Componenti 	
+033 FluidSIM Version 2 - Bibliothèque des composants	
+090 FluidSIM Verzion 2 - Kütüphane	
+886 FluidSIM °æ±¾ 2 £­Í¼ĞÎ¿â	
+886 FluidSIMÈí¼ş °æ±¾ 2 £­Ôª¼ş¿â	
+082 FluidSIM ¹öÀü2 - ¿ä¼Ò ¶óÀÌºê·¯¸®	
+055 FluidSIM Versão 2 - Biblioteca de componentes	
+
+049 Gesamtübersicht - Komponentenbibliothek	
+001 Total View - Component Library	
+034 Cuadro sinóptico global - Biblioteca de componentes	
+039 Quadro sinottico - Legenda dei componenti	
+039 Quadro sinottico - Libreria Componenti	
+033 Aperçu général - Bibliothèque des composants	
+090 Tüm özetler - Kütüphane	
+886 ÕûÌåÏÔÊ¾£­Í¼ĞÎ¿â	
+886 Õû¸öÊÓÍ¼£­Ôª¼ş¿â	
+082 ÀüÃ¼ º¸±â - ¿ä¼Ò ¶óÀÌºê·¯¸®	
+055 Visão Geral – Biblioteca de Componentes	
+
+049 Hierarchische Darstellung - Komponentenbibliothek	
+001 Hierarchical View - Component Library	
+034 Presentación jerarquizada - Biblioteca de componentes	
+039 Presentazione gerarchica - Legenda dei componenti	
+039 Presentazione gerarchica - Libreria Componenti	
+033 Représentation hiérarchique - Bibliothèque des composants	
+090 Öncelikli (hiyerarsik) Gösterim - Kütüphane	
+886 ¶à²ãÏÔÊ¾£­Í¼ĞÎ¿â	
+886 ²ãµşÊÓÍ¼£­Ôª¼ş¿â	
+082 °èÃşÀûÀ¸·Î º¸±â - ¿ä¼Ò ¶óÀÌºê·¯¸®	
+055 Visão Hierárquica – Biblioteca de Componentes	
+
+049 Häufig verwendete Wegeventile	
+001 Frequently Used Way Valves	
+034 Válvulas de vías de uso frecuente	
+039 Valvole di via di uso frequente	
+033 Distributeurs les plus souvent utilisés	
+090 Sik kullanilan yön kontrol valfleri	
+090 Sık kullanilan yön kontrol valfleri	
+886 ³£ÓÃ·½Ïò·§	
+886 ³£ÓÃ»»Ïò·§	
+082 ±âº»Çü ¹æÇâÁ¦¾î¹ëºê	
+055 Válvulas Direcionais Mais Usadas	
+
+049 Konfigurierbare Ventile	
+001 Configurable Valves	
+034 Válvulas de vías configurables	
+039 Configurazione delle valvole a vie	
+033 Distributeurs m/n	
+090 Özel sekillendirilebilir Yön kontrol valfleri	
+090 Özel şekillendirilebilir Yön kontrol valfleri	
+886 ¿ÉÅäÖÃµÄ·§	
+886 ÅäÖÃ»»Ïò·§½á¹¹	
+082 »ç¿ëÀÚ Á¤ÀÇ ¹æÇâÁ¦¾î ¹ëºê	
+055 Válvulas direcionais configuráveis	
+
+049 Ladderdiagramm-Symbole	
+001 Ladder Symbols	
+034 Símbolos de diagrama de Ladder	
+039 Simboli del diagramma di Ladder	
+033 Ladder Symbole	
+090 Merediven diyagrami sembolleri	
+886 ÌİĞÎÍ¼·ûºÅ	
+082 Àü±â ¿ä¼Ò (¹Ì±¹ Ç¥ÁØ)	
+055 Símbolos Ladder	
+
+049 Manuell betätigt	
+001 Manually Operated	
+034 Accionado manualmente	
+039 Azionato manualmente	
+033 Actionné manuellement	
+090 Manuel (elle) kumandalı	
+886 ÊÖ¶¯²Ù×÷	
+886 ÊÖ¿Ø¿ª¹Ø	
+082 ¼öµ¿ ÀÛµ¿	
+055 Acionamento Manual	
+
+049 Mechanisch betätigt	
+001 Mechanically Operated	
+034 Accionado mecánicamente	
+039 Azionato meccanicamente	
+033 Actionné mécaniquement	
+090 Mekanik kumandalı	
+886 »ú¿Ø»»Ïò·§	
+082 ±â°èÀû ÀÛµ¿	
+055 Acionamento Mecânico	
+
+049 Meldeeinrichtungen	
+001 Signaling Devices	
+034 Dispositivos de indicación	
+039 Dispositivi di segnalazione	
+033 Equipements indicateurs	
+090 Ikaz organlari	
+090 İkaz Elemanları	
+886 ĞÅºÅÔª¼ş	
+082 ½ÅÈ£±â	
+055 Dispositivos de sinais	
+
+049 Näherungsschalter	
+001 Proximity Switches	
+034 Interruptor de alimentación	
+039 Interruttori di prossimità	
+033 Détecteurs de proximité	
+090 Yakinlik salteri	
+090 Temassız algılayıcı	
+886 ½Ó½ü¿ª¹Ø	
+082 ±ÙÁ¢ ½ºÀ§Ä¡	
+055 Sensores de proximidade	
+
+049 Pneumatisch betätigt	
+001 Pneumatically Operated	
+034 Accionado neumáticamente	
+039 Azionato pneumaticamente	
+033 Actionné pneumatiquement	
+090 Pnömatik kumandalı	
+886 Æø¿Ø²Ù×÷	
+886 Æø¿Ø·§	
+082 °ø¾Ğ ÀÛµ¿	
+055 Acionamento Pneumático	
+
+049 Pneumatische Komponenten	
+001 Pneumatic Components	
+034 Componentes neumáticos	
+039 Componenti Pneumatici	
+033 Composants pneumatiques	
+090 Pnömatik elemanlar	
+886 Æø¶¯Ôª¼ş	
+082 °ø¾Ğ ¿ä¼Ò	
+055 Componentes Pneumáticos	
+
+049 Rechtecke, Kreise, Ellipsen	
+001 Rectangle, Circle, Ellipse	
+034 Cuadrados, círculos, elipsis	
+034 Rectángulos, círculos, elipses	
+039 Rettangoli, Cerchio, Elisse	
+033 Rectangles, Carrés, Ellipses	
+090 Dikdörtgen, Daire, Elips	
+886 ·½ĞÍ£¬Ô²ĞÎ£¬ÍÖÔ²ĞÍ	
+886 »ù±¾Í¼ĞÎ	
+082 »ç°¢, ¿ø, Å¸¿ø	
+055 Retângulo, Círculo, Elipse	
+
+049 Relais	
+001 Relays	
+034 Relés	
+039 Relès	
+033 Relais	
+090 Röle	
+886 ¼ÌµçÆ÷	
+082 ¸±·¹ÀÌ	
+055 Relés	
+
+049 Schalter	
+001 Switches	
+034 Interruptores	
+039 Interruttori	
+033 Commutateurs	
+090 Kontak (Anahtar)	
+886 ¿ª¹Ø	
+886 µçÆø¿ª¹Ø	
+082 ½ºÀ§Ä¡	
+055 Contatos	
+
+049 Spannungsversorgung	
+001 Power Supply	
+034 Alimentación de tensión	
+039 Alimentazione elettrica	
+033 Alimentation en tension	
+090 Gerilim beslemesi	
+886 µçÔ´	
+082 Àü±âÀûÀÎ ¿ä¼Ò	
+055 Fonte de alimentação	
+
+049 Sperr-/Stromventile	
+001 Shutoff Valves and Flow Control Valves	
+034 Válvulas de cierre y control de caudal	
+039 Valvole di intercettazione e valvole regolatrici di portata	
+033 Valves d'arrêt / Soupapes de régulation	
+090 Çek- ve Akim valfleri	
+090 Geri dönüşümsüz ve akış kontrol valfleri	
+886 µ¥Ïò½ÚÁ÷·§	
+886 ¿ª¹ØÔª¼ş	
+082 ¼Ë-¿ÀÇÁ ¹ëºê, À¯·® Á¦¾î ¹ëºê	
+055 Válvulas de fechamento e válvulas reguladoras de fluxo	
+
+049 TP 101 (Lehrbuch Pneumatik Grundstufe)	
+001 TP 101 (Pneumatics Basic Level)	
+001 TP 101 (Textbook Pneumatics Basic Level)	
+034 TP 101 (Libro de texto Neumática, Nivel elemental)	
+039 TP 101 (Testo di base di Pneumatica)	
+033 TP 101 (Manuel, Pneumatique cours de base)	
+090 TP 101 (temel seviye Pnömatik–Öğretim kitabı)	
+886 TP 101 £¨Æø¶¯»ù´¡½Ì²Ä£©	
+886 TP 101 £¨Æø¶¯¼¼Êõ»ù´¡£©	
+082 TP 101 (°ø¾Ğ±âÃÊ °úÁ¤ ±³Àç)	
+055 TP 101 (Livro-texto Pneumática Básica)	
+
+049 TP 101 (Pneumatik Grundstufe)	
+001 TP 101 (Pneumatics Basic Level)	
+034 TP 101 (Neumática, Nivel elemental)	
+039 TP 101 (Pneumatica, livello elementare)	
+033 TP 101 (Pneumatique cours de base)	
+090 TP 101 (temel seviye Pnömatik)	
+886 TP 101 £¨Æø¶¯»ù´¡¼¶£©	
+886 TP 101 £¨Æø¶¯¼¼Êõ»ù´¡£©	
+082 TP 101 (°ø¾Ğ±âÃÊ °úÁ¤)	
+055 TP 101 (Pneumática Básica)	
+
+049 TP 102 (Pneumatik Aufbaustufe)	
+001 TP 102 (Pneumatics Advanced Level)	
+034 TP 102 (Neumática, Nivel montaje)	
+039 TP 102 (Pneumatica, livello avanzato)	
+033 TP 102 (Pneumatique cours de montage)	
+090 TP 102 (ileli seviye Pnömatik)	
+886 TP 102 £¨Æø¶¯Ìá¸ß¼¶£©	
+886 TP 102 £¨Æø¶¯¼¼ÊõÌá¸ß¼¶£©	
+082 TP 102 (°ø¾ĞÀÀ¿ë °úÁ¤)	
+055 TP 102 (Pneumática Avançada)	
+
+049 TP 201 (Elektropneumatik Grundstufe)	
+001 TP 201 (Electro-pneumatics Basic Level)	
+034 TP 201 (Electro-neumática, Nivel elemental)	
+039 TP 201 (Elettro-pneumatica, livello elementare)	
+033 TP 201 (Electro-pneumatique cours de base)	
+090 TP 201 (temel seviye Elektro-Pnömatik)	
+886 TP 201 £¨µçÆø¶¯»ù´¡¼¶£©	
+886 TP 201 £¨µçÆø£­Æø¶¯¼¼Êõ»ù´¡£©	
+082 TP 201 (Àü±â°ø¾Ğ±âÃÊ °úÁ¤)	
+055 TP 201 (Eletropneumática Básica)	
+
+049 TP 202 (Elektropneumatik Aufbaustufe)	
+001 TP 202 (Electro-pneumatics Advanced Level)	
+034 TP 202 (Electro-neumática, Nivel montaje)	
+039 TP 202 (Elettro-pneumatica, livello avanzato)	
+033 TP 202 (Electro-pneumatique cours de montage)	
+090 TP 202 (Elektro-Pnömatik ilerli seviye)	
+886 TP 202 £¨µçÆø¶¯Ìá¸ß¼¶£©	
+886 TP 202 £¨µçÆø£­Æø¶¯Ìá¸ß¼¶£©	
+082 TP 202 (Àü±â°ø¾ĞÀÀ¿ë °úÁ¤)	
+055 TP 202 (Eletropneumática Avançada)	
+
+049 Ventilgruppen	
+001 Valve Groups	
+034 Grupos de válvulas	
+039 Gruppi di Valvole	
+033 Appareils groupés	
+090 Valf gruplari	
+090 Birleştirilmiş valfler	
+886 ·§×é	
+886 ×éºÏ¿ØÖÆ·§	
+082 Á¶ÇÕ ¹ëºê	
+055 Grupos de válvulas	
+
+049 Versorgungselemente	
+001 Supply Elements	
+034 Elementos de alimentación	
+039 Sistemi di alimentazione	
+033 Eléments d'alimentation	
+090 Besleme elemanlari	
+090 Basınç kaynağı elemanları	
+886 ÄÜÁ¿Ôª¼ş	
+886 ¶¯Á¦Ô´¼°¸¨ÖúÔª¼ş	
+082 µ¿·Â °ø±Ş¿ä¼Ò	
+055 Elementos de alimentação	
+
+049 Stückliste	; PARTLIST
+001 Parts list	; PARTLIST
+001 Parts List	; PARTLIST
+034 Lista de piezas	; PARTLIST
+039 Lista di elementi	; PARTLIST
+033 Nomenclature	; PARTLIST
+090 Parça listesi	; PARTLIST
+886 Ôª¼şÁĞ±í	; PARTLIST
+082 ºÎÇ° ¸®½ºÆ®	; PARTLIST
+055 Lista de peças	; PARTLIST
+
+049 Zustandsdiagramm	; MI4
+001 State Graph	; MI4
+001 State Diagram	; MI4
+034 Diagrama de estado	; MI4
+039 Diagramma di stato	; MI4
+033 Diagramme d'état	; MI4
+090 Durum diyagramları	; MI4
+090 Durum diyagramı	; MI4
+886 ×´Ì¬Í¼	; MI4
+082 »óÅÂ ¼±µµ	; MI4
+055 Diagrama de estados	; MI4
+
+049 2/n-Wegeventil	
+001 2/n Way Valve	
+034 Válvula de 2/n vías	
+039 Valvola a 2/n vie	
+033 Distributeurs 2/n	
+033 Distributeur 2/n	
+090 2/n-Yön kontrol valfi	
+886 Á½Í¨·§	
+886 nÎ»¶şÍ¨»»Ïò·§	
+082 »ç¿ëÀÚ Á¤ÀÇ 2/n way ¹ëºê	
+055 Válvula de 2/n vias	
+
+049 3/n-Wegeventil	
+001 3/n Way Valve	
+034 Válvula de 3/n vías	
+039 Valvola a 3/n vie	
+033 Distributeurs 3/n	
+033 Distributeur 3/n	
+090 3/n-Yön kontrol valfi	
+886 ÈıÍ¨·§	
+886 nÎ»ÈıÍ¨»»Ïò·§	
+082 »ç¿ëÀÚ Á¤ÀÇ 3/n way ¹ëºê	
+055 Válvula de 3/n vias	
+
+049 4/n-Wegeventil	
+001 4/n Way Valve	
+034 Válvula de 4/n vías	
+039 Valvola a 4/n vie	
+033 Distributeurs 4/n	
+033 Distributeur 4/n	
+090 4/n-Yön kontrol valfi	
+886 ËÄÍ¨·§	
+886 nÎ»ËÄÍ¨»»Ïò·§	
+082 »ç¿ëÀÚ Á¤ÀÇ 4/n way ¹ëºê	
+055 Válvula de 4/n vias	
+
+049 5/n-Wegeventil	
+001 5/n Way Valve	
+034 Válvula de 5/n vías	
+039 Valvola a 5/n vie	
+033 Distributeurs 5/n	
+033 Distributeur 5/n	
+090 5/n-Yön kontrol valfi	
+886 ÎåÍ¨·§	
+886 nÎ»ÎåÍ¨»»Ïò·§	
+082 »ç¿ëÀÚ Á¤ÀÇ 5/n way ¹ëºê	
+055 Válvula de 5/n vias	
+
+049 Hydraulische Komponenten	
+001 Hydraulic Components	
+034 Componentes hidráulicos	
+039 Componenti idraulici	
+033 Composants hydrauliques	
+090 Hidrolik Elemanlar	
+886 ÒºÑ¹Ôª¼ş	
+082 À¯¾Ğ ¿ä¼Ò	
+055 Componentes Hidráulicos	
+
+049 Messgeräte	
+001 Measuring Devices	
+034 Aparatos de medición	
+039 Dispositivi di Misura	
+033 Appareils de mesure	
+090 Ölçme cihazlari	
+090 Ölçme cihazları	
+886 ²âÁ¿ÒÇ	
+886 ²âÁ¿Ôª¼ş	
+082 ÃøÁ¤ ÀåÄ¡	
+055 Dispositivos de medição	
+
+049 Sperrventile	
+001 Shutoff Valves	
+034 Válvulas de bloqueo	
+039 Valvole di Intercettazione	
+033 Valves d'arrêt	
+090 Çek valfler	
+886 ½ØÖ¹·§	
+886 ¿ª¹ØÔª¼ş	
+082 ¼Ë-¿ÀÇÁ ¹ëºê	
+055 Válvulas de fechamento	
+
+049 Stromventile	
+001 Flow Control Valves	
+034 Válvulas de caudal	
+039 Valvole Regolatrici della Portata	
+033 Soupapes de régulation	
+090 Akim valfleri	
+090 Akış kontrol valfleri	
+886 Á÷Á¿¿ØÖÆ·§	
+082 À¯·® Á¦¾î ¹ëºê	
+055 Válvulas reguladoras de fluxo	
+
+049 Druckventile	
+001 Pressure Control Valves	
+034 Válvulas de presión	
+039 Valvole di Regolazione Pressione	
+033 Régulateurs de pression	
+090 Basinç valfleri	
+090 Basınç kontrol valfleri	
+886 Ñ¹Á¦¿ØÖÆ·§	
+082 ¾Ğ·Â Á¦¾î ¹ëºê	
+055 Válvulas de pressão	
+
+049 TP 501 (Hydraulik Grundstufe)	
+001 TP 501 (Hydraulics Basic Level)	
+034 TP 501 (Hidráulica, Nivel elemental)	
+039 TP 501 (Idraulica, Livello elementare)	
+033 TP 501 (Hydraulique cours de base)	
+090 TP 501 (Hidrolik temel seviye)	
+886 TP 501 £¨ÒºÑ¹»ù´¡¼¶£©	
+886 TP 501 £¨ÒºÑ¹¼¼Êõ»ù´¡£©	
+082 TP 501 (À¯¾Ğ±âÃÊ °úÁ¤)	
+055 TP 501 (Hidráulica Básica)	
+
+049 TP 502 (Hydraulik Aufbaustufe)	
+001 TP 502 (Hydraulics Advanced Level)	
+034 TP 502 (Hidráulica, Nivel montaje)	
+039 TP 502 (Idraulica, Livello avanzato)	
+033 TP 502 (Hydraulique cours de montage)	
+090 TP 502 (Hidrolik ileri seviye)	
+886 TP 502 £¨ÒºÑ¹Ìá¸ß¼¶£©	
+886 TP 502 £¨ÒºÑ¹¼¼ÊõÌá¸ß¼¶£©	
+082 TP 502 (À¯¾ĞÀÀ¿ë °úÁ¤)	
+055 TP 502 (Hidráulica Avançada)	
+
+049 TP 601 (Elektrohydraulik Grundstufe)	
+001 TP 601 (Electro-hydraulics Basic Level)	
+034 TP 601 (Electro-hidráulica, Nivel elemental)	
+039 TP 601 (Elettro-idraulica, livello elementare)	
+033 TP 601 (Electro-hydraulique cours de base)	
+090 TP 601 (Elektro-Hidrolik temel seviye)	
+886 TP 601 £¨µçÒºÑ¹»ù´¡¼¶£©	
+886 TP 601 £¨µçÆø£­ÒºÑ¹¼¼Êõ»ù´¡£©	
+082 TP 601 (Àü±âÀ¯¾Ğ±âÃÊ °úÁ¤)	
+055 TP 601 (Eletro-Hidráulica Básica)	
+
+049 TP 602 (Elektrohydraulik Aufbaustufe)	
+001 TP 602 (Electro-hydraulics Advanced Level)	
+034 TP 602 (Electro-hidráulica, Nivel montaje)	
+039 TP 602 (Elettro-idraulica, livello avanzato)	
+033 TP 602 (Electro-hydraulique cours de montage)	
+090 TP 602 (Elektro-Hidrolik ileri seviye)	
+886 TP 602 £¨µçÒºÑ¹Ìá¸ß¼¶£©	
+886 TP 602 £¨µçÆø£­ÒºÑ¹¼¼ÊõÌá¸ß¼¶£©	
+082 TP 602 (Àü±âÀ¯¾ĞÀÀ¿ë °úÁ¤)	
+055 TP 602 (Eletro-Hidráulica Avançada)	
+
+049 Aktuatoren	
+001 Actuators	
+034 Actuadores	
+039 Attuatori	
+033 Actionneurs	
+090 Kumanda organlari	
+090 İş elemanları	
+886 Ö´ĞĞÆ÷	
+886 Ö´ĞĞÔª¼ş	
+082 ¾×Ãò¿¡ÀÌÅÍ	
+055 Atuadores	
+
+049 Filter	
+001 Filter	
+034 Filtro	
+039 Filtro	
+033 Filtre	
+090 Filtre	
+886 ¹ıÂËÆ÷	
+082 ÇÊÅÍ	
+055 Filtro	
+
+049 4/2-Wege-Handhebelventil	
+001 4/2-way hand-lever valve	
+034 Válvula direccional cuádruple de 2 vías de palanca manual	
+039 Valvola a leva manuale a 4/2 vie	
+033 Distributeur 4/2 à levier	
+090 4/2-Kol kumandalı yön kontrol valfi	
+886 ¶şÎ»ËÄÍ¨ÊÖ±ú·§	
+886 ¶şÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷	
+082 4/2-way ÇÚµå-·¹¹ö ¹ëºê (i)	
+055 Válvula manual por alavanca de 4/2 vias	
+
+049 Zylinder, doppeltwirkend mit durchgehender Kolbenstange und Endlagendämpfung	; A5
+001 Double acting cylinder with in and out piston rod and shock adsorber at stroke end	; A5
+034 Cilindro de doble efecto, doble vástago y amortiguadores en las posiciones de final de recorrido	; A5
+039 Cilindro a doppio effetto e ammortizzatore a fine corsa	; A5
+033 Vérin double effet à tige traversante et amortissement de fin de course	; A5
+090 Çift taraflı piston kollu son konum yastıklamalı çift etkili silindir	; A5
+886 Ë«»îÈû¸Ë¸×£¬´ø»º³å	; A5
+886 Ë«¶Ë»îÈû¸ËÒºÑ¹¸×	; A5
+082 Äí¼Ç ³»ÀåÇü ¾ç ·ÎµåÇü º¹µ¿ ½Ç¸°´õ	; A5
+055 Cilindro de dupla ação com haste passante e amortecedor na posição final de curso	; A5
+
+049 Zylinder, doppeltwirkend mit Endlagendämpfung	; A4
+001 Double acting cylinder with shock adsorber at stroke end	; A4
+034 Cilindro de doble efecto con amortiguadores de final de recorrido	; A4
+039 Cilindro a doppio effetto con ammortizzatore a fine corsa	; A4
+033 Vérin double effet avec amortissement de fin de course	; A4
+090 Son konum yastıklamalı çift etkili silindir	; A4
+886 Ë«×÷ÓÃ¸×£¬´ø»º³å	; A4
+886 Ë«×÷ÓÃÆø¸×£¬´øÖÕ¶Ë»º³å	; A4
+082 Äí¼Ç ³»ÀåÇü º¹µ¿ ½Ç¸°´õ	; A4
+055 Cilindro de dupla ação com amortecedor na posição final de curso	; A4
+
+049 4/3-Wege-Handhebelventil, Umlaufstellung	
+001 4/3-way hand-lever valve with bypass position	
+034 Válvula direccional cuádruple de 3 vías de palanca manual con posición de circulación	
+039 Valvola a leva manuale a 4/3 vie con posizione di by-pass	
+033 Distributeur 4/3 à levier avec position de circulation	
+090 4/3-pompa dönüşlü orta konumlu kol kumandalı yön kontrol valfi	
+886 ÈıÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷£¬ÖĞÎ»»úÄÜMĞÍ	
+082 4/3-way ÇÚµå-·¹¹ö ¹ëºê, Áß¸³À§Ä¡ ¹ÙÀÌÆĞ½ºÇü  (i)	
+055 Válvula manual por alavanca de 4/3 vias com centro tandem	
+
+049 2/2-Wegeventil	
+001 2/2-way valve	
+034 Válvula direccional doble de 2 vías	
+039 Valvola a 2/2 vie	
+033 Distributeurs 2/2	
+033 Distributeur 2/2	
+090 2/2-Yönlü valf	
+886 ¶şÎ»¶şÍ¨»»Ïò·§	
+082 2/2-way ½ºÅÛ ÀÛµ¿ ¹ëºê	
+055 Válvula de 2/2 vias	
+
+049 4/3-Wege-Handhebelventil mit Stuhlstellung	
+001 4/3-way hand-lever valve with floating position	
+034 Válvula direccional cuádruple de 3 vías de palanca manual con posición de silla	
+039 Valvola a leva manuale a 4/3 vie con posizione flottante	
+033 Distributeur 4/3 à levier avec position neutre	
+090 4/3-Yönlü-Sandalye konumlu kol kumandali kontrol valfi	
+090 4/3-iş hatları basınçsız orta konumlu kol kumandalı yön kontrol valfi	
+886 ÈıÎ»ËÄÍ¨ÊÖ±ú·§£¬ÖĞĞ¹	
+886 ÈıÎ»ËÄÍ¨»»Ïò·§£¬ÊÖ±ú²Ù×÷£¬ÖĞÎ»»úÄÜYĞÍ	
+082 4/3-way ÇÚµå-·¹¹ö ¹ëºê, ABTÁ¢¼ÓÇü	
+055 Válvula manual por alavanca de 4/3 vias com A e B abertas para T	
+
+049 2/2-Wege-Stösselventil	
+049 2/2-Wege-Stößelventil	
+001 2/2-way stem-actuated valve	
+034 Válvula direccional doble de 2 vías tope	
+039 Valvola a 2/2 vie azionata dallo stelo	
+033 Distributeur 2/2 à poussoir	
+090 2/2-Yönlü-Çubuk kumandali valf	
+090 2/2-Pim kumandalı yön kontrol valfi	
+886 ¶şÎ»¶şÍ¨¸ËÊ½·§	
+886 ¶şÎ»¶şÍ¨»»Ïò·§£¬ÍÆ¸ËÇı¶¯	
+082 2/2-way ½ºÅÛ ÀÛµ¿ ¹ëºê	
+055 Válvula de 2/2 vias acionada por came	
+
+049 4/2-Wege-Magnetventil	
+001 4/2-way solenoid valve	
+034 Válvula direccional cuádruple de 2 vías a solenoide	
+039 Valvola elettromagnetica a 4/2 vie	
+033 Distributeur 4/2 magnétique	
+090 4/2-Yönlü-Selenoid kumandali kontrol valfi	
+090 4/2-Selenoid kumandalı yön kontrol valfi	
+886 ¶şÎ»ËÄÍ¨µç´Å·§	
+886 ¶şÎ»ËÄÍ¨µç´Å»»Ïò·§	
+082 4/2-way ¼Ö·¹³ëÀÌµå ¹ëºê	
+055 Válvula solenóide de 4/2 vias	
+
+049 3/2-Wegeventil	
+001 3/2-way valve	
+034 Válvula direccional triple de 2 vías	
+039 Valvola a 3/2 vie	
+033 Distributeurs 3/2	
+033 Distributeur 3/2	
+090 3/2-Yönlü valf	
+886 ¶şÎ»ÈıÍ¨»»Ïò·§	
+082 3/2-way ÇÚµå-·¹¹ö ¹ëºê	
+055 Válvula de 3/2 vias	
+
+049 4/3-Wege-Magnetventil mit Sperrstellung	
+001 4/3-way solenoid valve with shutoff position	
+034 Válvula direccional cuádruple de 3 vías a solenoide con posición de bloqueo	
+039 Valvola elettromagnetica a 4/3 vie con posizione di chiusura	
+033 Distributeur 4/3 magnétique avec position d'obturation	
+090 4/3-Yönlü-Kapali konumlu selenoid kumandali kontrol valfi	
+090 4/3-Kapalı orta konumlu selenoid kumandalı yön kontrol valfi	
+886 ÈıÎ»ËÄÍ¨µç´Å·§ÖĞ·â	
+886 ÈıÎ»ËÄÍ¨µç´Å»»Ïò·§£¬ÖĞÎ»»úÄÜOĞÍ	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, Áß¸³À§Ä¡ ´İÈû	
+055 Válvula solenóide de 4/3 vias com centro fechado	
+
+049 4/3-Wege-Handhebelventil	
+001 4/3-way hand-lever valve	
+034 Válvula direccional cuádruple de 3 vías	
+039 Valvola a leva manuale a 4/3 vie	
+033 Distributeur 4/3 à levier	
+090 4/3-Kol kumandalı yön kontrol valfi	
+082 4/3-way ÇÚµå·¹¹ö ¹ëºê	
+055 Válvula manual por alavanca de 4/3 vias	
+
+049 4/3-Wege-Handhebelventil mit Sperrstellung	
+001 4/3-way hand-lever valve with shutoff position	
+034 Válvula direccional cuádruple de 3 vías	
+039 Valvola a leva manuale a 4/3 vie con posizione di chiusura	
+033 Distributeur 4/3 à levier avec position d'obturation	
+090 4/3-Kapalı orta konumlu kol kumandalı yön kontrol valfi	
+082 4/3-way ÇÚµå·¹¹ö ¹ëºê, Áß¸³À§Ä¡ ´İÈû	
+055 Válvula manual por alavanca de 4/3 vias com centro fechado	
+
+049 4/3-Wege-Magnetventil mit Umlaufstellung	
+001 4/3-way solenoid valve with bypass position	
+034 Válvula direccional cuádruple de 3 vías a solenoide	
+039 Valvola elettromagnetica a 4/3 vie con posizione di by-pass	
+033 Distributeur 4/3 magnétique avec position de circulation	
+090 4/3-Pompa dönüşlü orta konumlu selenoid kumandalı yön kontrol valfi	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, Áß¸³À§Ä¡ ¹ÙÀÌÆĞ½ºÇü	
+055 Válvula solenóide de 4/3 vias com centro tandem	
+
+049 4/3-Wege-Magnetventil mit Stuhlstellung	
+001 4/3-way solenoid valve with floating position	
+034 Válvula direccional cuádruple de 3 vías a solenoide	
+039 Valvola elettromagnetica a 4/3 vie con posizione flottante	
+033 Distributeur 4/3 magnétique avec position neutre	
+090 4/3-İş hatları basınçsız orta konumlu selenoid kumandalı yön kontrol valfi	
+082 4/3-way ¼Ö·¹³ëÀÌµå ¹ëºê, ABTÁ¢¼ÓÇü	
+055 Válvula solenóide de 4/3 com A e B abertas para T	
+
+049 3/2-Wege-Pneumatik-Impulsventil	
+001 3/2-way impulse valve	
+034 Válvula de impulsos neumático	
+039 Elettrovalvola a impulsi a 3/2 vie	
+033 Distributeur 3/2 pneumatique à impulsions	
+090 3/2 Çift pnömatik kumandalı yön kontrol valfi (İmpuls valfi)	
+082 3/2-way ¸Ş¸ğ¸® ¹ëºê, °ø¾Ğ ÀÛµ¿Çü	
+055 Válvula de impulso de 3/2 vias	
+
+049 Komponentenbibliothek - Studentenversion	
+001 Component Library - Student Version	
+034 Biblioteca de componentes - Versión escolar	
+039 Legenda dei componenti - Versione scolastica	
+039 Libreria Componenti - Versione scolastica	
+033 Bibliothèque des composants - Version scolarisée	
+090 Bileşenler kütüphanesi- Öğrenci versiyonu	
+082 ¿ä¼Ò ¶óÀÌºê·¯¸® - ÇĞ»ı¿ë ¹öÀü	
+055 Biblioteca de componentes - Versão para estudantes	
+
+049 LogoBox	
+049 Digital-Modul	
+001 Logic module	
+034 Módulo digital	
+039 Modulo digitale	
+033 Module digital	
+090 Dijital-Modül	
+886 Êı×ÖÄ£¿é	
+055 Módulo digital	
+
+049 Leitung (digital)	
+001 Digital line	
+034 Conducto (digital)	
+033 Ligne digitale	
+090 Hat (dijital)	
+055 Linha (digital)	
+
+049 Anschluss (digital)	
+001 Digital connection	
+034 Conexión (digital)	
+033 Borne digitale	
+033 Raccord digitale	
+090 Bağlantı (dijital)	
+886 Á¬½ÓÏß£¨Êı×Ö£©	
+055 Conexão (digital)	
+
+049 T-Verteiler (digital)	
+001 Digital T-connection	
+034 Distribuidor-T (digital)	
+033 Branchement T (digital)	
+090 T-Dağıtıcı (dijital)	
+886 T ĞÍÁ¬½Ó £¨Êı×Ö£©	
+055 União em T (digital)	
+
+049 Eingang	
+001 Input	
+034 Entrada	
+039 Ingressi	
+033 Entrées	
+090 Giriş	
+886 Êı×ÖÊäÈë¶Ë	
+055 Entrada	
+
+049 Hi-Pegel	
+001 Hi Level	
+034 Nivel lógico HI	
+039 Livello logico Hi	
+033 Niveau de tension HI	
+090 Sabit Seviye HI	
+886 Âß¼­¸ßµçÆ½	
+055 Nível lógico HI	
+
+049 Lo-Pegel	
+001 Lo level	
+034 Nivel lógico LO	
+039 Livello logico Lo	
+033 Niveau de tension LO	
+090 Sabit seviye LO	
+886 Âß¼­µÍµçÆ½	
+055 Nível lógico LO	
+
+049 AND	
+001 AND	
+034 AND	
+039 AND	
+033 AND (ET)	
+090 AND	
+886 Óë	
+055 AND	
+
+049 AND mit Flankenauswertung	
+001 AND with edge triggering	
+034 AND activada por flancos	
+039 AND triggerato sul fronte	
+033 AND avec évaluation de front	
+090 Yanal Değerlendirmeli AND	
+886 ÉÏÉıÑØ´¥·¢Óë AND	
+055 Função AND acionada por borda de subida	
+
+049 NAND	
+001 NAND	
+034 NAND	
+039 NAND	
+033 NAND (ET NON)	
+090 NAND (ve hayır)	
+886 Óë·Ç	
+055 NAND (E não)	
+
+049 NOT	
+001 NOT	
+034 NOT	
+039 NOT	
+033 NOT (négation, inverseur)	
+090 NOT (HAYIR, Inverter)	
+886 ·Ç	
+055 NOT	
+
+049 OR	
+001 OR	
+034 OR	
+039 OR	
+033 OR (OU)	
+090 OR	
+886 »ò	
+055 OR	
+
+049 NOR	
+001 NOR	
+034 NOR	
+039 NOR	
+033 NOR (NI)	
+090 NOR (VEYA hayır)	
+886 »ò·Ç	
+055 NOR (OU não)	
+
+049 XOR	
+001 XOR	
+034 XOR	
+039 XOR	
+033 XOR (OU exclusif)	
+090 XOR (Özel VEYA)	
+886 Òì»ò	
+055 XOR (OU exclusivo)	
+
+049 Einschaltverzögerung	
+001 On delay	
+034 Retardo a la conexión	
+039 Accensione ritardata	
+033 Temporisation de démarrage	
+090 Açma gecikmesi	
+886 ½ÓÍ¨ÑÓÊ±	
+055 Retardo na ativação	
+
+049 Ausschaltverzögerung	
+001 Off delay	
+034 Retardo a la desconexión	
+039 Spegnimento ritardato	
+033 Temporisation en cours de cycle	
+090 Kapama Gecikmesi	
+886 ¶Ï¿ªÑÓÊ±	
+055 Retardo na desativação	
+
+049 Ein-/Ausschaltverzögerung	
+001 On/off delay	
+034 Retardo a la conexión/desconexión	
+039 Accensione/spegnimento ritardato	
+033 Retard à l’enclenchement et au déclenchement	
+090 Açma-, Kapama gecikmesi	
+886 ½ÓÍ¨/¶Ï¿ªÑÓÊ±	
+055 Retardo na ativação/desativação	
+
+049 Ausgang	
+001 Output	
+034 Salida	
+039 Uscite	
+033 Sorties	
+090 Çıkış	
+886 Êı×ÖÊä³ö¶Ë	
+055 Saída digital	
+
+049 NAND mit Flankenauswertung	
+001 NAND with edge triggering	
+034 NAND Con evaluaciòn de flancos	
+039 NAND con trigger sul fronte	
+033 NAND avec évaluation de front	
+090 Yanal Değerlendirmeli NAND	
+886 Óë·Ç	
+055 NAND com avaliação de borda	
+
+049 Symmetrischer Taktgeber	
+001 Symmetric clock generator	
+034 Generador de pulsos simétrico	
+039 Generatore di impulsi simmetrico	
+033 Générateur de rythme symétrique	
+090 Simetrik tempo verici	
+886 Âö³å·¢ÉúÆ÷	
+055 Gerador de sinais simétricos	
+
+049 Speichernde Einschaltverzögerung	
+001 Retentive on delay	
+034 Retardo a la conexión con retención	
+039 Accensione ritardata con memoria	
+033 Temporisation de démarrage mémorisée	
+090 Kaydedici Açma Gecikmesi	
+886 ÓĞ±£³ÖµÄ½ÓÍ¨ÑÓÊ±	
+055 Relé retentivo com retardo na ativação	
+
+049 Selbsthalterelais	
+001 Latching relay	
+034 Relé con enclavamiento	
+039 Relè a ritenuta	
+033 Relais à autoentretien	
+090 Tutma rölesi	
+886 Ëø´æ¼ÌµçÆ÷	
+055 Flip-flop	
+
+049 Stromstoßrelais	
+001 Pulse relay	
+034 Relé de pulsos	
+039 Relè a impulso di corrente	
+033 Relais à impulsion	
+090 Akım rölesi	
+886 Âö³å¼ÌµçÆ÷	
+055 Relé de pulso	
+
+049 Wischrelais	
+001 Wiping relay	
+034 Relé de barrido	
+039 Relè a intermittenza	
+033 Relais à contact de passage	
+090 Silme rölesi	
+886 Âö¿í´¥·¢¼ÌµçÆ÷	
+055 Relé de saída	
+
+049 Wischrelais/Impulsausgabe	
+001 Wiping relay	
+001 Wiping Relay - Pulse Output	
+034 Relé recortador del pulso de salida	
+039 Relè a intermittenza	
+033 Relais à contact de passage	
+090 Silme rölesi - sinyal çıkışı	
+886 Âö¿í´¥·¢¼ÌµçÆ÷	
+055 Relé de pulso de saída	
+
+049 Flankengetriggertes Wischrelais	
+001 Edge triggered wiping relay	
+001 Edge-triggered wiping relay	
+034 Relé recortador accionado por flancos	
+039 Relè ad intermittenza triggerato sul fronte	
+033 Relais de passage déclenché par le flanc	
+090 Yanal markalanmış silme rölesi	
+886 ±ßÔµ´¥·¢µÄÂö³å¼ÌµçÆ÷	
+055 Relé de pulso estendido	
+
+049 Vor-/Rückwärtszähler	
+001 Up/down counter	
+034 Contador de adición/substracción	
+039 Contatore Avanti/Indietro	
+033 Compteur d’incrémentation et de décrémentation	
+090 İleri-/Geri sayıcı	
+886 ¼Ó/¼õ¼ÆÊıÆ÷	
+055 Contador crescente/decrescente	
+
+049 Vor- und Rückwärtszähler	
+001 Up and down counter	
+034 Contador de adición/substracción	
+039 Contatore Avanti/Indietro	
+033 Compteur d’incrémentation et de décrémentation	
+090 İleri-/Geri sayıcı	
+886 ¼Ó/¼õ¼ÆÊıÆ÷	
+055 Contador crescente/decrescente	
+
+049 Asynchroner Impulsgeber	
+001 Asynchronous pulse generator	
+034 Generador de pulsos asíncrono	
+039 Generatore di impulsi asincrono	
+033 Générateur d’impulsion asynchrone	
+090 Asenkron pals (sinyal) verici	
+886 Òì²½Âö³å·¢ÉúÆ÷	
+055 Gerador de pulsos assíncrono	
+
+049 Schwellwertschalter für Frequenzen	
+001 Frequency trigger	
+034 Disparador de umbral de frecuencia	
+039 Interruttore a valore di soglia per frequenze	
+033 Interrupteur des valeurs à action rapide pour les fréquences	
+090 Frekanslar için eşik değer şalteri	
+886 ·§Öµ´¥·¢Æ÷	
+055 Acionador por limite de freqüência	
+
+049 Treppenlichtschalter	
+001 Stairway lighting switch	
+034 Interruptor de alumbrado para escalera	
+039 na	
+
+049 Zeitschaltuhr	
+001 Time switch	
+001 Timer switch	
+034 Temporizador	
+039 Temporizzatore	
+033 Contacteur de timer	
+090 Zaman şalteri	
+886 ¶¨Ê±Æ÷	
+055 Relé temporizador	
+
+049 Merker	
+001 Buffer	
+034 Bits de memoria	
+039 Merkers	
+033 Mementos	
+090 bellek	
+886 ¼Ä´æÆ÷	
+055 Bits de memória	
+
+049 Digitaltechnik	
+001 Digital technique	
+001 Digital Technique	
+034 Técnica Digital	
+039 Tecnica digitale	
+033 Technique digitale	
+090 Dijital teknik	
+055 Tecnologia Digital	
+
+049 Digitalkomponenten	
+001 Digital components	
+001 Digital Components	
+034 Componentes Digitales	
+039 Componenti digitali	
+033 Composants digitaux	
+090 Dijital Elemanlar	
+886 Êı×ÖÔª¼ş	
+055 Componentes Digitais	
+
+049 OPC/DDE	DDE
+001 OPC/DDE	DDE
+034 OPC/DDE	DDE
+033 OPC/DDE	DDE
+090 OPC/DDE	DDE
+886 OPC/DDE	DDE
+
+049 Elektrik	ELECTR
+001 Electrical controls	ELECTR
+034 Componentes eléctricos	ELECTR
+033 Composants électriques	ELECTR
+090 Elektrik	ELECTR
+
+049 Regler	CONTROL
+001 Controller	CONTROL
+034 Regulador	CONTROL
+033 Régulateur	CONTROL
+090 Kontrolör	CONTROL
+
+049 Messinstrumente / Sensoren	SENSOR
+001 Measuring instruments and Sensors	SENSOR
+034 Sensores e instrumentos de medida	SENSOR
+033 Instruments de mesure / capteurs	SENSOR
+090 Ölçme cihazları / Algılayıcılar (sensörlar)	SENSOR
+
+049 Verschiedenes	MISC
+001 Miscellaneous	MISC
+034 Otros	MISC
+033 Divers	MISC
+090 Çeşitli bilgiler	MISC
+
+049 Pneumatik	PNEU
+001 Pneumatic	PNEU
+034 Neumática	PNEU
+033 Pneumatique	PNEU
+090 Pnömatik	PNEU
+
+049 Häufig verwendete Zylinder	FUACT
+001 Frequently used cylinders	FUACT
+034 Cilindros de uso frecuente	FUACT
+033 Vérins fréquemment utilisés	FUACT
+090 Sık kullanılan silindirler	FUACT
+
+049 Messinstrumente / Sensoren	SENSOR
+001 Measuring instruments and sensors	SENSOR
+033 Instruments de mesure / capteurs	SENSOR
+090 Ölçme cihazları / Algılayıcılar (sensörlar)	SENSOR
+
+049 Ventile	VALVE
+001 Valves	VALVE
+034 Válvulas	VALVE
+033 Distributeurs	VALVE
+090 Valfler	VALVE
+
+049 Konfigurierbare Wegeventile	CVALVE
+001 Configurable directional valves	CVALVE
+034 Válvulas de vías configurables	CVALVE
+090 Özel şekillendirilebilir Yön kontrol valfleri	CVALVE
+
+049 Proportional-Ventile	PROVALVE
+001 Proportional valves	PROVALVE
+034 Válvulas continuas	PROVALVE
+090 Oransal valf	PROVALVE
+
+049 OPC/DDE	; DDE
+001 OPC/DDE	; DDE
+034 OPC/DDE	; DDE
+033 OPC/DDE	; DDE
+090 OPC/DDE	; DDE
+886 OPC/DDE	; DDE
+
+049 Häufig verwendete Zylinder	; FUACT
+001 Frequently used cylinders	; FUACT
+034 Cilindros de uso frecuente	; FUACT
+033 Vérins fréquemment utilisés	; FUACT
+090 Sık kullanılan silindirler	; FUACT
+
+049 Zweihandsteuerblock	; TWOHAND
+001 Two-hand control block	; TWOHAND
+034 Bloque de control bimanual	; TWOHAND
+033 Bloc de commande bimanuelle	; TWOHAND
+090 Çift el kumanda bloku	; TWOHAND
+
+049 Quickstepper	; QUICKSTP
+001 Quickstepper	; QUICKSTP
+034 Quickstepper	; QUICKSTP
+033 Quickstepper	; QUICKSTP
+090 Quickstepper	; QUICKSTP
+
+049 Ventile	; VALVE
+001 Valves	; VALVE
+033 Distributeurs	; VALVE
+090 Valfler	; VALVE
+
+049 Rückschlagventil mit Feder, entsperrbar	; SF5D
+001 Spring loaded pilot-operated check valve	; SF5D
+034 Válvula de retención pilotada, precargada por muelle	; SF5D
+033 Clapet anti-retour à ressort déverrouillable	; SF5D
+090 Yaylı ikazlı Çek valf	; SF5D
+
+049 Rückschlagventil mit Feder, sperrbar	; SF5C
+001 Pilot to close spring loaded check valve	; SF5C
+034 Válvula de retención con cierre pilotado, precargada con muelle	; SF5C
+033 Clapet anti-retour à ressort verrouillable	; SF5C
+090 Kapanabilir Yaylı Çek valf	; SF5C
+
+049 Rückschlagventil, sperrbar	; SF5B
+001 Pilot to close check valve	; SF5B
+034 Válvula de retención con cierre pilotado	; SF5B
+033 Clapet anti-retour verrouillable	; SF5B
+090 Kapanabilir Çek valf	; SF5B
+
+049 Rückschlagventil mit Feder	; SF2B
+001 Spring loaded check valve	; SF2B
+034 Válvula de retención, cargada con muelle	; SF2B
+033 Clapet anti-retour à ressort	; SF2B
+090 Yaylı Çek valf	; SF2B
+
+049 Düse	; PTH1
+001 Nozzle	; PTH1
+034 Tobera	; PTH1
+033 Buse	; PTH1
+090 Meme	; PTH1
+
+049 Blende, einstellbar	; POF2
+001 Variable orifice	; POF2
+034 Orificio, ajustable	; POF2
+033 Diaphragme, réglable	; POF2
+090 Orifis, ayarlanabilir	; POF2
+
+049 Blende	; POF1
+001 Orifice	; POF1
+034 Orificio	; POF1
+033 Diaphragme	; POF1
+090 Orifis	; POF1
+
+049 Proportional-Ventilmagnet	; PVALSOL
+001 Proportional valve solenoid	; PVALSOL
+034 Solenoide de válvula proporcional	; PVALSOL
+033 Bobine proportionnelle à position asservie	; PVALSOL
+090 Oransal- valf selenoidi	; PVALSOL
+
+049 Proportional-Ventile	; PROVALVE
+001 Proportional valves	; PROVALVE
+034 Válvulas continuas	; PROVALVE
+090 Oransal valf	; PROVALVE
+
+049 5/3-Wege Proportionalventil	; PROP1
+001 Proportional 5/3-way directional valve	; PROP1
+034 Válvula proporcional de 5/3 vías	; PROP1
+033 Distributeur proportionnel 5/3	; PROP1
+090 5/3-yönlü oransal kontrol valfi	; PROP1
+
+049 Druckregelventil, einstellbar	; PSF8B
+001 Variable pressure reducing valve	; PSF8B
+034 Válvula reguladora de presión, ajustable	; PSF8B
+033 Régulateur de pression, réglable	; PSF8B
+090 Basınç kontrol valfi, ayarlanabilir	; PSF8B
+
+049 Druckregelventil, einstellbar	; PSF8
+001 Variable pressure reducing valve	; PSF8
+034 Válvula reguladora de presión, ajustable	; PSF8
+033 Régulateur de pression, réglable	; PSF8
+090 Basınç kontrol valfi, ayarlanabilir	; PSF8
+
+049 Druckminderventil, einstellbar	; PRV2
+049 Druckregelventil, einstellbar	; PRV2
+001 Variable pressure reducing valve	; PRV2
+034 Válvula reguladora de presión, ajustable	; PRV2
+033 Régulateur de pression, réglable	; PRV2
+090 Basınç kontrol valfi, ayarlanabilir	; PRV2
+
+049 Druckminderventil	; PRV1
+049 Druckregelventil	; PRV1
+001 Pressure reducing valve	; PRV1
+034 Válvula reguladora de presión	; PRV1
+033 Régulateur de pression	; PRV1
+090 Basınç kontrol valfi	; PRV1
+
+049 Druckwaage (Öffner)	; PPO2
+001 Opening pressure compensator	; PPO2
+034 Compensador de presión de apertura	; PPO2
+033 Balance de pression (normalement fermée)	; PPO2
+090 Basınç dengeleyici (Normalde kapalı kontak)	; PPO2
+
+049 Druckwaage (Schließer)	; PPC2
+001 Closing pressure compensator	; PPC2
+034 Compensador de presión de cierre	; PPC2
+033 Balance de pression (normalement ouverte)	; PPC2
+090 Basınç dengeleyici (Normalde açık kontak)	; PPC2
+
+049 Druckwaage (Schließer), einstellbar	; PPC
+001 Variable closing pressure compensator	; PPC
+034 Compensador de presión de cierre, ajustable	; PPC
+033 Balance de pression (normalement ouverte), réglable	; PPC
+090 Basınç dengeleyici (Normalde açık kontak), ayarlanabilir	; PPC
+
+049 Druckwaage (Öffner), einstellbar	; PCO
+001 Variable opening pressure compensator	; PCO
+034 Compensador de presión de apertura, ajustable	; PCO
+033 Balance de pression (normalement fermée), réglable	; PCO
+090 Basınç dengeleyici (Normalde kapalı kontak), ayarlanabilir	; PCO
+
+049 8/n-Wegeventil	; CV8
+001 8/n-way directional valve	; CV8
+034 Válvula de 8/n vías	; CV8
+033 Distributeur 8/n	; CV8
+090 8/n-Yön kontrol valfi	; CV8
+
+049 Konfigurierbare Wegeventile	; CVALVE
+001 Configurable directional valves	; CVALVE
+034 Válvulas de vías configurables	; CVALVE
+090 Özel şekillendirilebilir Yön kontrol valfleri	; CVALVE
+
+049 6/n-Wegeventil	; CV6
+001 6/n-way directional valve	; CV6
+034 Válvula de 6/n vías	; CV6
+033 Distributeur 6/n	; CV6
+090 6/n-Yön kontrol valfi	; CV6
+
+049 Verdichter	; PSUP9
+001 Compressor	; PSUP9
+034 Compresor	; PSUP9
+033 Compresseur	; PSUP9
+090 Kompresör	; PSUP9
+
+049 Wasserabscheider, handbetätigt	; PSUP8
+001 Manual drain	; PSUP8
+034 Separador de agua	; PSUP8
+033 Purgeur de condensat, à commande manuelle	; PSUP8
+090 Su tutucu	; PSUP8
+
+049 Druckluftfilter	; PSUP7
+001 Air filter	; PSUP7
+034 Filtro	; PSUP7
+033 Filtre d'air comprimé	; PSUP7
+090 Basınçlı hava filtresi	; PSUP7
+
+049 Kühler	; PSUP6
+001 Cooler	; PSUP6
+034 Enfriador	; PSUP6
+033 Refroidisseur	; PSUP6
+090 Soğutucu	; PSUP6
+
+049 Filter mit Wasserabscheider, automatisch	; PSUP5
+001 Automatic drain filter	; PSUP5
+034 Filtro, purga automática de condensados	; PSUP5
+033 Filtre d'air comprimé avec purgeur, automatique	; PSUP5
+090 Su ayırıcılı filtre, otomatik	; PSUP5
+
+049 Wasserabscheider mit automatischer Entleerung	; PSUP4
+001 Automatic drain	; PSUP4
+034 Separador de agua, purga de condensados automática	; PSUP4
+033 Purgeur de condensat automatique	; PSUP4
+090 Otomatik boşaltmalı su tutucu	; PSUP4
+
+049 Öler	; PSUP3
+001 Oiler	; PSUP3
+001 Lubricator	; PSUP3
+034 Lubricador	; PSUP3
+033 Lubrificateur	; PSUP3
+090 Yağlayıcı	; PSUP3
+
+049 Druckluftfilter, manueller Kondensatablass	; PSUP2
+001 Manual drain filter	; PSUP2
+034 Filtro, purga manual de condensados	; PSUP2
+033 Filtre d'air comprimé, purgeur manuel	; PSUP2
+090 Basınçlı hava filtresi, elle yoğuşma sıvısı boşaltması	; PSUP2
+
+049 Verdichter, einstellbar	; PSUP10
+001 Variable compressor	; PSUP10
+034 Compresor, ajustable	; PSUP10
+033 Compresseur, réglable	; PSUP10
+090 Kompresör, ayarlanabilir	; PSUP10
+
+049 Adsorptionstrockner	; PSUP1
+001 Air Dryer	; PSUP1
+034 Secador por adsorción	; PSUP1
+033 Déshydrateur à adsorption	; PSUP1
+090 Fiziksel kurutucu	; PSUP1
+
+049 Druckspeicher	; PACC2
+001 Accumulator	; PACC2
+001 Air pressure reservoir	; PACC2
+034 Depósito de aire a presión	; PACC2
+033 Accumulateur pneumatique	; PACC2
+090 Basınçlı hava tankı	; PACC2
+
+049 Messinstrumente / Sensoren	; SENSOR
+001 Measuring instruments and sensors	; SENSOR
+033 Instruments de mesure / capteurs	; SENSOR
+090 Ölçme cihazları / Algılayıcılar (sensörlar)	; SENSOR
+
+049 Druckanzeige	; PMEA4
+001 Pressure indicator	; PMEA4
+034 Indicador de presión	; PMEA4
+033 Témoin de pression	; PMEA4
+090 Basınç göstergesi	; PMEA4
+
+049 Proportional-Drucksensor	; PASENS
+001 Proportional pressure sensor	; PASENS
+034 Sensor de presión, analógico	; PASENS
+033 Capteur de pression analogique	; PASENS
+090 Oransal-Basınç algılayıcı	; PASENS
+
+049 Elektrik	; ELECTR
+001 Electrical controls	; ELECTR
+034 Componentes eléctricos	; ELECTR
+033 Composants électriques	; ELECTR
+090 Elektrik	; ELECTR
+
+049 Regler	; CONTROL
+001 Controller	; CONTROL
+034 Regulador	; CONTROL
+033 Régulateur	; CONTROL
+090 Kontrolör	; CONTROL
+
+049 Komparator	; COMPARE
+001 Comparator	; COMPARE
+034 Comparador	; COMPARE
+033 Comparateur	; COMPARE
+090 Komparatör	; COMPARE
+
+049 Zustandsregler	; CONTROL
+001 Status controller	; CONTROL
+034 Regulador de estado	; CONTROL
+033 Régulateur d'état	; CONTROL
+090 Durum kontrolörü	; CONTROL
+
+049 PID-Regler	; CONTRPID
+001 PID controller	; CONTRPID
+034 Regulador PID	; CONTRPID
+033 Régulateur PID	; CONTRPID
+090 PID-Kontrolör	; CONTRPID
+
+049 Verschiedenes	; MISC
+001 Miscellaneous	; MISC
+034 Otros	; MISC
+033 Divers	; MISC
+090 Çeşitli bilgiler	; MISC
+
+049 Funktionsgenerator	; GENERAT
+001 Function generator	; GENERAT
+034 Generador de funciones	; GENERAT
+033 Générateur de fonctions	; GENERAT
+090 Fonksiyon jeneratörü	; GENERAT
+
+049 Voltmeter	; VMTR
+001 Voltmeter	; VMTR
+034 Voltímetro	; VMTR
+033 Voltmètre	; VMTR
+090 Voltmetre (gerilim ölçer)	; VMTR
+
+049 Messinstrumente / Sensoren	; SENSOR
+001 Measuring instruments and sensors	; SENSOR
+033 Instruments de mesure / capteurs	; SENSOR
+090 Ölçme cihazları / Algılayıcılar (sensörlar)	; SENSOR
+
+049 Proportional-Drucksensor	; EASENS
+001 Proportional pressure sensor	; EASENS
+034 Sensor de presión, analógico	; EASENS
+033 Capteur de pression analogique	; EASENS
+090 Oransal-Basınç algılayıcı	; EASENS
+
+049 Wegmesssystem	; DISPENC
+001 Position sensing system	; DISPENC
+001 Displacement encoder	; DISPENC
+034 Encoder de desplazamiento	; DISPENC
+033 Système de mesure de déplacement	; DISPENC
+090 Konum (yol-mesafe) ölçme sistemi	; DISPENC
+
+049 Zustandsregler	CONTROL
+001 Status controller	CONTROL
+034 Regulador de estado	CONTROL
+033 Régulateur d'état	CONTROL
+090 Durum kontrolörü	CONTROL
+
+049 PID-Regler	CONTRPID
+001 PID controller	CONTRPID
+034 Regulador PID	CONTRPID
+033 Régulateur PID	CONTRPID
+090 PID-Kontrolör	CONTRPID
+
+049 Häufig verwendete Zylinder	; FUACT
+001 Frequently used cylinders	; FUACT
+033 Vérins fréquemment utilisés	; FUACT
+090 Sık kullanılan silindirler	; FUACT
+
+049 Verdichter, einstellbar	; PSUP10
+001 Variable compressor	; PSUP10
+034 Compresor, ajustable	; PSUP10
+033 Compresseur, réglable	; PSUP10
+090 Kompresör, ayarlanabilir	; PSUP10
+
+049 Druckluftfilter, manueller Kondensatablass	; PSUP2
+001 Manual drain filter	; PSUP2
+034 Filtro, purga manual de condensados	; PSUP2
+033 Filtre d'air comprimé, purgeur manuel	; PSUP2
+090 Basınçlı hava filtresi, elle yoğuşma sıvısı boşaltması	; PSUP2
+
+049 Filter mit Wasserabscheider, automatisch	; PSUP5
+001 Automatic drain filter	; PSUP5
+034 Filtro, purga automática de condensados	; PSUP5
+033 Filtre d'air comprimé avec purgeur, automatique	; PSUP5
+090 Su ayırıcılı filtre, otomatik	; PSUP5
+
+049 Wasserabscheider, handbetätigt	; PSUP8
+001 Manual drain	; PSUP8
+034 Separador de agua	; PSUP8
+033 Purgeur de condensat, à commande manuelle	; PSUP8
+090 Su tutucu	; PSUP8
+
+049 Verdichter	; PSUP9
+001 Compressor	; PSUP9
+034 Compresor	; PSUP9
+033 Compresseur	; PSUP9
+090 Kompresör	; PSUP9
+
+049 Hydraulik	; HYD
+001 Hydraulic	; HYD
+034 Hidráulica	; HYD
+033 Hydraulique	; HYD
+090 Hidrolik	; HYD
+
+049 Speicher	; ACC1
+001 Accumulator	; ACC1
+001 Reservoir	; ACC1
+034 Acumulador	; ACC1
+033 Accumulateur	; ACC1
+090 Hidrolik Depo	; ACC1
+
+049 Heizung	; HSUP2
+001 Heater	; HSUP2
+034 Calentador	; HSUP2
+033 Chauffage	; HSUP2
+090 Isıtıcı	; HSUP2
+
+049 Konstantpumpe	; HSUP3
+001 Fixed displacement pump	; HSUP3
+034 Bomba de desplazamiento constante	; HSUP3
+033 Pompe à cylindrée constante	; HSUP3
+090 Sabit debili pompa	; HSUP3
+
+049 Verstellpumpe	; HSUP4
+001 Variable displacement pump	; HSUP4
+034 Bomba de desplazamiento variable	; HSUP4
+033 Pompe à cylindrée variable	; HSUP4
+090 Değişken debili pompa	; HSUP4
+
+049 Einbauventil (Öffner)	CAV1
+001 Opening cartridge valve	CAV1
+034 Válvula de cartucho de apertura	CAV1
+033 Distributeur intégrable (normalement fermé)	CAV1
+090 2-Yönlü kontrol valfi-Ara valf (Normalde kapalı kontak)	CAV1
+
+049 Einbauventil (Schließer)	CAV3
+001 Closing cartridge valve	CAV3
+034 Válvula de cartucho de cierre	CAV3
+033 Distributeur intégrable (normalement ouvert)	CAV3
+090 2-Yönlü kontrol valfi-Ara valf (Normalde açık kontak)	CAV3
+
+049 3-Wege Stromregelventil	FCV
+001 3-ways flow control valve	FCV
+034 Válvula reguladora de caudal de 3 vías	FCV
+033 Régulateur de débit à 3 voies	FCV
+090 3-yönlü kontrol valfi-Akım kontrol valfi	FCV
+
+049 Zylinder, ohne Kolbenstange	
+001 Cylinder without piston rod	
+034 Cilindro sin vástago	
+033 Vérin, sans tige 	
+090 Silindir, piston kolsuz	
+
+049 Zylinder mit zwei Kolbenstangen	
+001 Cylinder with two piston rods	
+034 Cilindro con dos vástagos	
+033 Vérin avec deux tiges	
+090 İki piston kollu silindir	
+
+049 4/3-Wege Regelventil	; PROP1H
+001 4/3-ways control valve	; PROP1H
+034 Válvula reguladora de 4/3 vías	; PROP1H
+033 Régulateur 4/3	; PROP1H
+090 4/3-yön kontrol valfi-Kontrol valfi	; PROP1H
+
+049 Bilddatei	; BITMAP
+001 Bitmap	; BITMAP
+034 Mapa de bits	; BITMAP
+033 Fichier d'image	; BITMAP
+090 Resim dosyası	; BITMAP
+
+049 Gleichstrommotor	; MOT
+001 DC Motor	; MOT
+034 Motor DC	; MOT
+033 Moteur à courant continu	; MOT
+090 DC-Motor (Doğru akım motoru)	; MOT
+
+049 Proportional-Verstellpumpe	; HSUP5
+001 Proportional adjustable pump	; HSUP5
+034 Bomba proporcional	; HSUP5
+033 Pompe proportionnelle à cylindrée variable	; HSUP5
+090 Oransal-Ayarlanabilir pompa	; HSUP5
+
+049 Proportional-Drosselventil	; PROP2H
+001 Proportional throttle valve	; PROP2H
+034 Válvula estranguladora proporcional	; PROP2H
+033 Limiteur de débit proportionnel	; PROP2H
+090 Oransal-Kısma valfi	; PROP2H
+
+049 Proportional-Druckbegrenzungsventil, vorgesteuert	; PROP2H
+001 Pilot-operated proportional pressure relief valve	; PROP2H
+034 Válvula limitadora de presión proporcional, pilotada	; PROP2H
+033 Limiteur de pression proportionnel, piloté	; PROP2H
+090 Oransal-Basınç sınırlayıcı valf-Ön kumandalı	; PROP2H
+
+049 Proportional-Druckregelventil, vorgesteuert	; PROP2H
+001 Pilot-operated proportional pressure reducing valve	; PROP2H
+034 Válvula reductora de presión proporcional, pilotada	; PROP2H
+033 Limiteur de pression proportionnel, piloté	; PROP2H
+090 Oransal-Basınç kontrol valfi, ön kumandalı	; PROP2H
+
+049 Proportional-Durchflussmesser	; PROP2H
+001 Proportional flow meter	; PROP2H
+034 Caudalímetro, analógico	; PROP2H
+033 Débitmètre analogique	; PROP2H
+090 Oransal-Debi metre	; PROP2H
+
+049 Voltmeter	; VMTR
+001 Volt meter	; VMTR
+034 Voltímetro	; VMTR
+033 Voltmètre	; VMTR
+090 Voltmetre (gerilim ölçer)	; VMTR
+
+049 Amperemeter	; AMTR
+001 Ampere meter	; AMTR
+034 Amperímetro	; AMTR
+033 Ampèremètre	; AMTR
+090 Ampermetre (Akım ölçer)	; AMTR
+
+049 Zustandsregler	; AMTR
+001 Loop controller	; AMTR
+034 Regulador de estado	; AMTR
+033 Régulateur d'état	; AMTR
+090 Durum kontrolörü	; AMTR
+
+049 Klemmenbelegungsliste	; TERMDG
+001 Terminal assignment diagram	; TERMDG
+034 Diagrama de asignación de terminales	; TERMDG
+033 Liste d'occupation des bornes	; TERMDG
+090 Klemens bağlantı listesi	; TERMDG
+
+049 Funktionsdiagramm	; DIAG
+001 Functional diagram	; DIAG
+034 Diagrama de funciones	; DIAG
+039 Diagramma funzionale	; DIAG
+033 Diagramme fonctionnel	; DIAG
+090 Durum diyagramı	; DIAG
+
+049 Anlaufstrombegrenzer	; CUR_LIM
+001 Starting current limiter	; CUR_LIM
+034 Limitador de corriente de arranque	; CUR_LIM
+033 Limiteur de courant de démarrage	; CUR_LIM
+090 Kalkış akımı sınırlayıcı	; CUR_LIM
+
+049 Analog-Durchflussmesser	; PROP2H
+001 Analog flow meter	; PROP2H
+034 Caudalímetro, analógico	; PROP2H
+033 Débitmètre analogique	; PROP2H
+090 Oransal-Debi metre	; PROP2H
+
+049 Proportional-Ventilmagnet, lagegeregelt	; PVALSOL
+001 Proportional valve solenoid, position controlled	; PVALSOL
+034 Solenoide de válvula proporcional, de posición controlada	; PVALSOL
+033 Bobine proportionnelle à position asservie	; PVALSOL
+090 Oransal- valf selenoidi	; PVALSOL
+
+049 Stetigventile	PROVALVE
+001 Proportional valves	PROVALVE
+034 Válvulas continuas	PROVALVE
+090 Oransal valf	PROVALVE
+
+049 Proportional-Verstärker, 1 Kanal	AMP1
+001 Proportional amplifier, 1-channel	AMP1
+034 Amplificador proporcional de 1 canal	AMP1
+033 Amplificateur proportionnel, à 1 canal	AMP1
+090 1 kanallı oransal-güçlendirici	AMP1
+
+049 Proportional-Verstärker, 2 Kanäle	AMP2
+001 Proportional amplifier, 2-channel	AMP2
+034 Amplificador proporcional de 2 canales	AMP2
+033 Amplificateur proportionnel, à 2 canaux	AMP2
+090 2 kanallı oransal-güçlendirici	AMP2
+
+049 4/3-Wege-Proportionalventil	PROP3H
+001 4/3-way proportional valve	PROP3H
+034 Válvula proporcional de 4/3 vías	PROP3H
+033 Régulateur 4/3	PROP3H
+090 4/3-yollu-oransal valf	PROP3H
+
+049 Proportional-Druckbegrenzungsventil	PRVPROP
+001 Proportional pressure relief valve	PRVPROP
+034 Válvula limitadora de presión proporcional	PRVPROP
+033 Limiteur de pression proportionnel	PRVPROP
+090 Oransal - basınç ayar valfi	PRVPROP
+
+049 Anschluss (Proportional-Ventilmagnet)	
+001 Connection (proportional valve solenoid)	
+034 Conexión (electroválvula proporcional)	
+033 Raccord (bobine de distributeur proportionnel)	
+
+049 Anschluss (Proportional-Verstärker)	
+001 Connection (proportional amplifier)	
+034 Conexión (amplificador proporcional)	
+033 Raccord (amplificateur proportionnel)	
+
+049 Formatierter Text	
+001 Formatted text	
+034 Texto formateado	
+033 Texte formaté	
+
+049 Slider	
+001 Slider	
+034 Corredera	
+033 Régulateur à coulisse	
+
+049 7/n-Wegeventil	; CV7
+001 7/n-way directional valve	; CV7
+034 Válvula de 7/n vías	; CV7
+033 Distributeur 7/n	; CV7
+090 7/n-Yön kontrol valfi	; CV7
+
+049 Differenzdruckmessgerät	; MEA1B
+001 Differential pressure gauge	; MEA1B
+034 Manómetro de presión diferencial	; MEA1B
+033 Manomètre différentiel	; MEA1B
+
+049 Sollwertkarte	; SPC1
+001 Setpoint value card	; SPC1
+034 Tarjeta de valor de consigna	; SPC1
+033 Carte de consigne	; SPC1
+
+049 TP 511 (Regelhydraulik)	
+001 TP 511 (Closed-loop Hydraulics)	
+034 TP 511 (Hidráulica en bucle cerrado)	
+033 TP 511 (Hydraulique de régulation)	
+
+049 TP 701 (Proportionalhydraulik Grundstufe)	
+001 TP 701 (Proportional Hydraulics Basic Level)	
+034 TP 701 (Hidráulica proporcional Nivel Básico)	
+033 TP 701 (Hydraulique proportionnelle, initiation)	
+
+049 TP 702 (Proportionalhydraulik Aufbaustufe)	
+001 TP 702 (Proportional Hydraulics Advanced Level)	
+034 TP 702 (Hidráulica proporcional Nivel Avanzado)	
+033 TP 702 (Hydraulique proportionnelle, perfectionnement)	
+
+049 TP 111 (Regelpneumatik Grundstufe)	
+001 TP 111 (Closed-loop Pneumatics Basic Level)	
+034 TP 111 (Neumática en bucle cerrado Nivel Básico)	
+033 TP 111 (Régulation pneumatique, initiation)	
+
+049 TP 201 (Elektropneumatik Grundstufe, Logik)	
+001 TP 201 (Electropneumatics Basic Level, logic)	
+034 TP 201 (Electroneumática Nivel Básico, lógica)	
+033 TP 201 (Electropneumatique, initiation)	
+
+049 TP 202 (Elektropneumatik Aufbaustufe, Logik)	
+001 TP 202 (Electropneumatics Advanced Level, logic)	
+034 TP 202 (Electroneumática Nivel Avanzado, lógica)	
+033 TP 202 (Electropneumatique, perfectionnement, logique)	
+
+049 4/2-Wegeventil	
+001 4/2 Way Valve	
+034 Válvula de 4/2 vías	
+039 Valvola a 4/2 vie	
+033 Distributeurs 4/2	
+033 Distributeur 4/2	
+090 4/2-Yön kontrol valfi	
+082 »ç¿ëÀÚ Á¤ÀÇ 4/2 way ¹ëºê	
+055 Válvula de 4/2 vias	
+
+049 4/3-Wegeventil	
+001 4/3 Way Valve	
+034 Válvula de 4/3 vías	
+039 Valvola a 4/3 vie	
+033 Distributeurs 4/3	
+033 Distributeur 4/3	
+090 4/3-Yön kontrol valfi	
+082 »ç¿ëÀÚ Á¤ÀÇ 4/3 way ¹ëºê	
+055 Válvula de 4/3 vias	
+
+049 Anschluss (grafisch)	
+049 Anschluss (GRAFCET)	
+001 GRAFCET connection	
+033 Raccord (GRAFCET)	
+
+049 Schritt	
+001 Step	
+034 Paso	
+033 Etape	
+
+049 Aktion	
+001 Action	
+034 Acción	
+033 Action	
+
+049 Transition	
+001 Transition	
+034 Transición	
+033 Transition	
+
+049 Synchronisation	
+001 Synchronisation	
+034 Sincronización	
+033 Synchronisation	
+
+049 Teil-GRAFCET	
+001 Partial GRAFCET	
+034 GRAFCET parcial	
+033 GRAFCET partiel	
+
+049 Grafen-Rechteck	
+049 GRAFCET-Element	
+001 GRAFCET Element	
+034 Elemento GRAFCET	
+033 Elément GRAFCET	
+
+049 MultiPol	
+049 Multipolverteiler	
+001 Multi-pin plug distributor	
+034 Elemento GRAFCET	
+033 Distribuidor multipolo	
+
+049 Sensoren	
+001 Sensors	
+034 Sensores	
+033 Capteurs	
+
+049 Pneumatischer Timer, in Ruhestellung geöffnet	
+001 Pneumatic timer, normally open	
+034 Válvula temporizadora, cerrada en posición normal	
+034 Temporizador neumático, normalmente abierto	
+033 Temporisateur pneumatique, fermé au repos	
+033 Temporisateur pneumatique, ouvert au repos	
+
+049 Hubmagnet	
+001 Solenoid	
+034 Electroimán elevador	
+033 Electro-aimant	
+
+049 Pneumatischer Timer, in Ruhestellung gesperrt	
+001 Pneumatic timer, normally closed	
+034 Temporizador neumático, normalmente cerrado	
+033 Temporisateur pneumatique, fermé au repos	
+
+049 Pneumatischer Timer	
+001 Pneumatic timer	
+034 Temporizador neumático	
+033 Temporisateur pneumatique	
+
+049 TP 101 (Pneumatik Grundstufe 2009)	
+001 TP 101 (Pneumatics Basic Level 2009)	
+034 TP 101 (Neumática, Nivel elemental 2009)	
+033 TP 101 (Pneumatique cours de base 2009)	

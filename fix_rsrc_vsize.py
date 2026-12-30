@@ -18,9 +18,11 @@ import shutil
 import struct
 import sys
 
+from zh_paths import BACKUP_DIR, BASE_DIR
+
 HERE = os.path.dirname(os.path.abspath(__file__))
-BACKUP_BIN = os.path.join(HERE, "backup", "bin")
-BIN = os.path.normpath(os.path.join(HERE, "..", "Pneumatic软件", "Pneumatic", "bin"))
+BACKUP_BIN = str(BACKUP_DIR / "bin")
+BIN = str(BASE_DIR / "bin")
 SAVE_DIR = os.path.join(HERE, "pre_rsrc_vsize_fix_backup")
 
 TARGETS = ["fl_sim_p.exe", "ad_dsd.dll", "AdMoSim.dll", "fdezopc.dll"]

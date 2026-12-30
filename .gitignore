@@ -5,6 +5,7 @@ recovery_*/
 *.exe
 *.dll
 *.bin
+!lang_map_raw.bin
 *.ind
 *.bak
 *.before_*

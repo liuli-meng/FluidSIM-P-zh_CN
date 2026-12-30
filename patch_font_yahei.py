@@ -26,8 +26,10 @@ import os
 import struct
 import sys
 
+from zh_paths import BASE_DIR
+
 HERE = os.path.dirname(os.path.abspath(__file__))
-EXE = os.path.normpath(os.path.join(HERE, "..", "Pneumatic软件", "Pneumatic", "bin", "fl_sim_p.exe"))
+EXE = str(BASE_DIR / "bin" / "fl_sim_p.exe")
 BASE = 0x400000
 FACE = b"Microsoft YaHei\x00"
 OLD_VA = 0x5C7280

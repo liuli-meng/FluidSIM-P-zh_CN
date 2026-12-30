@@ -4,7 +4,7 @@ import pathlib
 import re
 import struct
 
-BASE = pathlib.Path(__file__).resolve().parent.parent / 'Pneumatic软件' / 'Pneumatic'
+from zh_paths import BASE_DIR as BASE
 SCRATCH = pathlib.Path(__file__).resolve().parent
 BACKUP = SCRATCH / 'backup'
 

@@ -1,8 +1,10 @@
 import struct, json, os
 
+from zh_paths import BACKUP_DIR, BASE_DIR
+
 _HERE = os.path.dirname(os.path.abspath(__file__))
-BACKUP_BIN = os.path.join(_HERE, "backup", "bin")
-OUT_BIN = os.path.normpath(os.path.join(_HERE, "..", "Pneumatic软件", "Pneumatic", "bin"))
+BACKUP_BIN = str(BACKUP_DIR / "bin")
+OUT_BIN = str(BASE_DIR / "bin")
 SCRATCH = _HERE
 
 PE_TRANS = {

@@ -12,15 +12,17 @@ import hashlib
 import pefile
 import capstone
 
+from zh_paths import BACKUP_DIR, BASE_DIR
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 TARGET_EXE = os.environ.get(
     "FLUIDSIM_TARGET_EXE",
-    os.path.join(ROOT, "Pneumatic软件", "Pneumatic", "bin", "fl_sim_p.exe"),
+    str(BASE_DIR / "bin" / "fl_sim_p.exe"),
 )
 BACKUP_EXE = os.environ.get(
     "FLUIDSIM_SEARCH_BACKUP",
-    os.path.join(HERE, "backup", "fl_sim_p.exe.before_search_patch"),
+    str(BACKUP_DIR / "fl_sim_p.exe.before_search_patch"),
 )
 
 # Output of the verified font-optimized clean build. This is the only input

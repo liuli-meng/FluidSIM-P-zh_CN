@@ -1,0 +1,937 @@
+[
+  {
+    "off": 51000,
+    "len": 55,
+    "de": "[13] Signalsteuerung: Speicherprogrammierte Steuerungen"
+  },
+  {
+    "off": 51068,
+    "len": 58,
+    "de": "[12] Signalsteuerung: Verbindungsprogrammierte Steuerungen"
+  },
+  {
+    "off": 51140,
+    "len": 42,
+    "de": "[11] Signalsteuerung: Schaltungssystematik"
+  },
+  {
+    "off": 51196,
+    "len": 32,
+    "de": "[10] Magnetventile: Vorsteuerung"
+  },
+  {
+    "off": 51244,
+    "len": 38,
+    "de": "[9] Magnetventile: Magnetimpulsventile"
+  },
+  {
+    "off": 51296,
+    "len": 17,
+    "de": "[8] Magnetventile"
+  },
+  {
+    "off": 51328,
+    "len": 35,
+    "de": "[7] Signalgeber und Relais - Relais"
+  },
+  {
+    "off": 51376,
+    "len": 42,
+    "de": "[6] Signalgeber und Relais - Druckschalter"
+  },
+  {
+    "off": 51432,
+    "len": 40,
+    "de": "[5] Signalgeber und Relais - Signalgeber"
+  },
+  {
+    "off": 51488,
+    "len": 36,
+    "de": "[4] Signalgeber und Relais - Signale"
+  },
+  {
+    "off": 51540,
+    "len": 39,
+    "de": "[3] Grundlagen: Grundlagen der Elektrik"
+  },
+  {
+    "off": 51592,
+    "len": 39,
+    "de": "[2] Grundlagen: Aufbau hybrider Anlagen"
+  },
+  {
+    "off": 51644,
+    "len": 14,
+    "de": "[1] Einführung"
+  },
+  {
+    "off": 51672,
+    "len": 29,
+    "de": "[97.3] Das Verzögerungsventil"
+  },
+  {
+    "off": 51716,
+    "len": 29,
+    "de": "[97.2] Das Verzögerungsventil"
+  },
+  {
+    "off": 51760,
+    "len": 29,
+    "de": "[97.1] Das Verzögerungsventil"
+  },
+  {
+    "off": 51804,
+    "len": 55,
+    "de": "[96.3] Druckabhängige Steuerung: Prägen von Werkstücken"
+  },
+  {
+    "off": 51872,
+    "len": 55,
+    "de": "[96.2] Druckabhängige Steuerung: Prägen von Werkstücken"
+  },
+  {
+    "off": 51940,
+    "len": 55,
+    "de": "[96.1] Druckabhängige Steuerung: Prägen von Werkstücken"
+  },
+  {
+    "off": 52008,
+    "len": 35,
+    "de": "[95.3] Das Schnellentlüftungsventil"
+  },
+  {
+    "off": 52056,
+    "len": 35,
+    "de": "[95.2] Das Schnellentlüftungsventil"
+  },
+  {
+    "off": 52104,
+    "len": 35,
+    "de": "[95.1] Das Schnellentlüftungsventil"
+  },
+  {
+    "off": 52152,
+    "len": 54,
+    "de": "[94.3] Speicherschaltung und Geschwindigkeitssteuerung"
+  },
+  {
+    "off": 52220,
+    "len": 54,
+    "de": "[94.2] Speicherschaltung und Geschwindigkeitssteuerung"
+  },
+  {
+    "off": 52288,
+    "len": 54,
+    "de": "[94.1] Speicherschaltung und Geschwindigkeitssteuerung"
+  },
+  {
+    "off": 52356,
+    "len": 39,
+    "de": "[93.3] Die ODER-Funktion: Wechselventil"
+  },
+  {
+    "off": 52408,
+    "len": 39,
+    "de": "[93.2] Die ODER-Funktion: Wechselventil"
+  },
+  {
+    "off": 52460,
+    "len": 39,
+    "de": "[93.1] Die ODER-Funktion: Wechselventil"
+  },
+  {
+    "off": 52512,
+    "len": 40,
+    "de": "[92.3] Die UND-Funktion: Zweidruckventil"
+  },
+  {
+    "off": 52568,
+    "len": 40,
+    "de": "[92.2] Die UND-Funktion: Zweidruckventil"
+  },
+  {
+    "off": 52624,
+    "len": 40,
+    "de": "[92.1] Die UND-Funktion: Zweidruckventil"
+  },
+  {
+    "off": 52680,
+    "len": 60,
+    "de": "[91.3] Indirektes Ansteuern eines doppeltwirkenden Zylinders"
+  },
+  {
+    "off": 52756,
+    "len": 60,
+    "de": "[91.2] Indirektes Ansteuern eines doppeltwirkenden Zylinders"
+  },
+  {
+    "off": 52832,
+    "len": 60,
+    "de": "[91.1] Indirektes Ansteuern eines doppeltwirkenden Zylinders"
+  },
+  {
+    "off": 52908,
+    "len": 58,
+    "de": "[90.3] Direktes Ansteuern eines doppeltwirkenden Zylinders"
+  },
+  {
+    "off": 52980,
+    "len": 58,
+    "de": "[90.2] Direktes Ansteuern eines doppeltwirkenden Zylinders"
+  },
+  {
+    "off": 53052,
+    "len": 58,
+    "de": "[90.1] Direktes Ansteuern eines doppeltwirkenden Zylinders"
+  },
+  {
+    "off": 53124,
+    "len": 16,
+    "de": "[99] Mittagessen"
+  },
+  {
+    "off": 53156,
+    "len": 18,
+    "de": "[87] Lamellenmotor"
+  },
+  {
+    "off": 53188,
+    "len": 19,
+    "de": "[86] Schwenkantrieb"
+  },
+  {
+    "off": 53220,
+    "len": 19,
+    "de": "[85] Schwenkantrieb"
+  },
+  {
+    "off": 53252,
+    "len": 19,
+    "de": "[84] Tandemzylinder"
+  },
+  {
+    "off": 53284,
+    "len": 22,
+    "de": "[83] Befestigungsarten"
+  },
+  {
+    "off": 53320,
+    "len": 23,
+    "de": "[82] Dichtungsarten (2)"
+  },
+  {
+    "off": 53356,
+    "len": 23,
+    "de": "[81] Dichtungsarten (1)"
+  },
+  {
+    "off": 53392,
+    "len": 51,
+    "de": "[80] Doppeltwirkender Zylinder mit Endlagendämpfung"
+  },
+  {
+    "off": 53456,
+    "len": 30,
+    "de": "[79] Doppeltwirkender Zylinder"
+  },
+  {
+    "off": 53488,
+    "len": 30,
+    "de": "[78] Doppeltwirkender Zylinder"
+  },
+  {
+    "off": 53532,
+    "len": 30,
+    "de": "[77] Einfachwirkender Zylinder"
+  },
+  {
+    "off": 53576,
+    "len": 32,
+    "de": "[76.2] Einfachwirkender Zylinder"
+  },
+  {
+    "off": 53624,
+    "len": 32,
+    "de": "[76.1] Einfachwirkender Zylinder"
+  },
+  {
+    "off": 53672,
+    "len": 23,
+    "de": "[75] Verzögerungsventil"
+  },
+  {
+    "off": 53708,
+    "len": 56,
+    "de": "[74.2] Verzögerungsventil, Sperr-Ruhestellung (betätigt)"
+  },
+  {
+    "off": 53780,
+    "len": 45,
+    "de": "[74.1] Verzögerungsventil, Sperr-Ruhestellung"
+  },
+  {
+    "off": 53840,
+    "len": 36,
+    "de": "[73] Druckschaltventil (Folgeventil)"
+  },
+  {
+    "off": 53892,
+    "len": 48,
+    "de": "[72.2] Druckschaltventil (Folgeventil), betätigt"
+  },
+  {
+    "off": 53956,
+    "len": 50,
+    "de": "[72.1] Druckschaltventil (Folgeventil), unbetätigt"
+  },
+  {
+    "off": 54020,
+    "len": 33,
+    "de": "[71] Zuluft- und Abluftdrosselung"
+  },
+  {
+    "off": 54068,
+    "len": 18,
+    "de": "[70] Drosselventil"
+  },
+  {
+    "off": 54100,
+    "len": 28,
+    "de": "[69] Drosselrückschlagventil"
+  },
+  {
+    "off": 54144,
+    "len": 28,
+    "de": "[68] Drosselrückschlagventil"
+  },
+  {
+    "off": 54188,
+    "len": 29,
+    "de": "[67] Schnellentlüftungsventil"
+  },
+  {
+    "off": 54220,
+    "len": 29,
+    "de": "[66] Schnellentlüftungsventil"
+  },
+  {
+    "off": 54264,
+    "len": 31,
+    "de": "[65] Rückschlagventil mit Feder"
+  },
+  {
+    "off": 54308,
+    "len": 20,
+    "de": "[64.2] Wechselventil"
+  },
+  {
+    "off": 54344,
+    "len": 20,
+    "de": "[64.1] Wechselventil"
+  },
+  {
+    "off": 54380,
+    "len": 22,
+    "de": "[63.2] Zweidruckventil"
+  },
+  {
+    "off": 54416,
+    "len": 22,
+    "de": "[63.1] Zweidruckventil"
+  },
+  {
+    "off": 54452,
+    "len": 34,
+    "de": "[62] 5/2-Wegeventil (Impulsventil)"
+  },
+  {
+    "off": 54500,
+    "len": 57,
+    "de": "[61.2] 5/2-Wegeventil, Impulsventil mit Schwebetellersitz"
+  },
+  {
+    "off": 54572,
+    "len": 57,
+    "de": "[61.1] 5/2-Wegeventil, Impulsventil mit Schwebetellersitz"
+  },
+  {
+    "off": 54644,
+    "len": 34,
+    "de": "[60] 5/2-Wegeventil (Impulsventil)"
+  },
+  {
+    "off": 54692,
+    "len": 58,
+    "de": "[59.2] 5/2-Wegeventil (Impulsventil), Längsschieberprinzip"
+  },
+  {
+    "off": 54764,
+    "len": 58,
+    "de": "[59.1] 5/2-Wegeventil (Impulsventil), Längsschieberprinzip"
+  },
+  {
+    "off": 54836,
+    "len": 54,
+    "de": "[58.3] 5/3-Wegeventil, beidseitig pneumatisch betätigt"
+  },
+  {
+    "off": 54904,
+    "len": 54,
+    "de": "[58.2] 5/3-Wegeventil, beidseitig pneumatisch betätigt"
+  },
+  {
+    "off": 54972,
+    "len": 54,
+    "de": "[58.1] 5/3-Wegeventil, beidseitig pneumatisch betätigt"
+  },
+  {
+    "off": 55040,
+    "len": 40,
+    "de": "[57] 4/3-Wegeventil, Drehschieberprinzip"
+  },
+  {
+    "off": 55096,
+    "len": 36,
+    "de": "[56] 4/2-Wegeventil, mit Rollenhebel"
+  },
+  {
+    "off": 55148,
+    "len": 51,
+    "de": "[55.2] 4/2-Wegeventil, Tellersitzprinzip (betätigt)"
+  },
+  {
+    "off": 55212,
+    "len": 40,
+    "de": "[55.1] 4/2-Wegeventil, Tellersitzprinzip"
+  },
+  {
+    "off": 55268,
+    "len": 36,
+    "de": "[54] 3/2-Wegeventil, mit Rollenhebel"
+  },
+  {
+    "off": 55320,
+    "len": 75,
+    "de": "[53] 3/2-Wegeventil, mit Rollenhebel, vorgesteuert, Durchfluss-Ruhestellung"
+  },
+  {
+    "off": 55408,
+    "len": 70,
+    "de": "[52] 3/2-Wegeventil, mit Rollenhebel, vorgesteuert, Sperr-Ruhestellung"
+  },
+  {
+    "off": 55492,
+    "len": 51,
+    "de": "[51] 3/2-Wegeventil, einseitig pneumatisch betätigt"
+  },
+  {
+    "off": 55556,
+    "len": 73,
+    "de": "[50.2] 3/2-Wegeventil, einseitig pneumatisch betätigt, Sperr-Ruhestellung"
+  },
+  {
+    "off": 55644,
+    "len": 73,
+    "de": "[50.1] 3/2-Wegeventil, einseitig pneumatisch betätigt, Sperr-Ruhestellung"
+  },
+  {
+    "off": 55732,
+    "len": 76,
+    "de": "[49.2] 3/2-Wegeventil, Tellersitzprinzip, Durchfluss-Ruhestellung (betätigt)"
+  },
+  {
+    "off": 55824,
+    "len": 65,
+    "de": "[49.1] 3/2-Wegeventil, Tellersitzprinzip, Durchfluss-Ruhestellung"
+  },
+  {
+    "off": 55904,
+    "len": 19,
+    "de": "[48] 3/2-Wegeventil"
+  },
+  {
+    "off": 55936,
+    "len": 51,
+    "de": "[47.2] 3/2-Wegeventil, Tellersitzprinzip (betätigt)"
+  },
+  {
+    "off": 56000,
+    "len": 40,
+    "de": "[47.1] 3/2-Wegeventil, Tellersitzprinzip"
+  },
+  {
+    "off": 56056,
+    "len": 20,
+    "de": "[46] 3/2-Wegeventile"
+  },
+  {
+    "off": 56092,
+    "len": 50,
+    "de": "[45.2] 3/2-Wegeventil, Kugelsitzprinzip (betätigt)"
+  },
+  {
+    "off": 56156,
+    "len": 39,
+    "de": "[45.1] 3/2-Wegeventil, Kugelsitzprinzip"
+  },
+  {
+    "off": 56208,
+    "len": 40,
+    "de": "[44] Absoluter und atmosphärischer Druck"
+  },
+  {
+    "off": 56264,
+    "len": 32,
+    "de": "[43] Ringleitung und Verbundnetz"
+  },
+  {
+    "off": 56312,
+    "len": 24,
+    "de": "[42] Strömungsverdichter"
+  },
+  {
+    "off": 56352,
+    "len": 21,
+    "de": "[41] Kolbenverdichter"
+  },
+  {
+    "off": 56388,
+    "len": 24,
+    "de": "[40] Druckluftverteilung"
+  },
+  {
+    "off": 56416,
+    "len": 40,
+    "de": "[39] Druckregelventil mit Abflussöffnung"
+  },
+  {
+    "off": 56472,
+    "len": 27,
+    "de": "[38] Druckluftöler (Detail)"
+  },
+  {
+    "off": 56512,
+    "len": 18,
+    "de": "[37] Druckluftöler"
+  },
+  {
+    "off": 56544,
+    "len": 25,
+    "de": "[36] Adsorptionstrocknung"
+  },
+  {
+    "off": 56584,
+    "len": 25,
+    "de": "[35] Absorptionstrocknung"
+  },
+  {
+    "off": 56624,
+    "len": 19,
+    "de": "[34] Kältetrocknung"
+  },
+  {
+    "off": 56656,
+    "len": 20,
+    "de": "[33] Druckluftfilter"
+  },
+  {
+    "off": 56692,
+    "len": 20,
+    "de": "[32] Wartungseinheit"
+  },
+  {
+    "off": 56728,
+    "len": 30,
+    "de": "[31] Lösung mit Umschaltventil"
+  },
+  {
+    "off": 56772,
+    "len": 32,
+    "de": "[30] Lösung mit Kipprollenventil"
+  },
+  {
+    "off": 56820,
+    "len": 44,
+    "de": "[29] Funktionsdiagramm: Signalüberschneidung"
+  },
+  {
+    "off": 56880,
+    "len": 41,
+    "de": "[28.3] Schaltung mit Signalüberschneidung"
+  },
+  {
+    "off": 56936,
+    "len": 41,
+    "de": "[28.2] Schaltung mit Signalüberschneidung"
+  },
+  {
+    "off": 56992,
+    "len": 41,
+    "de": "[28.1] Schaltung mit Signalüberschneidung"
+  },
+  {
+    "off": 57048,
+    "len": 25,
+    "de": "[27] Weg-Schritt-Diagramm"
+  },
+  {
+    "off": 57088,
+    "len": 33,
+    "de": "[26] Schaltplan: Wegplansteuerung"
+  },
+  {
+    "off": 57136,
+    "len": 35,
+    "de": "[25] Schaltplan: Verzögerungsventil"
+  },
+  {
+    "off": 57184,
+    "len": 34,
+    "de": "[24] Schaltplan: Druckschaltventil"
+  },
+  {
+    "off": 57232,
+    "len": 41,
+    "de": "[23] Schaltplan: Schnellentlüftungsventil"
+  },
+  {
+    "off": 57288,
+    "len": 53,
+    "de": "[22.5] Schaltplan: Impulsventil und Speicherverhalten"
+  },
+  {
+    "off": 57356,
+    "len": 53,
+    "de": "[22.4] Schaltplan: Impulsventil und Speicherverhalten"
+  },
+  {
+    "off": 57424,
+    "len": 53,
+    "de": "[22.3] Schaltplan: Impulsventil und Speicherverhalten"
+  },
+  {
+    "off": 57492,
+    "len": 53,
+    "de": "[22.2] Schaltplan: Impulsventil und Speicherverhalten"
+  },
+  {
+    "off": 57560,
+    "len": 53,
+    "de": "[22.1] Schaltplan: Impulsventil und Speicherverhalten"
+  },
+  {
+    "off": 57628,
+    "len": 32,
+    "de": "[21.4] Schaltplan: Wechselventil"
+  },
+  {
+    "off": 57676,
+    "len": 32,
+    "de": "[21.3] Schaltplan: Wechselventil"
+  },
+  {
+    "off": 57724,
+    "len": 32,
+    "de": "[21.2] Schaltplan: Wechselventil"
+  },
+  {
+    "off": 57772,
+    "len": 32,
+    "de": "[21.1] Schaltplan: Wechselventil"
+  },
+  {
+    "off": 57820,
+    "len": 34,
+    "de": "[20.3] Schaltplan: Zweidruckventil"
+  },
+  {
+    "off": 57868,
+    "len": 34,
+    "de": "[20.2] Schaltplan: Zweidruckventil"
+  },
+  {
+    "off": 57916,
+    "len": 34,
+    "de": "[20.1] Schaltplan: Zweidruckventil"
+  },
+  {
+    "off": 57964,
+    "len": 38,
+    "de": "[19.2] Indirekte Ansteuerung, betätigt"
+  },
+  {
+    "off": 58016,
+    "len": 40,
+    "de": "[19.1] Indirekte Ansteuerung, unbetätigt"
+  },
+  {
+    "off": 58072,
+    "len": 36,
+    "de": "[18.2] Direkte Ansteuerung, betätigt"
+  },
+  {
+    "off": 58124,
+    "len": 38,
+    "de": "[18.1] Direkte Ansteuerung, unbetätigt"
+  },
+  {
+    "off": 58176,
+    "len": 30,
+    "de": "[17] Nummerierung der Elemente"
+  },
+  {
+    "off": 58220,
+    "len": 36,
+    "de": "[16] Schaltsymbole Rotationsantriebe"
+  },
+  {
+    "off": 58272,
+    "len": 33,
+    "de": "[15] Schaltsymbole Linearantriebe"
+  },
+  {
+    "off": 58320,
+    "len": 31,
+    "de": "[14] Schaltsymbole Druckventile"
+  },
+  {
+    "off": 58364,
+    "len": 31,
+    "de": "[13] Schaltsymbole Stromventile"
+  },
+  {
+    "off": 58408,
+    "len": 31,
+    "de": "[12] Schaltsymbole Sperrventile"
+  },
+  {
+    "off": 58452,
+    "len": 39,
+    "de": "[11] Schaltsymbole Betätigungsarten (2)"
+  },
+  {
+    "off": 58504,
+    "len": 39,
+    "de": "[10] Schaltsymbole Betätigungsarten (1)"
+  },
+  {
+    "off": 58556,
+    "len": 26,
+    "de": "[9] Anschlussbezeichnungen"
+  },
+  {
+    "off": 58596,
+    "len": 33,
+    "de": "[8] Schaltsymbole Wegeventile (2)"
+  },
+  {
+    "off": 58644,
+    "len": 33,
+    "de": "[7] Schaltsymbole Wegeventile (1)"
+  },
+  {
+    "off": 58692,
+    "len": 35,
+    "de": "[6] Schaltsymbole Energieversorgung"
+  },
+  {
+    "off": 58740,
+    "len": 53,
+    "de": "[5] Schaltsymbole Energieversorgung und -aufbereitung"
+  },
+  {
+    "off": 58808,
+    "len": 48,
+    "de": "[4] Ansteuerung eines doppeltwirkenden Zylinders"
+  },
+  {
+    "off": 58872,
+    "len": 48,
+    "de": "[3] Ansteuerung eines einfachwirkenden Zylinders"
+  },
+  {
+    "off": 58936,
+    "len": 24,
+    "de": "[2] Der Systemschaltplan"
+  },
+  {
+    "off": 58976,
+    "len": 34,
+    "de": "[1] Struktur pneumatischer Systeme"
+  },
+  {
+    "off": 63112,
+    "len": 66,
+    "de": "[61a] 5/2-Wegeventil (Impulsventil), Schwebetellersitz (Animation)"
+  },
+  {
+    "off": 63180,
+    "len": 42,
+    "de": "[66a] Schnellentlüftungsventil (Animation)"
+  },
+  {
+    "off": 63224,
+    "len": 43,
+    "de": "[78a] Doppeltwirkender Zylinder (Animation)"
+  },
+  {
+    "off": 63268,
+    "len": 41,
+    "de": "[68a] Drosselrückschlagventil (Animation)"
+  },
+  {
+    "off": 63352,
+    "len": 44,
+    "de": "[66.1a] Schnellentlüftungsventil (Animation)"
+  },
+  {
+    "off": 63400,
+    "len": 68,
+    "de": "[61.2a] 5/2-Wegeventil (Impulsventil), Schwebetellersitz (Animation)"
+  },
+  {
+    "off": 63472,
+    "len": 68,
+    "de": "[61.1a] 5/2-Wegeventil (Impulsventil), Schwebetellersitz (Animation)"
+  },
+  {
+    "off": 63544,
+    "len": 54,
+    "de": "[78.2a] Doppeltwirkender Zylinder: Rückhub (Animation)"
+  },
+  {
+    "off": 63600,
+    "len": 44,
+    "de": "[66.2a] Schnellentlüftungsventil (Animation)"
+  },
+  {
+    "off": 63648,
+    "len": 68,
+    "de": "[61.4a] 5/2-Wegeventil (Impulsventil), Schwebetellersitz (Animation)"
+  },
+  {
+    "off": 63720,
+    "len": 43,
+    "de": "[68.1a] Drosselrückschlagventil (Animation)"
+  },
+  {
+    "off": 63764,
+    "len": 68,
+    "de": "[61.3a] 5/2-Wegeventil (Impulsventil), Schwebetellersitz (Animation)"
+  },
+  {
+    "off": 63836,
+    "len": 53,
+    "de": "[78.1a] Doppeltwirkender Zylinder: Vorhub (Animation)"
+  },
+  {
+    "off": 63892,
+    "len": 43,
+    "de": "[68.2a] Drosselrückschlagventil (Animation)"
+  },
+  {
+    "off": 63936,
+    "len": 28,
+    "de": "[98] Kaffeepause (Animation)"
+  },
+  {
+    "off": 63968,
+    "len": 56,
+    "de": "[17a] Bezeichnung der Elemente im Schaltplan (Animation)"
+  },
+  {
+    "off": 64028,
+    "len": 61,
+    "de": "[4a] Ansteuerung eines doppeltwirkenden Zylinders (Animation)"
+  },
+  {
+    "off": 64092,
+    "len": 61,
+    "de": "[3a] Ansteuerung eines einfachwirkenden Zylinders (Animation)"
+  },
+  {
+    "off": 64156,
+    "len": 71,
+    "de": "[47a] 3/2-Wegeventil, Tellersitzprinzip, Sperr-Ruhestellung (Animation)"
+  },
+  {
+    "off": 64228,
+    "len": 53,
+    "de": "[39a] Druckregelventil mit Abflussöffnung (Animation)"
+  },
+  {
+    "off": 64284,
+    "len": 58,
+    "de": "[17.2a] Bezeichnung der Elemente im Schaltplan (Animation)"
+  },
+  {
+    "off": 64344,
+    "len": 74,
+    "de": "[4.2a] Ansteuerung eines doppeltwirkenden Zylinders: Einfahren (Animation)"
+  },
+  {
+    "off": 64420,
+    "len": 74,
+    "de": "[3.2a] Ansteuerung eines einfachwirkenden Zylinders: Einfahren (Animation)"
+  },
+  {
+    "off": 64496,
+    "len": 74,
+    "de": "[3.1a] Ansteuerung eines einfachwirkenden Zylinders: Ausfahren (Animation)"
+  },
+  {
+    "off": 64572,
+    "len": 74,
+    "de": "[4.1a] Ansteuerung eines doppeltwirkenden Zylinders: Ausfahren (Animation)"
+  },
+  {
+    "off": 64648,
+    "len": 58,
+    "de": "[17.1a] Bezeichnung der Elemente im Schaltplan (Animation)"
+  },
+  {
+    "off": 64708,
+    "len": 73,
+    "de": "[47.1a] 3/2-Wegeventil, Tellersitzprinzip, Sperr-Ruhestellung (Animation)"
+  },
+  {
+    "off": 64784,
+    "len": 73,
+    "de": "[47.2a] 3/2-Wegeventil, Tellersitzprinzip, Sperr-Ruhestellung (Animation)"
+  },
+  {
+    "off": 64860,
+    "len": 70,
+    "de": "[17.5a] Bezeichnung der Elemente: Elemente für den Rückhub (Animation)"
+  },
+  {
+    "off": 64932,
+    "len": 64,
+    "de": "[17.6a] Bezeichnung der Elemente: Versorgungsglieder (Animation)"
+  },
+  {
+    "off": 65000,
+    "len": 69,
+    "de": "[17.4a] Bezeichnung der Elemente: Elemente für den Vorhub (Animation)"
+  },
+  {
+    "off": 65072,
+    "len": 55,
+    "de": "[39.1a] Druckregelventil mit Abflussöffnung (Animation)"
+  },
+  {
+    "off": 65128,
+    "len": 55,
+    "de": "[39.3a] Druckregelventil mit Abflussöffnung (Animation)"
+  },
+  {
+    "off": 65184,
+    "len": 55,
+    "de": "[39.2a] Druckregelventil mit Abflussöffnung (Animation)"
+  },
+  {
+    "off": 65240,
+    "len": 59,
+    "de": "[17.3a] Bezeichnung der Elemente: Leistungsteil (Animation)"
+  }
+]
